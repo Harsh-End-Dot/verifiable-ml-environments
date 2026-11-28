@@ -1,0 +1,23 @@
+{
+  "duplicate_rows": 14,
+  "late_label_entries": 6,
+  "reconciliation": {
+    "accepted_events": 8211,
+    "duplicate_rows": 14,
+    "product_event_total": 8211,
+    "region_event_total": 8211,
+    "rejected_rows": 187,
+    "residual": 0,
+    "rows_read": 8412
+  },
+  "rejected_by_reason": {
+    "bad_score": 8,
+    "no_model": 165,
+    "orphan_account": 5,
+    "unknown_node": 4,
+    "unknown_product": 5
+  },
+  "rejected_rows": 187,
+  "rows_read": 8412,
+  "unmatched_label_entries": 6
+}

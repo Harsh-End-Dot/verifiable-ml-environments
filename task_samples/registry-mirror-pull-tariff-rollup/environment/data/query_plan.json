@@ -1,0 +1,27 @@
+{
+  "baseline_stages": [
+    {
+      "complexity": "O(P*T)",
+      "name": "rescan pulls per tenant"
+    },
+    {
+      "complexity": "O(P*B)",
+      "name": "rescan pulls per band"
+    },
+    {
+      "complexity": "O(P log P)",
+      "name": "sort for checksum"
+    }
+  ],
+  "optimized_stages": [
+    {
+      "complexity": "O(P)",
+      "name": "single pass with dictionaries"
+    },
+    {
+      "complexity": "O(P log P)",
+      "name": "sort for checksum"
+    }
+  ],
+  "primary_bottleneck": "tenant rescans of the pull log"
+}

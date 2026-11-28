@@ -1,0 +1,5 @@
+{
+  "cpu_unit_cost": "0.000125",
+  "memory_mb_cost": "0.0021",
+  "rewrite_fixed_cost": 480
+}

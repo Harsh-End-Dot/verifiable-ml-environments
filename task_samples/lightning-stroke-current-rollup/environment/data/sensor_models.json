@@ -1,0 +1,13 @@
+{
+  "models": {
+    "LDS-40": {
+      "amplitude_sign": "as_recorded"
+    },
+    "LDS-41": {
+      "amplitude_sign": "inverted"
+    },
+    "LDS-50": {
+      "amplitude_sign": "as_recorded"
+    }
+  }
+}

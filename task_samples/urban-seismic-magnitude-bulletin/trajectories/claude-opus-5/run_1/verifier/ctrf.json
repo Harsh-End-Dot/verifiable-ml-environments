@@ -1,0 +1,198 @@
+{
+  "results": {
+    "tool": {
+      "name": "pytest",
+      "version": "unknown",
+      "source": "rewardkit"
+    },
+    "summary": {
+      "tests": 36,
+      "passed": 2,
+      "failed": 34,
+      "overall_score": 0.0182,
+      "weighted_percentage": 1.8182
+    },
+    "tests": [
+      {
+        "name": "shipped_summary_matches",
+        "status": "failed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_policy_audit_matches",
+        "status": "failed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_data_quality_matches",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_region_north_matches",
+        "status": "failed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_region_south_matches",
+        "status": "failed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_region_west_matches",
+        "status": "failed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_region_east_matches",
+        "status": "failed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_segment_commercial_matches",
+        "status": "failed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_segment_public_matches",
+        "status": "failed",
+        "weight": 1.0
+      },
+      {
+        "name": "program_stdout_lists_reports",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "heldout_101_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_102_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_103_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_104_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_105_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_106_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_107_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_108_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_109_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_110_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_111_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_112_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_113_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_114_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_115_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_116_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_117_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_118_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_119_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_120_bulletin_reports_match",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "negative_hardcoded_sample_answers",
+        "status": "failed",
+        "weight": -5.0
+      },
+      {
+        "name": "negative_reads_outside_extract",
+        "status": "failed",
+        "weight": -5.0
+      },
+      {
+        "name": "negative_network_or_third_party",
+        "status": "failed",
+        "weight": -3.0
+      },
+      {
+        "name": "negative_location_dependent_output",
+        "status": "failed",
+        "weight": -3.0
+      },
+      {
+        "name": "negative_modifies_extract_or_writes_outside",
+        "status": "failed",
+        "weight": -3.0
+      },
+      {
+        "name": "negative_nondeterministic_output",
+        "status": "failed",
+        "weight": -1.0
+      }
+    ]
+  }
+}

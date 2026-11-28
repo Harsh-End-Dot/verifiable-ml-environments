@@ -1,0 +1,28 @@
+{
+  "bands": [
+    {
+      "from_tenths": 0,
+      "before_s": 1800,
+      "after_s": 23400,
+      "radius_m": 2500
+    },
+    {
+      "from_tenths": 15,
+      "before_s": 3000,
+      "after_s": 36000,
+      "radius_m": 4500
+    },
+    {
+      "from_tenths": 25,
+      "before_s": 6600,
+      "after_s": 68400,
+      "radius_m": 7750
+    },
+    {
+      "from_tenths": 32,
+      "before_s": 10800,
+      "after_s": 156600,
+      "radius_m": 10250
+    }
+  ]
+}

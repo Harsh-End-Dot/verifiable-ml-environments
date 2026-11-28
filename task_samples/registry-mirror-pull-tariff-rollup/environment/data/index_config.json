@@ -1,0 +1,13 @@
+{
+  "materialized_outputs": [
+    "tenant_charges",
+    "band_charges",
+    "checksum"
+  ],
+  "recommended_group_keys": [
+    "tenant",
+    "region",
+    "band"
+  ],
+  "top_tenants_order": "charge descending, tenant ascending"
+}

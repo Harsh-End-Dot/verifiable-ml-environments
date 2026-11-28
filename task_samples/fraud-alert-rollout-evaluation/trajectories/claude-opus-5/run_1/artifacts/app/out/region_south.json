@@ -1,0 +1,17 @@
+{
+  "accounts": 73,
+  "alerts": 99,
+  "caught_cents": 2700469,
+  "dollar_recall_ppm": 662300,
+  "events": 1379,
+  "fn": 17,
+  "fp": 67,
+  "fraud_cents": 4077408,
+  "in_scope": true,
+  "precision_ppm": 323232,
+  "recall_ppm": 653061,
+  "region": "south",
+  "suppressed": 3,
+  "tn": 1263,
+  "tp": 32
+}

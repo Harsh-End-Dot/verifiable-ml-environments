@@ -1,0 +1,64 @@
+{
+  "bands": [
+    {
+      "band": "offpeak",
+      "from": "00:00:00",
+      "multiplier": "0.60",
+      "to": "07:00:00"
+    },
+    {
+      "band": "shoulder",
+      "from": "07:00:00",
+      "multiplier": "1.00",
+      "to": "12:00:00"
+    },
+    {
+      "band": "peak",
+      "from": "12:00:00",
+      "multiplier": "1.45",
+      "to": "20:00:00"
+    },
+    {
+      "band": "evening",
+      "from": "20:00:00",
+      "multiplier": "0.85",
+      "to": "24:00:00"
+    }
+  ],
+  "egress_tiers": [
+    {
+      "factor": "1.00",
+      "from_mib": 0
+    },
+    {
+      "factor": "0.85",
+      "from_mib": 4096
+    },
+    {
+      "factor": "0.70",
+      "from_mib": 16384
+    }
+  ],
+  "files": {
+    "probes": "clock_probes.csv",
+    "register": "mirror_register.csv",
+    "tally": "frontdoor_tally.csv",
+    "tenants": "tenants.csv"
+  },
+  "label": "rmp-settlement",
+  "plans": {
+    "business": {
+      "HIT": 70,
+      "MISS": 230
+    },
+    "starter": {
+      "HIT": 95,
+      "MISS": 310
+    },
+    "team": {
+      "HIT": 80,
+      "MISS": 265
+    }
+  },
+  "top_n": 5
+}

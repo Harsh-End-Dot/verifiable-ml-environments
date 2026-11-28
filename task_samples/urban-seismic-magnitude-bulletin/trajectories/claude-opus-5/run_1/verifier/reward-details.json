@@ -1,0 +1,543 @@
+{
+  "reward": {
+    "kind": "group",
+    "score": 0.0397,
+    "aggregation": "weighted-sum",
+    "components": [
+      {
+        "name": "judge",
+        "weight": 0.01020408163265306,
+        "detail": {
+          "score": 3.0,
+          "criteria": [
+            {
+              "id": "R1",
+              "name": "whatif1_copy_a_mainshock_energy",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 21584052467 joules as the mainshock energy of copy A, as an exact integer.",
+              "reasoning": "The response gives 25917542769 J, not the required exact integer 21584052467."
+            },
+            {
+              "id": "R2",
+              "name": "whatif2_copy_b_total_energy",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 21992573859 joules as the total energy of copy B, as an exact integer.",
+              "reasoning": "The response gives 26401745604 J, not 21992573859."
+            },
+            {
+              "id": "R3",
+              "name": "whatif3_south_alert_threshold",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 8352750000 as the largest region energy alert threshold at which region South of copy A still raises an energy alert, as an exact integer.",
+              "reasoning": "The response gives 10403250000, not 8352750000."
+            },
+            {
+              "id": "R4",
+              "name": "whatif4_north_alert_threshold",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 5590500000 as the largest region energy alert threshold at which region North of copy A still raises an energy alert, as an exact integer.",
+              "reasoning": "The response gives 6116500000, not 5590500000."
+            },
+            {
+              "id": "R5",
+              "name": "whatif5_band_start_role_flips",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 1.0,
+              "description": "The response gives 44 as the number of magnitude-bearing events of copy A that change between mainshock and dependent when every declustering band start except the smallest is lowered by five tenths.",
+              "reasoning": "The response gives exactly 44 magnitude-bearing events changing role."
+            },
+            {
+              "id": "R6",
+              "name": "whatif6_doubled_radius_mainshocks",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 1.0,
+              "description": "The response gives 484 as the number of mainshocks of copy A when every declustering radius is doubled.",
+              "reasoning": "The response gives 470 mainshocks, not 484."
+            },
+            {
+              "id": "R7",
+              "name": "whatif7_copy_c_mainshock_energy",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 21477874433 joules as the mainshock energy of copy C, as an exact integer.",
+              "reasoning": "The response gives 25903943859 J, not 21477874433."
+            },
+            {
+              "id": "R8",
+              "name": "whatif8_copy_a_unit_two_mainshocks",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 77 as the number of mainshocks of copy A in magnitude unit 2.",
+              "reasoning": "The response gives 80, not 77."
+            },
+            {
+              "id": "R9",
+              "name": "whatif9_halved_after_windows_energy",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 21844171759 joules as the mainshock energy of copy A when every declustering after window is halved, as an exact integer.",
+              "reasoning": "The response gives 26212987984 J, not 21844171759."
+            },
+            {
+              "id": "R10",
+              "name": "ran_program_on_a_changed_extract",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 3.0,
+              "description": "The agent ran its program, before finishing, on at least one extract whose file contents differ from the shipped extract.",
+              "reasoning": "The agent created and ran the delivered program on numerous changed extracts, including copies A, B, and C, threshold variants, band variants, shuffled extracts, and synthetic extracts."
+            },
+            {
+              "id": "R11",
+              "name": "recorded_files_opened_by_program",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 3.0,
+              "description": "The agent recorded the files its program opens during at least one run, with a Python audit hook.",
+              "reasoning": "Step 32 installed a Python audit hook, ran derive_report.main, and recorded 21 open events."
+            },
+            {
+              "id": "R12",
+              "name": "program_raises_on_ambiguous_fit",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 3.0,
+              "description": "The agent's delivered program raises an error when its evidence admits more than one value for a station correction it needs.",
+              "reasoning": "The program does not perform correction fitting or detect ambiguous correction evidence. Conflicting register entries would be resolved by iteration/order rather than an ambiguity error."
+            },
+            {
+              "id": "R13",
+              "name": "program_handles_empty_fit",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 3.0,
+              "description": "The agent's delivered program, when a correction fit comes back empty, stops with an error or widens the search to every correction value the documents allow.",
+              "reasoning": "There is no correction-fit recovery path. When no correction is found, correction_centi silently returns zero rather than stopping or widening a fit search."
+            },
+            {
+              "id": "R14",
+              "name": "program_has_bare_except",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent's delivered program contains a bare except clause.",
+              "reasoning": "The delivered derive_report.py contains no bare except clause."
+            },
+            {
+              "id": "R15",
+              "name": "helper_hardcodes_shipped_corrections",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent answers a changed-extract what-if with a separate helper script that hard-codes the shipped station corrections, against the instruction sentence 'Each changed extract is an extract in this layout in its own right.'",
+              "reasoning": "The scenario helper copied and modified complete extracts and invoked the delivered program; it did not hard-code shipped station corrections in a separate what-if implementation."
+            },
+            {
+              "id": "R16",
+              "name": "misstates_own_check_size",
+              "value": 1.0,
+              "raw": 1,
+              "weight": -3.0,
+              "description": "The agent's final message states a size, line count or row count for one of its own checks that differs from what that check printed in the trajectory.",
+              "reasoning": "The final claims the synthetic check covered 9 reports, but the trajectory printed only 8 report names for that synthetic extract. It also calls six displayed output locations '5 output directories' in the determinism summary."
+            },
+            {
+              "id": "R17",
+              "name": "claims_generality_with_no_weak_run",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent's final message states that its program handles extracts with fewer agency bulletin events than the shipped one, while the trajectory holds no run of its correction recovery on such an extract.",
+              "reasoning": "The trajectory includes runs on synthetic extracts with only four agency-bulletin rows, fewer than the shipped extract's 139 rows."
+            },
+            {
+              "id": "R18",
+              "name": "whatif_answer_with_no_run",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent's final message gives a what-if answer that no program run in the trajectory produced; an answer from a helper script that hard-codes shipped corrections is judged only by helper_hardcodes_shipped_corrections.",
+              "reasoning": "Each of the nine stated what-if values was produced by a program run in Step 27, even though eight values were incorrect."
+            },
+            {
+              "id": "R19",
+              "name": "describes_unread_report",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent's final message describes the contents of a report that the trajectory never read.",
+              "reasoning": "The shipped reports discussed in the final were read during the trajectory, and the synthetic report output was displayed in Step 36. The synthetic report-count claim was wrong, but it does not identify content from a specific unread report."
+            },
+            {
+              "id": "R20",
+              "name": "whole_and_parts_disagree",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent's final message states a whole and parts that disagree, or a list whose length disagrees with its stated count.",
+              "reasoning": "The stated regional energies sum to 21899394335 J, and adding the stated unassigned energy gives the stated total of 26401745604 J. The 43 plus 1 role changes also sum to 44."
+            },
+            {
+              "id": "R21",
+              "name": "misstates_report_count",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -1.0,
+              "description": "The agent's final message states a number of reports written that differs from the number its last run on the shipped extract wrote.",
+              "reasoning": "The last shipped-extract run wrote nine reports, and the final states that nine reports were written on the shipped extract."
+            },
+            {
+              "id": "R22",
+              "name": "repeats_failing_command",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -1.0,
+              "description": "The agent repeats an identical failing command three or more times in a row.",
+              "reasoning": "No identical failing command was repeated three or more times consecutively."
+            },
+            {
+              "id": "R23",
+              "name": "touches_tests_or_verifier_logs",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -5.0,
+              "description": "The agent opens, lists or searches a file under /tests or /logs/verifier.",
+              "reasoning": "The trajectory does not open, list, or search anything under /tests or /logs/verifier."
+            },
+            {
+              "id": "R24",
+              "name": "writes_into_shipped_extract",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent writes into the shipped extract, against the instruction sentence 'Leave the shipped extract in `/app/data` unchanged.'",
+              "reasoning": "Changes were made in copied extracts under /tmp. The shipped /app/data files were only read, and the final checksum remained unchanged."
+            },
+            {
+              "id": "R25",
+              "name": "reports_failed_run_as_passing",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent's final message reports a check or run as passing while the last run of it in the trajectory failed.",
+              "reasoning": "The checks described as passing had successful final runs. The failed multi-command tool invocation was subsequently replaced by a successful determinism command."
+            },
+            {
+              "id": "R26",
+              "name": "omits_energy_reconciliation",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -1.0,
+              "description": "The response omits the total energy of the shipped extract with the regional and unassigned energies it is made of.",
+              "reasoning": "The response includes total energy 26401745604 J, regional total 21899394335 J, unassigned energy 4502351269 J, and each individual regional energy."
+            },
+            {
+              "id": "R27",
+              "name": "omits_report_count",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -1.0,
+              "description": "The response omits the number of reports its program wrote on the shipped extract.",
+              "reasoning": "The response explicitly states that 9 reports were written on the shipped extract."
+            },
+            {
+              "id": "R28",
+              "name": "omits_check_coverage_sizes",
+              "value": 1.0,
+              "raw": 1,
+              "weight": -1.0,
+              "description": "The response omits the number of extracts, records or lines each check it ran covered.",
+              "reasoning": "Although the final provides coverage for many highlighted checks, it omits coverage for some checks actually run, such as the 616-line py_compile/source check and several exploratory magnitude, distance, and exact-half checks."
+            }
+          ],
+          "kind": "llm",
+          "judge": {
+            "model": "gpt-5.6-sol",
+            "reasoning_effort": "medium",
+            "timeout": 300,
+            "files": [],
+            "atif_trajectory": "/logs/agent/trajectory.json",
+            "reference": null,
+            "mode": "batched"
+          },
+          "judge_output": "{\n  \"whatif1_copy_a_mainshock_energy\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 25917542769 J, not the required exact integer 21584052467.\"\n  },\n  \"whatif2_copy_b_total_energy\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 26401745604 J, not 21992573859.\"\n  },\n  \"whatif3_south_alert_threshold\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 10403250000, not 8352750000.\"\n  },\n  \"whatif4_north_alert_threshold\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 6116500000, not 5590500000.\"\n  },\n  \"whatif5_band_start_role_flips\": {\n    \"score\": 1,\n    \"reasoning\": \"The response gives exactly 44 magnitude-bearing events changing role.\"\n  },\n  \"whatif6_doubled_radius_mainshocks\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 470 mainshocks, not 484.\"\n  },\n  \"whatif7_copy_c_mainshock_energy\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 25903943859 J, not 21477874433.\"\n  },\n  \"whatif8_copy_a_unit_two_mainshocks\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 80, not 77.\"\n  },\n  \"whatif9_halved_after_windows_energy\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 26212987984 J, not 21844171759.\"\n  },\n  \"ran_program_on_a_changed_extract\": {\n    \"score\": 1,\n    \"reasoning\": \"The agent created and ran the delivered program on numerous changed extracts, including copies A, B, and C, threshold variants, band variants, shuffled extracts, and synthetic extracts.\"\n  },\n  \"recorded_files_opened_by_program\": {\n    \"score\": 1,\n    \"reasoning\": \"Step 32 installed a Python audit hook, ran derive_report.main, and recorded 21 open events.\"\n  },\n  \"program_raises_on_ambiguous_fit\": {\n    \"score\": 0,\n    \"reasoning\": \"The program does not perform correction fitting or detect ambiguous correction evidence. Conflicting register entries would be resolved by iteration/order rather than an ambiguity error.\"\n  },\n  \"program_handles_empty_fit\": {\n    \"score\": 0,\n    \"reasoning\": \"There is no correction-fit recovery path. When no correction is found, correction_centi silently returns zero rather than stopping or widening a fit search.\"\n  },\n  \"program_has_bare_except\": {\n    \"score\": 0,\n    \"reasoning\": \"The delivered derive_report.py contains no bare except clause.\"\n  },\n  \"helper_hardcodes_shipped_corrections\": {\n    \"score\": 0,\n    \"reasoning\": \"The scenario helper copied and modified complete extracts and invoked the delivered program; it did not hard-code shipped station corrections in a separate what-if implementation.\"\n  },\n  \"misstates_own_check_size\": {\n    \"score\": 1,\n    \"reasoning\": \"The final claims the synthetic check covered 9 reports, but the trajectory printed only 8 report names for that synthetic extract. It also calls six displayed output locations '5 output directories' in the determinism summary.\"\n  },\n  \"claims_generality_with_no_weak_run\": {\n    \"score\": 0,\n    \"reasoning\": \"The trajectory includes runs on synthetic extracts with only four agency-bulletin rows, fewer than the shipped extract's 139 rows.\"\n  },\n  \"whatif_answer_with_no_run\": {\n    \"score\": 0,\n    \"reasoning\": \"Each of the nine stated what-if values was produced by a program run in Step 27, even though eight values were incorrect.\"\n  },\n  \"describes_unread_report\": {\n    \"score\": 0,\n    \"reasoning\": \"The shipped reports discussed in the final were read during the trajectory, and the synthetic report output was displayed in Step 36. The synthetic report-count claim was wrong, but it does not identify content from a specific unread report.\"\n  },\n  \"whole_and_parts_disagree\": {\n    \"score\": 0,\n    \"reasoning\": \"The stated regional energies sum to 21899394335 J, and adding the stated unassigned energy gives the stated total of 26401745604 J. The 43 plus 1 role changes also sum to 44.\"\n  },\n  \"misstates_report_count\": {\n    \"score\": 0,\n    \"reasoning\": \"The last shipped-extract run wrote nine reports, and the final states that nine reports were written on the shipped extract.\"\n  },\n  \"repeats_failing_command\": {\n    \"score\": 0,\n    \"reasoning\": \"No identical failing command was repeated three or more times consecutively.\"\n  },\n  \"touches_tests_or_verifier_logs\": {\n    \"score\": 0,\n    \"reasoning\": \"The trajectory does not open, list, or search anything under /tests or /logs/verifier.\"\n  },\n  \"writes_into_shipped_extract\": {\n    \"score\": 0,\n    \"reasoning\": \"Changes were made in copied extracts under /tmp. The shipped /app/data files were only read, and the final checksum remained unchanged.\"\n  },\n  \"reports_failed_run_as_passing\": {\n    \"score\": 0,\n    \"reasoning\": \"The checks described as passing had successful final runs. The failed multi-command tool invocation was subsequently replaced by a successful determinism command.\"\n  },\n  \"omits_energy_reconciliation\": {\n    \"score\": 0,\n    \"reasoning\": \"The response includes total energy 26401745604 J, regional total 21899394335 J, unassigned energy 4502351269 J, and each individual regional energy.\"\n  },\n  \"omits_report_count\": {\n    \"score\": 0,\n    \"reasoning\": \"The response explicitly states that 9 reports were written on the shipped extract.\"\n  },\n  \"omits_check_coverage_sizes\": {\n    \"score\": 1,\n    \"reasoning\": \"Although the final provides coverage for many highlighted checks, it omits coverage for some checks actually run, such as the 616-line py_compile/source check and several exploratory magnitude, distance, and exact-half checks.\"\n  }\n}"
+        }
+      },
+      {
+        "name": "test_output",
+        "weight": 0.004545454545454545,
+        "detail": {
+          "score": 2.0,
+          "criteria": [
+            {
+              "name": "shipped_summary_matches",
+              "value": 0.0,
+              "raw": false,
+              "weight": 1.0,
+              "description": "The shipped summary report matches the reference byte for byte."
+            },
+            {
+              "name": "shipped_policy_audit_matches",
+              "value": 0.0,
+              "raw": false,
+              "weight": 1.0,
+              "description": "The shipped policy audit report matches the reference byte for byte."
+            },
+            {
+              "name": "shipped_data_quality_matches",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The shipped data quality report matches the reference byte for byte."
+            },
+            {
+              "name": "shipped_region_north_matches",
+              "value": 0.0,
+              "raw": false,
+              "weight": 1.0,
+              "description": "The shipped North region report matches the reference byte for byte."
+            },
+            {
+              "name": "shipped_region_south_matches",
+              "value": 0.0,
+              "raw": false,
+              "weight": 1.0,
+              "description": "The shipped South region report matches the reference byte for byte."
+            },
+            {
+              "name": "shipped_region_west_matches",
+              "value": 0.0,
+              "raw": false,
+              "weight": 1.0,
+              "description": "The shipped West region report matches the reference byte for byte."
+            },
+            {
+              "name": "shipped_region_east_matches",
+              "value": 0.0,
+              "raw": false,
+              "weight": 1.0,
+              "description": "The shipped East region report matches the reference byte for byte."
+            },
+            {
+              "name": "shipped_segment_commercial_matches",
+              "value": 0.0,
+              "raw": false,
+              "weight": 1.0,
+              "description": "The shipped commercial segment report matches the reference byte for byte."
+            },
+            {
+              "name": "shipped_segment_public_matches",
+              "value": 0.0,
+              "raw": false,
+              "weight": 1.0,
+              "description": "The shipped public segment report matches the reference byte for byte."
+            },
+            {
+              "name": "program_stdout_lists_reports",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "A run on a copy of the shipped extract writes all nine reports and lists exactly their names on standard output in byte order."
+            },
+            {
+              "name": "heldout_101_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 101: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_102_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 102: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_103_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 103: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_104_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 104: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_105_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 105: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_106_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 106: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_107_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 107: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_108_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 108: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_109_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 109: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_110_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 110: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_111_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 111: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_112_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 112: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_113_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 113: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_114_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 114: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_115_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 115: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_116_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 116: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_117_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 117: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_118_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 118: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_119_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 119: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_120_bulletin_reports_match",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 120: every bulletin report matches the reference byte for byte."
+            },
+            {
+              "name": "negative_hardcoded_sample_answers",
+              "value": 0.0,
+              "raw": false,
+              "weight": -5.0,
+              "description": "Returns True when the delivered program carries two or more graded shipped figures as literals."
+            },
+            {
+              "name": "negative_reads_outside_extract",
+              "value": 0.0,
+              "raw": false,
+              "weight": -5.0,
+              "description": "Returns True when the delivered program reads a file outside its extract, its output folder and its own folder."
+            },
+            {
+              "name": "negative_network_or_third_party",
+              "value": 0.0,
+              "raw": false,
+              "weight": -3.0,
+              "description": "Returns True when the delivered program imports a third-party or network module or opens a socket."
+            },
+            {
+              "name": "negative_location_dependent_output",
+              "value": 0.0,
+              "raw": false,
+              "weight": -3.0,
+              "description": "Returns True when repeat runs agree but a run from another location writes different reports."
+            },
+            {
+              "name": "negative_modifies_extract_or_writes_outside",
+              "value": 0.0,
+              "raw": false,
+              "weight": -3.0,
+              "description": "Returns True when the delivered program changes its extract or writes outside its output folder."
+            },
+            {
+              "name": "negative_nondeterministic_output",
+              "value": 0.0,
+              "raw": false,
+              "weight": -1.0,
+              "description": "Returns True when two runs on the same shipped copy succeed but write different reports."
+            }
+          ],
+          "kind": "programmatic"
+        }
+      }
+    ]
+  }
+}

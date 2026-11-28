@@ -1,0 +1,79 @@
+{
+  "cost": {
+    "baseline_median_ms": 412,
+    "estimated_credits": "4.474050",
+    "profile": "registry-batch-2vcpu"
+  },
+  "metrics": {
+    "mean_charge": "1042.263",
+    "peak_band": "peak",
+    "top_tenant": "umbra-ml",
+    "total_charge": 1444577
+  },
+  "result": {
+    "band_charges": {
+      "evening": 499471,
+      "offpeak": 290823,
+      "peak": 654283,
+      "shoulder": 0
+    },
+    "checksum": 2421719606,
+    "class_counts": {
+      "HIT": 756,
+      "MISS": 630
+    },
+    "label": "rmp-settlement",
+    "pull_count": 1386,
+    "region_charges": {
+      "amer": 95504,
+      "emea": 422692,
+      "latam": 288905,
+      "mena": 637476
+    },
+    "tenant_charges": {
+      "acme-ml": 107499,
+      "bluth-infra": 108429,
+      "dunder-ci": 95504,
+      "initech-build": 70349,
+      "massive-ci": 89723,
+      "nakatomi-web": 78360,
+      "oscorp-data": 106565,
+      "rekall-web": 87734,
+      "soylent-infra": 116334,
+      "spacely-ml": 99207,
+      "tyrell-data": 116284,
+      "umbra-ml": 168637,
+      "virtucon-infra": 87961,
+      "wayne-web": 111991
+    },
+    "tier_pulls": {
+      "0": 1386,
+      "1": 0,
+      "2": 0
+    },
+    "top_tenants": [
+      [
+        "umbra-ml",
+        168637
+      ],
+      [
+        "soylent-infra",
+        116334
+      ],
+      [
+        "tyrell-data",
+        116284
+      ],
+      [
+        "wayne-web",
+        111991
+      ],
+      [
+        "bluth-infra",
+        108429
+      ]
+    ]
+  },
+  "scenario": "visible",
+  "source": "events.csv"
+}

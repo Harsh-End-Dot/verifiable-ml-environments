@@ -1,0 +1,6 @@
+{
+  "min_stations": 3,
+  "max_distance_km": 42,
+  "residual_alert_centi": 10,
+  "region_energy_alert_j": 3659500000
+}

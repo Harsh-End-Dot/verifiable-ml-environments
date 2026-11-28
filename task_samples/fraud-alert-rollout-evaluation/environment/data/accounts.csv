@@ -1,0 +1,409 @@
+account_id,region,segment,opened_on
+AC-12194,east,corporate,2025-11-03
+AC-81876,south,consumer,2025-08-04
+AC-38906,east,consumer,2025-11-03
+AC-11074,south,enterprise,2025-04-04
+AC-59322,west,ENTERPRISE ,2025-03-09
+AC-84349,central,enterprise,2025-06-16
+AC-34157, North,smb,2025-12-02
+AC-69041,east,consumer,2025-04-15
+AC-52285,west,corporate,2025-12-04
+AC-44440,west,enterprise,2025-09-11
+AC-78195,east,consumer,2025-03-09
+AC-35972, Central,CONSUMER ,2025-11-20
+AC-35153,central,enterprise,2025-02-15
+AC-29485,north,CONSUMER ,2025-08-12
+AC-13067,south,consumer,2025-10-13
+AC-82035,central,corporate,2025-08-20
+AC-19494, East,SMB ,2025-04-28
+AC-75269,west,consumer,2025-08-03
+AC-13365, Central,consumer,2025-08-14
+AC-29104, East,consumer,2025-06-11
+AC-13445,west,enterprise,2025-01-06
+AC-67759,north,enterprise,2025-09-28
+AC-44191,central,smb,2025-01-06
+AC-31393,east,corporate,2025-11-20
+AC-83906,west,consumer,2025-04-17
+AC-42542,north,consumer,2025-01-21
+AC-80479,south,consumer,2025-09-17
+AC-37904,central,corporate,2025-06-08
+AC-84135,west,enterprise,2025-12-03
+AC-68518,south,corporate,2025-07-01
+AC-39627, East,smb,2025-06-20
+AC-38030,east,enterprise,2025-07-05
+AC-70243, West,enterprise,2025-04-16
+AC-73029,central,consumer,2025-12-09
+AC-71046,west,corporate,2025-07-28
+AC-66813,central,corporate,2025-02-13
+AC-12712,west,enterprise,2025-12-24
+AC-40552, North,corporate,2025-01-25
+AC-37012,west,corporate,2025-08-18
+AC-18594,north,corporate,2025-04-14
+AC-37565,north,ENTERPRISE ,2025-04-05
+AC-66517,north,enterprise,2025-07-22
+AC-10909,central,enterprise,2025-01-23
+AC-67142,central,enterprise,2025-04-11
+AC-72679,north,consumer,2025-05-28
+AC-75604,west,consumer,2025-07-26
+AC-31195,central,corporate,2025-11-27
+AC-59822, North,consumer,2025-01-12
+AC-80030,north,corporate,2025-10-15
+AC-59926,west,enterprise,2025-12-05
+AC-78818,central,enterprise,2025-06-24
+AC-43956, Central,consumer,2025-05-14
+AC-19907,central,enterprise,2025-12-16
+AC-43868, Central,consumer,2025-07-23
+AC-47762,east,consumer,2025-06-06
+AC-31340,north,consumer,2025-03-15
+AC-27129,north,consumer,2025-03-22
+AC-56232,east,consumer,2025-08-25
+AC-58833,central,consumer,2025-05-28
+AC-26856,south,corporate,2025-11-06
+AC-16306,west,enterprise,2025-10-08
+AC-73585,south,CORPORATE ,2025-12-17
+AC-17866,central,consumer,2025-02-25
+AC-67983,west,consumer,2025-01-24
+AC-29344,south,consumer,2025-05-17
+AC-63059,central,consumer,2025-08-23
+AC-47196,south,corporate,2025-04-16
+AC-50491,east,consumer,2025-05-23
+AC-38990, South,consumer,2025-06-07
+AC-47412,north,consumer,2025-07-24
+AC-14519,west,consumer,2025-08-01
+AC-62612, East,consumer,2025-04-28
+AC-57658,south,smb,2025-02-20
+AC-32528,central,enterprise,2025-12-20
+AC-38897,south,smb,2025-02-25
+AC-29167,central,corporate,2025-09-13
+AC-30852,central,corporate,2025-03-26
+AC-15996,central,enterprise,2025-04-11
+AC-40487,north,enterprise,2025-12-25
+AC-22974,south,enterprise,2025-11-07
+AC-17175,central,consumer,2025-03-27
+AC-38755,east,CORPORATE ,2025-07-19
+AC-34383,east,consumer,2025-08-27
+AC-37208,central,ENTERPRISE ,2025-04-11
+AC-57004,west,consumer,2025-12-27
+AC-15372,east,consumer,2025-04-27
+AC-99442,west,corporate,2025-10-09
+AC-70184,north,corporate,2025-12-13
+AC-84289,central,consumer,2025-11-07
+AC-69890,north,smb,2025-01-23
+AC-17339,north,corporate,2025-02-17
+AC-82103,central,corporate,2025-06-15
+AC-68043,east,consumer,2025-08-01
+AC-41424, West,corporate,2025-01-24
+AC-18965,south,consumer,2025-01-14
+AC-49752,east,CORPORATE ,2025-07-07
+AC-30639,east,corporate,2025-10-20
+AC-40904,east,CORPORATE ,2025-04-23
+AC-11934,south,corporate,2025-09-12
+AC-38518,central,corporate,2025-02-20
+AC-28561,west,corporate,2025-07-28
+AC-12917, Central,corporate,2025-04-01
+AC-74079,north,CORPORATE ,2025-10-04
+AC-52390,east,consumer,2025-06-13
+AC-39054,east,ENTERPRISE ,2025-09-08
+AC-42424,central,consumer,2025-01-15
+AC-12792,west,consumer,2025-06-06
+AC-21947,central,smb,2025-07-28
+AC-50964,south,consumer,2025-11-20
+AC-74585, East,corporate,2025-07-11
+AC-76555,central,SMB ,2025-11-17
+AC-62403, North,corporate,2025-04-01
+AC-72954,south,consumer,2025-11-15
+AC-98890, South,consumer,2025-02-28
+AC-83269,east,ENTERPRISE ,2025-02-27
+AC-37690,central,consumer,2025-09-06
+AC-69384,north,enterprise,2025-06-15
+AC-23435,south,corporate,2025-01-14
+AC-24034,west,corporate,2025-01-01
+AC-39355,central,corporate,2025-10-26
+AC-50927,south,enterprise,2025-04-21
+AC-55367, South,consumer,2025-04-21
+AC-41681,east,consumer,2025-05-14
+AC-43329,west,enterprise,2025-12-25
+AC-15064, North,smb,2025-04-12
+AC-75177,east,corporate,2025-09-04
+AC-51676,west,smb,2025-09-10
+AC-38287,north,enterprise,2025-09-03
+AC-52576,north,enterprise,2025-09-25
+AC-40605,central,smb,2025-12-13
+AC-26672,south,consumer,2025-11-24
+AC-89897,south,consumer,2025-01-24
+AC-87208,north,corporate,2025-09-25
+AC-29462,south,smb,2025-02-16
+AC-59312,east,enterprise,2025-07-06
+AC-90300,central,consumer,2025-10-23
+AC-47430,central,smb,2025-07-12
+AC-65659,south,smb,2025-05-18
+AC-17421,east,corporate,2025-06-25
+AC-51871, North,consumer,2025-09-19
+AC-90655,north,corporate,2025-11-03
+AC-15334,north,ENTERPRISE ,2025-05-08
+AC-75405,west,CONSUMER ,2025-04-15
+AC-73939,south,ENTERPRISE ,2025-05-18
+AC-13004, East,corporate,2025-09-23
+AC-98982,south,consumer,2025-04-24
+AC-32147,north,corporate,2025-03-05
+AC-88795,south,corporate,2025-07-21
+AC-68271,west,consumer,2025-03-17
+AC-28441,west,enterprise,2025-08-04
+AC-44976,north,consumer,2025-03-25
+AC-79511,south,enterprise,2025-06-08
+AC-76299,east,smb,2025-08-21
+AC-39084,north,consumer,2025-12-15
+AC-83432,north,enterprise,2025-11-23
+AC-33330,south,consumer,2025-12-05
+AC-70469,east,consumer,2025-06-09
+AC-97422,north,enterprise,2025-12-06
+AC-15896,north,enterprise,2025-01-19
+AC-31182,east,enterprise,2025-03-11
+AC-65776,south,smb,2025-04-07
+AC-57589,west,consumer,2025-04-17
+AC-74198,central,consumer,2025-10-15
+AC-73459,east,corporate,2025-03-27
+AC-49184,south,corporate,2025-11-27
+AC-13839,west,consumer,2025-05-28
+AC-78072,east,smb,2025-02-21
+AC-27938,west,consumer,2025-11-14
+AC-76494,central,enterprise,2025-11-09
+AC-75777,west,consumer,2025-10-06
+AC-66478, East,consumer,2025-02-04
+AC-45467,south,consumer,2025-02-01
+AC-28768,east,consumer,2025-09-13
+AC-31027,north,enterprise,2025-04-23
+AC-67289, North,CONSUMER ,2025-07-24
+AC-49432,central,corporate,2025-01-05
+AC-20157,south,CORPORATE ,2025-08-22
+AC-80092, North,consumer,2025-09-12
+AC-55291,north,consumer,2025-03-23
+AC-55739,central,smb,2025-05-22
+AC-40918,central,CORPORATE ,2025-08-20
+AC-50421,south,corporate,2025-11-13
+AC-41975,central,ENTERPRISE ,2025-07-09
+AC-24731, Central,smb,2025-10-18
+AC-31901,north,corporate,2025-12-17
+AC-97694,central,enterprise,2025-04-21
+AC-12418,central,corporate,2025-04-10
+AC-39423,west,enterprise,2025-01-09
+AC-63583,west,corporate,2025-05-01
+AC-80701,central,corporate,2025-09-23
+AC-24052,south,consumer,2025-02-01
+AC-12183,east,consumer,2025-04-23
+AC-79497,central,consumer,2025-03-06
+AC-36246,east,enterprise,2025-12-13
+AC-59297,east,corporate,2025-01-05
+AC-22831,central,corporate,2025-08-05
+AC-70876,central,SMB ,2025-09-16
+AC-25821,west,consumer,2025-08-19
+AC-54933,central,enterprise,2025-12-23
+AC-43042,central,consumer,2025-05-01
+AC-67600,north,smb,2025-05-28
+AC-70412, North,corporate,2025-06-09
+AC-62086,central,smb,2025-05-25
+AC-13853,south,consumer,2025-02-04
+AC-69913,west,corporate,2025-08-16
+AC-66898,south,consumer,2025-01-26
+AC-83256,north,enterprise,2025-10-27
+AC-15438,central,consumer,2025-08-27
+AC-47489,central,ENTERPRISE ,2025-03-25
+AC-10269,west,smb,2025-09-28
+AC-56227, Central,enterprise,2025-12-07
+AC-82333,north,corporate,2025-03-19
+AC-10603, Central,corporate,2025-03-03
+AC-54222,west,corporate,2025-12-14
+AC-53143,north,corporate,2025-10-21
+AC-53716, West,consumer,2025-07-06
+AC-86871,north,corporate,2025-08-01
+AC-31133,central,smb,2025-11-05
+AC-25914,east,corporate,2025-03-21
+AC-51061,south,enterprise,2025-06-19
+AC-81698,central,consumer,2025-02-24
+AC-37496,east,smb,2025-01-04
+AC-24856,central,enterprise,2025-06-13
+AC-77199,north,CONSUMER ,2025-04-09
+AC-44486,north,enterprise,2025-01-24
+AC-13902,central,consumer,2025-05-28
+AC-19983,central,enterprise,2025-11-12
+AC-16079,east,enterprise,2025-06-09
+AC-33342,west,corporate,2025-05-06
+AC-76240,central,enterprise,2025-12-01
+AC-15163,east,enterprise,2025-12-12
+AC-59519,west,consumer,2025-04-19
+AC-38915,east,smb,2025-05-21
+AC-69926,south,consumer,2025-03-15
+AC-86009,central,enterprise,2025-10-01
+AC-69819,central,corporate,2025-02-07
+AC-46766,north,enterprise,2025-02-16
+AC-78828,central,consumer,2025-09-02
+AC-44675,north,consumer,2025-05-06
+AC-34251,central,corporate,2025-11-17
+AC-47569, East,enterprise,2025-12-21
+AC-27610,north,consumer,2025-07-10
+AC-81683,north,corporate,2025-01-09
+AC-20884,east,SMB ,2025-07-10
+AC-15386, East,enterprise,2025-01-18
+AC-50996,central,smb,2025-06-07
+AC-15071,central,consumer,2025-05-12
+AC-30388,central,enterprise,2025-07-12
+AC-13025,south,CONSUMER ,2025-03-05
+AC-18087,south,smb,2025-07-20
+AC-52659,north,enterprise,2025-11-25
+AC-11002,east,consumer,2025-01-21
+AC-77167,central,consumer,2025-08-15
+AC-23699,east,enterprise,2025-07-07
+AC-12639, West,corporate,2025-02-28
+AC-54088,west,consumer,2025-08-24
+AC-36906,east,consumer,2025-07-10
+AC-46725, North,consumer,2025-04-24
+AC-20029,central,consumer,2025-06-21
+AC-66355,north,consumer,2025-09-01
+AC-84713,south,consumer,2025-09-15
+AC-45589,central,corporate,2025-10-12
+AC-17171,north,corporate,2025-03-22
+AC-54738, West,consumer,2025-10-22
+AC-36018,east,consumer,2025-08-14
+AC-76937, South,consumer,2025-10-20
+AC-54772,central,consumer,2025-11-02
+AC-21239,central,CONSUMER ,2025-06-20
+AC-97951,west,CONSUMER ,2025-03-25
+AC-41165,west,consumer,2025-04-16
+AC-81880,east,consumer,2025-11-24
+AC-98203,central,enterprise,2025-11-07
+AC-87318,west,corporate,2025-02-07
+AC-15324,central,corporate,2025-05-25
+AC-82082,south,consumer,2025-04-03
+AC-87813,west,corporate,2025-08-23
+AC-11094,central,smb,2025-12-13
+AC-76012,west,consumer,2025-04-17
+AC-42991,east,consumer,2025-08-25
+AC-29411,south,corporate,2025-10-12
+AC-52810,south,corporate,2025-07-12
+AC-58651,central,enterprise,2025-12-26
+AC-29613,north,smb,2025-08-18
+AC-40283,north,enterprise,2025-07-16
+AC-66540,south,consumer,2025-05-05
+AC-71749,south,smb,2025-08-26
+AC-29530,east,smb,2025-07-24
+AC-57571,south,corporate,2025-07-23
+AC-53499, West,enterprise,2025-12-20
+AC-66237,south,smb,2025-01-01
+AC-43563,west,corporate,2025-02-01
+AC-76211,south,consumer,2025-01-11
+AC-53762,north,consumer,2025-05-01
+AC-78035,north,consumer,2025-11-04
+AC-19026,central,consumer,2025-03-13
+AC-10949,west,enterprise,2025-11-12
+AC-30057,south,consumer,2025-06-09
+AC-32073,south,corporate,2025-06-28
+AC-35060,west,consumer,2025-09-22
+AC-59250,east,smb,2025-09-24
+AC-82564,south,consumer,2025-02-11
+AC-47288, West,corporate,2025-04-16
+AC-47420,east,enterprise,2025-02-02
+AC-46793,east,enterprise,2025-08-04
+AC-35927,west,CORPORATE ,2025-06-11
+AC-51330,east,consumer,2025-01-27
+AC-11170,west,enterprise,2025-11-10
+AC-86558,east,smb,2025-10-17
+AC-37508,east,enterprise,2025-09-01
+AC-77674,east,enterprise,2025-04-09
+AC-21057,central,consumer,2025-03-01
+AC-59938,west,ENTERPRISE ,2025-01-23
+AC-85363,north,corporate,2025-05-17
+AC-16892,west,consumer,2025-12-23
+AC-33120,north,corporate,2025-05-02
+AC-46907,west,consumer,2025-01-13
+AC-72705,central,enterprise,2025-06-28
+AC-51554,east,consumer,2025-09-08
+AC-60911,south,consumer,2025-10-20
+AC-37656,central,corporate,2025-08-05
+AC-77736,west,enterprise,2025-09-25
+AC-88065,west,CONSUMER ,2025-03-20
+AC-26496,central,consumer,2025-04-17
+AC-36012, North,corporate,2025-10-19
+AC-17172,central,corporate,2025-03-05
+AC-52962,south,consumer,2025-03-25
+AC-24353,central,corporate,2025-08-27
+AC-12532, North,enterprise,2025-12-01
+AC-70642,central,corporate,2025-06-18
+AC-17131,north,consumer,2025-12-05
+AC-39156,central,corporate,2025-02-06
+AC-80981,east,SMB ,2025-01-08
+AC-73138,west,enterprise,2025-02-16
+AC-15756, Central,corporate,2025-11-02
+AC-68619,central,corporate,2025-10-07
+AC-65626,central,consumer,2025-05-08
+AC-32817,south,consumer,2025-11-06
+AC-78720, East,consumer,2025-12-28
+AC-75267,east,consumer,2025-06-10
+AC-84201,north,smb,2025-07-02
+AC-22017,east,corporate,2025-07-13
+AC-43872,central,smb,2025-10-10
+AC-38215,central,enterprise,2025-05-17
+AC-12605,east,smb,2025-07-22
+AC-55229,east,consumer,2025-10-07
+AC-18233,south,consumer,2025-05-22
+AC-62690,north,smb,2025-11-09
+AC-33009,north,corporate,2025-11-17
+AC-49566,south,enterprise,2025-06-21
+AC-66122,west,smb,2025-02-07
+AC-23844,north,CONSUMER ,2025-01-02
+AC-54486,east,enterprise,2025-09-25
+AC-82604,west,smb,2025-07-24
+AC-74432, South,enterprise,2025-10-24
+AC-21250,central,consumer,2025-04-17
+AC-41617,south,corporate,2025-04-21
+AC-15019,north,consumer,2025-06-06
+AC-99037,south,SMB ,2025-01-12
+AC-64461,west,enterprise,2025-10-18
+AC-31614,north,consumer,2025-01-23
+AC-39609, Central,corporate,2025-01-02
+AC-56024,south,CORPORATE ,2025-09-13
+AC-54351,central,consumer,2025-01-11
+AC-31179, West,corporate,2025-01-06
+AC-47525,south,corporate,2025-03-11
+AC-10566,north,CONSUMER ,2025-08-17
+AC-28106,east,corporate,2025-07-07
+AC-49284,south,enterprise,2025-10-11
+AC-76222,east,consumer,2025-04-02
+AC-16399,central,consumer,2025-05-28
+AC-69147,east,consumer,2025-06-25
+AC-79284, North,enterprise,2025-02-17
+AC-58709,north,consumer,2025-10-28
+AC-97430,central,CONSUMER ,2025-02-16
+AC-28974,west,CORPORATE ,2025-12-19
+AC-82545,north,consumer,2025-07-28
+AC-62406,east,consumer,2025-03-11
+AC-77647,west,consumer,2025-03-16
+AC-88407,south,corporate,2025-02-21
+AC-52344,west,corporate,2025-09-10
+AC-68477,central,enterprise,2025-08-01
+AC-12900,north,corporate,2025-12-08
+AC-87382,south,ENTERPRISE ,2025-08-07
+AC-90503,north,consumer,2025-02-21
+AC-73992,central,CONSUMER ,2025-06-16
+AC-83522,east,smb,2025-06-07
+AC-42596,south,consumer,2025-04-11
+AC-71564,central,corporate,2025-09-05
+AC-22581,south,consumer,2025-03-24
+AC-10347, West,consumer,2025-01-25
+AC-24036,south,smb,2025-10-22
+AC-90365,north,corporate,2025-12-15
+AC-39570,south,SMB ,2025-01-12
+AC-82476,east,consumer,2025-02-10
+AC-63321,central,enterprise,2025-12-01
+AC-74286,south,consumer,2025-03-22
+AC-38435,central,consumer,2025-09-25
+AC-66029,central,consumer,2025-03-12
+AC-36203,east,corporate,2025-01-19
+AC-45485,west,smb,2025-11-16
+AC-80884,west,smb,2025-10-04
+AC-88893,central,consumer,2025-10-28
+AC-34584,west,enterprise,2025-03-10
+AC-76797,north,enterprise,2025-04-08
+AC-77223,east,enterprise,2025-12-09
+AC-99710,north,corporate,2025-06-18
+AC-27301, North,consumer,2025-06-09
+AC-56153,east,consumer,2025-08-08

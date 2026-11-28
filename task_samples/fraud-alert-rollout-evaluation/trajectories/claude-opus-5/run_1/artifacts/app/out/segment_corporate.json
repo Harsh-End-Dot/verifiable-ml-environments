@@ -1,0 +1,17 @@
+{
+  "accounts": 107,
+  "alerts": 162,
+  "caught_cents": 4683695,
+  "dollar_recall_ppm": 738786,
+  "events": 2203,
+  "fn": 22,
+  "fp": 104,
+  "fraud_cents": 6339717,
+  "in_scope": true,
+  "precision_ppm": 358025,
+  "recall_ppm": 725000,
+  "segment": "corporate",
+  "suppressed": 2,
+  "tn": 2019,
+  "tp": 58
+}

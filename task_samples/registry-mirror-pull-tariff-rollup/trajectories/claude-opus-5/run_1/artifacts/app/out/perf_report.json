@@ -1,0 +1,18 @@
+{
+  "artifact_count": 10,
+  "baseline_name": "per-tenant rescans of every workload",
+  "benchmark_method": "repeated median of child CPU time relative to a per-tenant rescan baseline",
+  "design_relative_median": 0.35,
+  "hardware_profile": "registry-batch-2vcpu",
+  "module": "/app/out/optimize.py",
+  "ok": true,
+  "relative_target": 0.7,
+  "scenario_count": 5,
+  "scenarios": [
+    "visible",
+    "peak",
+    "steady",
+    "burst",
+    "latency"
+  ]
+}

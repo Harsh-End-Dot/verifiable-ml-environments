@@ -1,0 +1,95 @@
+{
+  "alerts": 593,
+  "by_model_version": {
+    "pool-atl/fm-r42": {
+      "alerts": 55,
+      "events": 748,
+      "fn": 11,
+      "fp": 35,
+      "suppressed": 1,
+      "tn": 682,
+      "tp": 20
+    },
+    "pool-atl/fm-r43": {
+      "alerts": 57,
+      "events": 661,
+      "fn": 4,
+      "fp": 43,
+      "suppressed": 0,
+      "tn": 600,
+      "tp": 14
+    },
+    "pool-atl/fm-r44": {
+      "alerts": 109,
+      "events": 1430,
+      "fn": 17,
+      "fp": 62,
+      "suppressed": 1,
+      "tn": 1304,
+      "tp": 47
+    },
+    "pool-dfw/fm-r45": {
+      "alerts": 47,
+      "events": 645,
+      "fn": 6,
+      "fp": 26,
+      "suppressed": 1,
+      "tn": 592,
+      "tp": 21
+    },
+    "pool-dfw/fm-r46": {
+      "alerts": 142,
+      "events": 2300,
+      "fn": 22,
+      "fp": 92,
+      "suppressed": 0,
+      "tn": 2136,
+      "tp": 50
+    },
+    "pool-sea/fm-r47": {
+      "alerts": 20,
+      "events": 301,
+      "fn": 3,
+      "fp": 12,
+      "suppressed": 0,
+      "tn": 278,
+      "tp": 8
+    },
+    "pool-sea/fm-r48": {
+      "alerts": 80,
+      "events": 1081,
+      "fn": 7,
+      "fp": 51,
+      "suppressed": 0,
+      "tn": 994,
+      "tp": 29
+    },
+    "pool-sea/fm-r49": {
+      "alerts": 83,
+      "events": 1045,
+      "fn": 12,
+      "fp": 61,
+      "suppressed": 4,
+      "tn": 950,
+      "tp": 22
+    }
+  },
+  "caught_cents": 18643182,
+  "dollar_recall_ppm": 734570,
+  "events": 8211,
+  "fn": 82,
+  "fp": 382,
+  "fraud_cents": 25379732,
+  "period_end": "2026-09-09T00:00:00Z",
+  "period_start": "2026-09-07T00:00:00Z",
+  "precision_ppm": 355818,
+  "recall_ppm": 720137,
+  "segments_in_scope": [
+    "consumer",
+    "corporate",
+    "enterprise"
+  ],
+  "suppressed": 7,
+  "tn": 7536,
+  "tp": 211
+}

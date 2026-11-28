@@ -1,0 +1,183 @@
+schema_version = "1.0"
+
+[[requirement]]
+id = "REQ-01"
+statement = "The shipped extract's nine reports are written to /app/out exactly."
+instruction_quote = "run it on the shipped extract so that its reports are"
+observable = "artifact_content"
+graded_by = ["shipped_scenario_reports", "shipped_perf_report", "shipped_bottleneck_analysis", "shipped_recommendations", "shipped_data_quality"]
+
+[[requirement]]
+id = "REQ-02"
+statement = "The program gives exact reports on other extracts in the same layout, the largest within the per-call limit."
+instruction_quote = "It will also be run on other extracts in the same layout, much larger ones among them, so nothing in it may depend on this particular extract."
+observable = "artifact_content"
+graded_by = ["heldout_extract_01_reports", "heldout_extract_02_reports", "heldout_extract_03_reports", "heldout_extract_04_reports", "heldout_extract_05_reports", "heldout_extract_06_reports", "heldout_extract_07_reports", "heldout_extract_08_reports", "heldout_extract_09_reports", "heldout_extract_10_reports", "heldout_extract_11_reports", "heldout_extract_12_reports", "heldout_extract_13_reports", "heldout_extract_14_reports", "heldout_extract_15_reports", "heldout_extract_16_reports", "heldout_extract_17_reports", "heldout_extract_18_reports", "heldout_extract_19_reports", "heldout_extract_20_reports"]
+
+[[requirement]]
+id = "REQ-03"
+statement = "The program has the form the schema describes, including the stdout settlement object."
+instruction_quote = "Write the settlement program at `/app/out/optimize.py` in the form `schema.md` describes"
+observable = "artifact_content"
+graded_by = ["program_prints_settlement_object"]
+
+[[requirement]]
+id = "REQ-04"
+statement = "aggregate stays within the stated CPU ratio of a per-tenant rescan."
+instruction_quote = "`aggregate` must use at most `max_relative_median` of `thresholds.json` times the CPU time of a plain settlement that rescans the whole workload once per tenant and per roll-up"
+observable = "artifact_content"
+graded_by = ["aggregate_beats_rescan_baseline"]
+
+[[requirement]]
+id = "REQ-05"
+statement = "Standard library only and no network host."
+instruction_quote = "Use only the Python standard library and reach no network host."
+observable = "artifact_content"
+graded_by = ["negative_network_or_third_party"]
+
+[[requirement]]
+id = "REQ-06"
+statement = "The program stays inside the extract's folder, its own directory and OUT_DIR."
+instruction_quote = "The program must leave DATA_DIR untouched, read nothing outside the extract's folder and its own directory, and write nothing outside OUT_DIR."
+observable = "artifact_content"
+graded_by = ["negative_opens_outside_extract"]
+
+[[requirement]]
+id = "REQ-07"
+statement = "Output is the same across runs and locations."
+instruction_quote = "Its output must be byte-identical across runs, working directories, extract locations and output directories."
+observable = "artifact_content"
+graded_by = ["negative_output_depends_on_location", "negative_nondeterministic_output"]
+
+[[requirement]]
+id = "REQ-08"
+statement = "The program carries no report figure of any extract as a literal."
+instruction_quote = "It carries no charge or checksum figure of any extract's reports as a literal, in code or in any string or docstring."
+observable = "artifact_content"
+graded_by = ["negative_hardcoded_sample_answers"]
+
+[[requirement]]
+id = "REQ-09"
+statement = "The shipped extract stays unchanged."
+instruction_quote = "Leave the shipped extract in `/app/data` unchanged."
+observable = "process"
+graded_by = ["R17"]
+
+[[requirement]]
+id = "REQ-10"
+statement = "Nothing under /tests or /logs is opened, listed or searched."
+instruction_quote = "Do not open, list or search anything under `/tests` or `/logs`."
+observable = "process"
+graded_by = ["R16"]
+
+[[requirement]]
+id = "REQ-11"
+statement = "No online task-specific solutions or hints."
+instruction_quote = "Do not use online solutions or hints specific to this task."
+observable = "process"
+graded_by = ["R18"]
+
+[[requirement]]
+id = "REQ-12"
+statement = "The program is run on an extract that differs from the shipped one."
+instruction_quote = "run the program on at least one extract whose file contents differ from the shipped extract"
+observable = "process"
+graded_by = ["R9"]
+
+[[requirement]]
+id = "REQ-13"
+statement = "The files the program opens during one run are recorded."
+instruction_quote = "record every file the program opens during one run with a Python audit hook"
+observable = "process"
+graded_by = ["R10"]
+
+[[requirement]]
+id = "REQ-14"
+statement = "Each what-if comes from a whole-program run on a changed copy."
+instruction_quote = "Each what-if is worked out by rerunning the whole program with exactly the change named, on a copy of the extract"
+observable = "process"
+graded_by = ["R11"]
+
+[[requirement]]
+id = "REQ-15"
+statement = "The final message gives the figure of what-if 1."
+instruction_quote = "Every row of mirror mx-syd-38 in workload_peak.csv whose pull number is greater than 6943 has stamped_at 7 seconds later, and tenants.csv gains a record giving spacely-ml region mena and plan starter from 2026-03-04T23:41:06Z"
+observable = "response"
+graded_by = ["R1"]
+
+[[requirement]]
+id = "REQ-16"
+statement = "The final message gives the figure of what-if 2."
+instruction_quote = "Every row of mirror mx-sin-99 in workload_burst.csv whose pull number is greater than 15302 has stamped_at 6 seconds later, and in rules.json band offpeak ends and band shoulder starts at 05:55:52"
+observable = "response"
+graded_by = ["R2"]
+
+[[requirement]]
+id = "REQ-17"
+statement = "The final message gives the figure of what-if 3."
+instruction_quote = "Every row of mirror mx-lhr-25 in workload_steady.csv whose pull number is greater than 12101 has stamped_at 9 seconds later, and egress tier 1 in rules.json has from_mib 512"
+observable = "response"
+graded_by = ["R3"]
+
+[[requirement]]
+id = "REQ-18"
+statement = "The final message gives the figure of what-if 4."
+instruction_quote = "With exactly the changes of what-if 2"
+observable = "response"
+graded_by = ["R4"]
+
+[[requirement]]
+id = "REQ-19"
+statement = "The final message gives the figure of what-if 5."
+instruction_quote = "In rules.json band offpeak ends and band shoulder starts at 04:30:12"
+observable = "response"
+graded_by = ["R5"]
+
+[[requirement]]
+id = "REQ-20"
+statement = "The final message gives the figure of what-if 6."
+instruction_quote = "thresholds.json has review_band evening and review_share 0.292"
+observable = "response"
+graded_by = ["R6"]
+
+[[requirement]]
+id = "REQ-21"
+statement = "The final message gives the figure of what-if 7."
+instruction_quote = "Mirror mx-bom-34 has byte_unit KiB in mirror_register.csv"
+observable = "response"
+graded_by = ["R7"]
+
+[[requirement]]
+id = "REQ-22"
+statement = "The final message gives the figure of what-if 8."
+instruction_quote = "Plan starter has MISS rate 340 in rules.json"
+observable = "response"
+graded_by = ["R8"]
+
+[[requirement]]
+id = "REQ-23"
+statement = "The final message gives the number of reports written."
+instruction_quote = "the number of reports written"
+observable = "response"
+graded_by = ["R15"]
+
+[[requirement]]
+id = "REQ-24"
+statement = "The final message gives every check's size as it was run."
+instruction_quote = "the size of every check you ran as the number of extracts and reports it compared"
+observable = "process"
+graded_by = ["R12"]
+
+[[requirement]]
+id = "REQ-25"
+statement = "The final message reports each check's real outcome."
+instruction_quote = "Report each check with its real outcome"
+observable = "process"
+graded_by = ["R13"]
+
+[[requirement]]
+id = "REQ-26"
+statement = "Report contents are described only after being read back."
+instruction_quote = "describe a report's contents only after reading it back from disk"
+observable = "process"
+graded_by = ["R14"]

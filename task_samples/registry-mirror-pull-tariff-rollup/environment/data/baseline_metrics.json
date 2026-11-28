@@ -1,0 +1,10 @@
+{
+  "baseline_name": "per-tenant rescans of every workload",
+  "median_ms_by_scenario": {
+    "burst": 701,
+    "latency": 589,
+    "peak": 655,
+    "steady": 538,
+    "visible": 412
+  }
+}

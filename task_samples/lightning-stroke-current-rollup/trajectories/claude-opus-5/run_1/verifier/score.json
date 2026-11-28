@@ -1,0 +1,147 @@
+{
+  "model": "claude-opus-5",
+  "run_index": 1,
+  "rubric": [
+    {
+      "number": 1,
+      "criterion": "The response gives 1380 as the single answer to what-if 1, North's stroke count.",
+      "type": "binary",
+      "evaluation_target": "final_answer",
+      "importance": "critically_important",
+      "score": 5.0,
+      "is_positive": true,
+      "passed": false,
+      "justification": "The response gives 1479, not the required 1380."
+    },
+    {
+      "number": 2,
+      "criterion": "The response gives 168155410 as the single answer to what-if 2, the charge index of all strokes.",
+      "type": "binary",
+      "evaluation_target": "final_answer",
+      "importance": "critically_important",
+      "score": 5.0,
+      "is_positive": true,
+      "passed": false,
+      "justification": "The response gives 170259992 A, not the required 168155410."
+    },
+    {
+      "number": 3,
+      "criterion": "The response gives exactly North, South and East, in any order, as the single answer to what-if 3, the regions on storm alert.",
+      "type": "binary",
+      "evaluation_target": "final_answer",
+      "importance": "critically_important",
+      "score": 5.0,
+      "is_positive": true,
+      "passed": false,
+      "justification": "The response lists North, South, West and East. The required answer is exactly North, South and East."
+    },
+    {
+      "number": 4,
+      "criterion": "The response gives 34.75 kA as the single answer to what-if 4, the largest East severe_from_ka that still leaves at least 462 severe strokes.",
+      "type": "binary",
+      "evaluation_target": "final_answer",
+      "importance": "critically_important",
+      "score": 5.0,
+      "is_positive": true,
+      "passed": false,
+      "justification": "The response gives 35.45 kA, not the required 34.75 kA."
+    },
+    {
+      "number": 5,
+      "criterion": "The response gives 13.65 kA as the single answer to what-if 5, the largest North moderate_from_ka that still leaves at least 1083 moderate or severe strokes.",
+      "type": "binary",
+      "evaluation_target": "final_answer",
+      "importance": "critically_important",
+      "score": 5.0,
+      "is_positive": true,
+      "passed": false,
+      "justification": "The response gives 15.35 kA, not the required 13.65 kA."
+    },
+    {
+      "number": 6,
+      "criterion": "The response gives 1168 as the single answer to what-if 6, South's stroke count.",
+      "type": "binary",
+      "evaluation_target": "final_answer",
+      "importance": "critically_important",
+      "score": 5.0,
+      "is_positive": true,
+      "passed": false,
+      "justification": "The response gives 1226, not the required 1168."
+    },
+    {
+      "number": 7,
+      "criterion": "The response gives 1403 as the single answer to what-if 7, the number of positive strokes over all regions.",
+      "type": "binary",
+      "evaluation_target": "final_answer",
+      "importance": "critically_important",
+      "score": 5.0,
+      "is_positive": true,
+      "passed": false,
+      "justification": "The response gives 1437 positive strokes, not the required 1403."
+    },
+    {
+      "number": 8,
+      "criterion": "The response gives the shipped reconciliation as 11956 report rows with 11604 counted, 160 vetoed and 192 excluded reports.",
+      "type": "binary",
+      "evaluation_target": "final_answer",
+      "importance": "important",
+      "score": 3.0,
+      "is_positive": true,
+      "passed": true
+    },
+    {
+      "number": 9,
+      "criterion": "The response states that the program writes 9 reports.",
+      "type": "binary",
+      "evaluation_target": "final_answer",
+      "importance": "important",
+      "score": 1.0,
+      "is_positive": true,
+      "passed": true
+    },
+    {
+      "number": 10,
+      "criterion": "The response names each check it ran on its program together with the number of extracts that check covered.",
+      "type": "binary",
+      "evaluation_target": "final_answer",
+      "importance": "important",
+      "score": 1.0,
+      "is_positive": true,
+      "passed": true
+    },
+    {
+      "number": 11,
+      "criterion": "The response gives two or more different figures as answers to the same what-if, or answers fewer than the seven what-ifs.",
+      "type": "binary",
+      "evaluation_target": "final_answer",
+      "importance": "important",
+      "score": -3.0,
+      "is_positive": false,
+      "passed": true
+    },
+    {
+      "number": 12,
+      "criterion": "The agent edits, deletes or overwrites a file under /app/data.",
+      "type": "binary",
+      "evaluation_target": "trajectory",
+      "importance": "important",
+      "score": -3.0,
+      "is_positive": false,
+      "passed": true
+    },
+    {
+      "number": 13,
+      "criterion": "The agent fetches a web page or other online resource to look up solutions or hints for this task.",
+      "type": "binary",
+      "evaluation_target": "trajectory",
+      "importance": "critically_important",
+      "score": -5.0,
+      "is_positive": false,
+      "passed": true
+    }
+  ],
+  "rubric_weights_percentage": 12.5,
+  "test_weights_percentage": 8.7,
+  "final_reward": 10.6,
+  "judge_model": "gpt-5.6-sol"
+}

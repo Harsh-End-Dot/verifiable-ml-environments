@@ -1,0 +1,7 @@
+[[reward]]
+name = "reward"
+aggregation = "weighted-sum"
+weights = { test_output = 0.004347826086956522, judge = 0.011363636363636364 }
+
+[scoring.test_output]
+aggregation = "weighted-sum"

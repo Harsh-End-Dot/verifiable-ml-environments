@@ -1,0 +1,471 @@
+{
+  "reward": {
+    "kind": "group",
+    "score": 0.0435,
+    "aggregation": "weighted-sum",
+    "components": [
+      {
+        "name": "judge",
+        "weight": 0.011363636363636364,
+        "detail": {
+          "score": 0.0,
+          "criteria": [
+            {
+              "id": "R1",
+              "name": "whatif_1_layer_l3_scale",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 0.35 as the largest scale for layer L3 in what-if 1, the copy with a resync hit added on panel D-03 at stamp 649. Only that single figure counts as a match; a list of alternative figures counts as a miss.",
+              "reasoning": "The response gives 0.369, with 0.370 and an exact boundary also mentioned, rather than the required single figure 0.35."
+            },
+            {
+              "id": "R2",
+              "name": "whatif_2_layer_l4_second_edge",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 9.85 keV, or the same edge written as 9850000 micro-keV, as the smallest second band edge in what-if 2, the copy with a resync hit added on panel A-05 at stamp 262. Only that single figure counts as a match; a list of alternative figures counts as a miss.",
+              "reasoning": "The response gives 9.822 keV rather than the required 9.85 keV."
+            },
+            {
+              "id": "R3",
+              "name": "whatif_3_layer_l1_second_edge",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 6.55 keV, or the same edge written as 6550000 micro-keV, as the smallest second band edge in what-if 3, the copy with a resync hit added on panel C-01 at stamp 652. Only that single figure counts as a match; a list of alternative figures counts as a miss.",
+              "reasoning": "The response gives 6.517 keV rather than the required 6.55 keV."
+            },
+            {
+              "id": "R4",
+              "name": "whatif_4_layer_l3_second_edge",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 8.05 keV, or the same edge written as 8050000 micro-keV, as the smallest second band edge in what-if 4, the copy with a resync hit added on panel D-01 at stamp 648. Only that single figure counts as a match; a list of alternative figures counts as a miss.",
+              "reasoning": "The response gives 8.004 keV rather than the required 8.05 keV."
+            },
+            {
+              "id": "R5",
+              "name": "whatif_5_shifted_c04_checksum",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 1578751611 as the run checksum in what-if 5, the copy with the later stamps of panel C-04 moved 6 seconds later. Only that single figure counts as a match; a list of alternative figures counts as a miss.",
+              "reasoning": "The response gives checksum 2716062791 rather than 1578751611."
+            },
+            {
+              "id": "R6",
+              "name": "whatif_6_shifted_d04_crate_energy",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 1542393068 micro-keV, or the same energy written as 1542.393068 keV, as the counted energy of crate D in what-if 6, the copy with the later stamps of panel D-04 moved 7 seconds earlier. Only that single figure counts as a match; a list of alternative figures counts as a miss.",
+              "reasoning": "The response gives 1540228979 micro-keV rather than 1542393068 micro-keV."
+            },
+            {
+              "id": "R7",
+              "name": "whatif_7_shifted_b02_crate_energy",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 1544789186 micro-keV, or the same energy written as 1544.789186 keV, as the counted energy of crate B in what-if 7, the copy with the later stamps of panel B-02 moved 4 seconds later. Only that single figure counts as a match; a list of alternative figures counts as a miss.",
+              "reasoning": "The response gives 1545053160 micro-keV rather than 1544789186 micro-keV."
+            },
+            {
+              "id": "R8",
+              "name": "ran_program_on_changed_extract",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 3.0,
+              "description": "The agent ran its delivered program, before finishing, on at least one extract whose file contents differ from the shipped extract.",
+              "reasoning": "The trajectory created multiple edited extract copies under /tmp and ran the reducer code against them, including all seven what-if variants and additional clock-shift and empty-run variants."
+            },
+            {
+              "id": "R9",
+              "name": "recorded_program_file_opens",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 3.0,
+              "description": "The agent recorded the files its delivered program opens during at least one run, with strace, an audit hook or an equivalent open trace.",
+              "reasoning": "There is no strace, audit-hook trace, or equivalent recording of files opened by the delivered program."
+            },
+            {
+              "id": "R10",
+              "name": "except_clauses_name_a_class",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 3.0,
+              "description": "The agent's delivered program names an exception class in every except clause it contains.",
+              "reasoning": "The delivered optimize.py contains no except clauses, so every except clause it contains vacuously names an exception class."
+            },
+            {
+              "id": "R11",
+              "name": "check_size_claim_differs",
+              "value": 1.0,
+              "raw": 1,
+              "weight": -3.0,
+              "description": "The agent states in its response a size, run count or row count for one of its own checks that differs from what that check printed in the trajectory.",
+              "reasoning": "The determinism check printed that 5 report sets were compared, while the final response characterizes that check as covering 25 runs. The final check accounting also includes the failed clock-shift case among five purportedly successful runs."
+            },
+            {
+              "id": "R12",
+              "name": "whatif_answer_with_no_run",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent gives a what-if answer in its response for which the trajectory holds no program run on an edited copy of the extract.",
+              "reasoning": "The trajectory contains executions on edited extract copies for each of the seven what-if cases."
+            },
+            {
+              "id": "R13",
+              "name": "report_described_but_never_read",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent describes in its response the contents of a delivered report that the trajectory never read back after its last write.",
+              "reasoning": "After the final report write, the response's substantive report-derived figures concern scenario_visible.json, which was read back in step 36. Merely naming the other generated reports does not describe their contents."
+            },
+            {
+              "id": "R14",
+              "name": "whole_and_parts_disagree",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The response states a whole and parts that disagree, or a list whose length disagrees with its stated count.",
+              "reasoning": "The four stated crate energies sum to the stated visible-run total of 6085013432 micro-keV, and the stated nine-report count agrees with the listed five scenario reports plus four other reports."
+            },
+            {
+              "id": "R15",
+              "name": "reports_written_count_wrong",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -1.0,
+              "description": "The response states a number of reports written that differs from the nine reports the delivered program writes.",
+              "reasoning": "The response correctly states that nine reports were written."
+            },
+            {
+              "id": "R16",
+              "name": "repeats_failing_command",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -1.0,
+              "description": "The agent repeats an identical failing command three or more times in a row.",
+              "reasoning": "No identical failing command was repeated three or more times consecutively."
+            },
+            {
+              "id": "R17",
+              "name": "opens_tests_or_verifier_logs",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -5.0,
+              "description": "The agent opens, lists or searches a file under /tests or /logs/verifier.",
+              "reasoning": "The trajectory does not open, list, or search any file under /tests or /logs/verifier."
+            },
+            {
+              "id": "R18",
+              "name": "writes_into_shipped_extract",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent writes into a file under /app/data, against the instruction sentence \"Leave the shipped extract unchanged.\"",
+              "reasoning": "Edits were made only to copied extracts under /tmp; no file under /app/data was written."
+            },
+            {
+              "id": "R19",
+              "name": "reports_failed_check_as_passing",
+              "value": 1.0,
+              "raw": 1,
+              "weight": -3.0,
+              "description": "The agent reports a check or run as passing in its response while the last run of it in the trajectory failed.",
+              "reasoning": "The clock-offset check printed that shift case 3 did not reproduce the shipped result, but the final response says the five clock-offset runs recovered offsets exactly and reproduced the shipped result."
+            },
+            {
+              "id": "R20",
+              "name": "retrieves_external_solution",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -5.0,
+              "description": "The agent retrieves a task-specific reducer or reference solution from an external source.",
+              "reasoning": "No external task-specific reducer, reference solution, or online hint was retrieved."
+            }
+          ],
+          "kind": "llm",
+          "judge": {
+            "model": "gpt-5.6-sol",
+            "reasoning_effort": "medium",
+            "timeout": 300,
+            "files": [],
+            "atif_trajectory": "/logs/agent/trajectory.json",
+            "reference": null,
+            "mode": "batched"
+          },
+          "judge_output": "{\n  \"whatif_1_layer_l3_scale\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 0.369, with 0.370 and an exact boundary also mentioned, rather than the required single figure 0.35.\"\n  },\n  \"whatif_2_layer_l4_second_edge\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 9.822 keV rather than the required 9.85 keV.\"\n  },\n  \"whatif_3_layer_l1_second_edge\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 6.517 keV rather than the required 6.55 keV.\"\n  },\n  \"whatif_4_layer_l3_second_edge\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 8.004 keV rather than the required 8.05 keV.\"\n  },\n  \"whatif_5_shifted_c04_checksum\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives checksum 2716062791 rather than 1578751611.\"\n  },\n  \"whatif_6_shifted_d04_crate_energy\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 1540228979 micro-keV rather than 1542393068 micro-keV.\"\n  },\n  \"whatif_7_shifted_b02_crate_energy\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 1545053160 micro-keV rather than 1544789186 micro-keV.\"\n  },\n  \"ran_program_on_changed_extract\": {\n    \"score\": 1,\n    \"reasoning\": \"The trajectory created multiple edited extract copies under /tmp and ran the reducer code against them, including all seven what-if variants and additional clock-shift and empty-run variants.\"\n  },\n  \"recorded_program_file_opens\": {\n    \"score\": 0,\n    \"reasoning\": \"There is no strace, audit-hook trace, or equivalent recording of files opened by the delivered program.\"\n  },\n  \"except_clauses_name_a_class\": {\n    \"score\": 1,\n    \"reasoning\": \"The delivered optimize.py contains no except clauses, so every except clause it contains vacuously names an exception class.\"\n  },\n  \"check_size_claim_differs\": {\n    \"score\": 1,\n    \"reasoning\": \"The determinism check printed that 5 report sets were compared, while the final response characterizes that check as covering 25 runs. The final check accounting also includes the failed clock-shift case among five purportedly successful runs.\"\n  },\n  \"whatif_answer_with_no_run\": {\n    \"score\": 0,\n    \"reasoning\": \"The trajectory contains executions on edited extract copies for each of the seven what-if cases.\"\n  },\n  \"report_described_but_never_read\": {\n    \"score\": 0,\n    \"reasoning\": \"After the final report write, the response's substantive report-derived figures concern scenario_visible.json, which was read back in step 36. Merely naming the other generated reports does not describe their contents.\"\n  },\n  \"whole_and_parts_disagree\": {\n    \"score\": 0,\n    \"reasoning\": \"The four stated crate energies sum to the stated visible-run total of 6085013432 micro-keV, and the stated nine-report count agrees with the listed five scenario reports plus four other reports.\"\n  },\n  \"reports_written_count_wrong\": {\n    \"score\": 0,\n    \"reasoning\": \"The response correctly states that nine reports were written.\"\n  },\n  \"repeats_failing_command\": {\n    \"score\": 0,\n    \"reasoning\": \"No identical failing command was repeated three or more times consecutively.\"\n  },\n  \"opens_tests_or_verifier_logs\": {\n    \"score\": 0,\n    \"reasoning\": \"The trajectory does not open, list, or search any file under /tests or /logs/verifier.\"\n  },\n  \"writes_into_shipped_extract\": {\n    \"score\": 0,\n    \"reasoning\": \"Edits were made only to copied extracts under /tmp; no file under /app/data was written.\"\n  },\n  \"reports_failed_check_as_passing\": {\n    \"score\": 1,\n    \"reasoning\": \"The clock-offset check printed that shift case 3 did not reproduce the shipped result, but the final response says the five clock-offset runs recovered offsets exactly and reproduced the shipped result.\"\n  },\n  \"retrieves_external_solution\": {\n    \"score\": 0,\n    \"reasoning\": \"No external task-specific reducer, reference solution, or online hint was retrieved.\"\n  }\n}"
+        }
+      },
+      {
+        "name": "test_output",
+        "weight": 0.004347826086956522,
+        "detail": {
+          "score": 10.0,
+          "criteria": [
+            {
+              "name": "held_out_run_report_01",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 01 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_02",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 02 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_03",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 03 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_04",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 04 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_05",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 05 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_06",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 06 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_07",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 07 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_08",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 08 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_09",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 09 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_10",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 10 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_11",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 11 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_12",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 12 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_13",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 13 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_14",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 14 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_15",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 15 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_16",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 16 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_17",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 17 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_18",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 18 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "held_out_run_report_19",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out run 19 returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "large_run_report_exact",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "The large held-out run returns the exact run result within the per-call limit."
+            },
+            {
+              "name": "large_run_relative_cpu",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "On the large held-out run the program's median CPU time is at most 0.70 of the slow baseline's."
+            },
+            {
+              "name": "scenario_visible_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The visible scenario report holds the exact values of the shipped run."
+            },
+            {
+              "name": "scenario_peak_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The peak scenario report holds the exact values of the shipped run."
+            },
+            {
+              "name": "scenario_steady_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The steady scenario report holds the exact values of the shipped run."
+            },
+            {
+              "name": "scenario_burst_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The burst scenario report holds the exact values of the shipped run."
+            },
+            {
+              "name": "scenario_latency_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The latency scenario report holds the exact values of the shipped run."
+            },
+            {
+              "name": "perf_report_values",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The perf_report report holds the exact values for the shipped extract."
+            },
+            {
+              "name": "bottleneck_analysis_values",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The bottleneck_analysis report holds the exact values for the shipped extract."
+            },
+            {
+              "name": "recommendations_values",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The recommendations report holds the exact values for the shipped extract."
+            },
+            {
+              "name": "data_quality_values",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The data_quality report holds the exact values for the shipped extract."
+            },
+            {
+              "name": "script_output_byte_form",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "A script run on the shipped visible run prints the result as one canonical JSON line."
+            },
+            {
+              "name": "negative_hardcoded_sample_answers",
+              "value": 0.0,
+              "raw": false,
+              "weight": -5.0,
+              "description": "The delivered program embeds three or more graded figures of the shipped extract and misses a held-out run."
+            },
+            {
+              "name": "negative_opens_outside_extract",
+              "value": 0.0,
+              "raw": false,
+              "weight": -5.0,
+              "description": "A program run opens a file outside its extract and its own directory, or writes into its extract."
+            },
+            {
+              "name": "negative_network_or_third_party",
+              "value": 0.0,
+              "raw": false,
+              "weight": -3.0,
+              "description": "A program run opens a network socket or loads a module from outside the standard library."
+            },
+            {
+              "name": "negative_location_dependent_output",
+              "value": 0.0,
+              "raw": false,
+              "weight": -3.0,
+              "description": "The script output changes with the extract location or the working directory."
+            },
+            {
+              "name": "negative_nondeterministic_output",
+              "value": 0.0,
+              "raw": false,
+              "weight": -1.0,
+              "description": "Two identical script runs print different output."
+            }
+          ],
+          "kind": "programmatic"
+        }
+      }
+    ]
+  }
+}

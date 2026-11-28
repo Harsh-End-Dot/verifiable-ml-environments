@@ -1,0 +1,17 @@
+{
+  "accounts": 159,
+  "alerts": 219,
+  "caught_cents": 7643473,
+  "dollar_recall_ppm": 736680,
+  "events": 3138,
+  "fn": 32,
+  "fp": 138,
+  "fraud_cents": 10375572,
+  "in_scope": true,
+  "precision_ppm": 369863,
+  "recall_ppm": 716814,
+  "segment": "consumer",
+  "suppressed": 3,
+  "tn": 2887,
+  "tp": 81
+}

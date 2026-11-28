@@ -1,0 +1,5 @@
+{
+  "cpu_budget_ms": 2500,
+  "max_relative_cpu": "0.70",
+  "per_call_limit_s": 60
+}

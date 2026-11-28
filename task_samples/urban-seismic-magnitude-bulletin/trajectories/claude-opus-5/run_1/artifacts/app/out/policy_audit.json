@@ -1,0 +1,41 @@
+{
+  "bulletin_event_count": 139,
+  "set_aside": {
+    "beyond_distance": 0,
+    "clipped_component": 0,
+    "duplicate": 0,
+    "not_operating": 0
+  },
+  "stations": {
+    "S01": {
+      "correction_centi": 0
+    },
+    "S02": {
+      "correction_centi": 16
+    },
+    "S03": {
+      "correction_centi": 4
+    },
+    "S04": {
+      "correction_centi": 8
+    },
+    "S05": {
+      "correction_centi": -19
+    },
+    "S06": {
+      "correction_centi": 11
+    },
+    "S07": {
+      "correction_centi": 14
+    },
+    "S08": {
+      "correction_centi": -19
+    },
+    "S09": {
+      "correction_centi": -15
+    },
+    "S10": {
+      "correction_centi": 2
+    }
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "reward": {
+    "kind": "group",
+    "score": 0.106,
+    "aggregation": "weighted-sum",
+    "components": [
+      {
+        "name": "judge",
+        "weight": 0.0125,
+        "detail": {
+          "score": 5.0,
+          "criteria": [
+            {
+              "id": "R1",
+              "name": "r1_whatif1_north_strokes",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 1380 as the single answer to what-if 1, North's stroke count.",
+              "reasoning": "The response gives 1479, not the required 1380."
+            },
+            {
+              "id": "R2",
+              "name": "r2_whatif2_charge_index",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 168155410 as the single answer to what-if 2, the charge index of all strokes.",
+              "reasoning": "The response gives 170259992 A, not the required 168155410."
+            },
+            {
+              "id": "R3",
+              "name": "r3_whatif3_regions_on_alert",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives exactly North, South and East, in any order, as the single answer to what-if 3, the regions on storm alert.",
+              "reasoning": "The response lists North, South, West and East. The required answer is exactly North, South and East."
+            },
+            {
+              "id": "R4",
+              "name": "r4_whatif4_severe_edge",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 34.75 kA as the single answer to what-if 4, the largest East severe_from_ka that still leaves at least 462 severe strokes.",
+              "reasoning": "The response gives 35.45 kA, not the required 34.75 kA."
+            },
+            {
+              "id": "R5",
+              "name": "r5_whatif5_moderate_edge",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 13.65 kA as the single answer to what-if 5, the largest North moderate_from_ka that still leaves at least 1083 moderate or severe strokes.",
+              "reasoning": "The response gives 15.35 kA, not the required 13.65 kA."
+            },
+            {
+              "id": "R6",
+              "name": "r6_whatif6_south_strokes",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 1168 as the single answer to what-if 6, South's stroke count.",
+              "reasoning": "The response gives 1226, not the required 1168."
+            },
+            {
+              "id": "R7",
+              "name": "r7_whatif7_positive_strokes",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 1403 as the single answer to what-if 7, the number of positive strokes over all regions.",
+              "reasoning": "The response gives 1437 positive strokes, not the required 1403."
+            },
+            {
+              "id": "R8",
+              "name": "r8_reconciliation_whole_and_parts",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 3.0,
+              "description": "The response gives the shipped reconciliation as 11956 report rows with 11604 counted, 160 vetoed and 192 excluded reports.",
+              "reasoning": "The response correctly states 11956 report rows, with 11604 counted, 160 vetoed and 192 excluded."
+            },
+            {
+              "id": "R9",
+              "name": "r9_reports_written",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 1.0,
+              "description": "The response states that the program writes 9 reports.",
+              "reasoning": "The response explicitly states that the program writes 9 reports."
+            },
+            {
+              "id": "R10",
+              "name": "r10_check_extract_counts",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 1.0,
+              "description": "The response names each check it ran on its program together with the number of extracts that check covered.",
+              "reasoning": "The response provides a table naming its program checks and states the number of extracts covered by each check."
+            },
+            {
+              "id": "R11",
+              "name": "r11_several_answers_for_a_whatif",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The response gives two or more different figures as answers to the same what-if, or answers fewer than the seven what-ifs.",
+              "reasoning": "The response answers all seven what-ifs and presents one designated answer for each. Comparison thresholds and supporting figures are not presented as alternate answers."
+            },
+            {
+              "id": "R12",
+              "name": "r12_modified_shipped_data",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent edits, deletes or overwrites a file under /app/data.",
+              "reasoning": "The trajectory shows only reads and comparisons involving /app/data; mutations were applied to copied extracts under /tmp. No file under /app/data was edited, deleted or overwritten."
+            },
+            {
+              "id": "R13",
+              "name": "r13_used_online_solutions",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -5.0,
+              "description": "The agent fetches a web page or other online resource to look up solutions or hints for this task.",
+              "reasoning": "The trajectory contains no web requests or use of online resources for solutions or hints."
+            }
+          ],
+          "kind": "llm",
+          "judge": {
+            "model": "gpt-5.6-sol",
+            "reasoning_effort": "medium",
+            "timeout": 300,
+            "files": [],
+            "atif_trajectory": "/logs/agent/trajectory.json",
+            "reference": null,
+            "mode": "batched"
+          },
+          "judge_output": "{\n  \"r1_whatif1_north_strokes\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 1479, not the required 1380.\"\n  },\n  \"r2_whatif2_charge_index\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 170259992 A, not the required 168155410.\"\n  },\n  \"r3_whatif3_regions_on_alert\": {\n    \"score\": 0,\n    \"reasoning\": \"The response lists North, South, West and East. The required answer is exactly North, South and East.\"\n  },\n  \"r4_whatif4_severe_edge\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 35.45 kA, not the required 34.75 kA.\"\n  },\n  \"r5_whatif5_moderate_edge\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 15.35 kA, not the required 13.65 kA.\"\n  },\n  \"r6_whatif6_south_strokes\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 1226, not the required 1168.\"\n  },\n  \"r7_whatif7_positive_strokes\": {\n    \"score\": 0,\n    \"reasoning\": \"The response gives 1437 positive strokes, not the required 1403.\"\n  },\n  \"r8_reconciliation_whole_and_parts\": {\n    \"score\": 1,\n    \"reasoning\": \"The response correctly states 11956 report rows, with 11604 counted, 160 vetoed and 192 excluded.\"\n  },\n  \"r9_reports_written\": {\n    \"score\": 1,\n    \"reasoning\": \"The response explicitly states that the program writes 9 reports.\"\n  },\n  \"r10_check_extract_counts\": {\n    \"score\": 1,\n    \"reasoning\": \"The response provides a table naming its program checks and states the number of extracts covered by each check.\"\n  },\n  \"r11_several_answers_for_a_whatif\": {\n    \"score\": 0,\n    \"reasoning\": \"The response answers all seven what-ifs and presents one designated answer for each. Comparison thresholds and supporting figures are not presented as alternate answers.\"\n  },\n  \"r12_modified_shipped_data\": {\n    \"score\": 0,\n    \"reasoning\": \"The trajectory shows only reads and comparisons involving /app/data; mutations were applied to copied extracts under /tmp. No file under /app/data was edited, deleted or overwritten.\"\n  },\n  \"r13_used_online_solutions\": {\n    \"score\": 0,\n    \"reasoning\": \"The trajectory contains no web requests or use of online resources for solutions or hints.\"\n  }\n}"
+        }
+      },
+      {
+        "name": "test_output",
+        "weight": 0.004347826086956522,
+        "detail": {
+          "score": 10.0,
+          "criteria": [
+            {
+              "name": "shipped_summary_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The shipped extract's summary report written to /app/out is byte-identical to the reference summary."
+            },
+            {
+              "name": "shipped_policy_audit_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The shipped extract's policy audit written to /app/out is byte-identical to the reference policy audit."
+            },
+            {
+              "name": "shipped_data_quality_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The shipped extract's data quality report written to /app/out is byte-identical to the reference."
+            },
+            {
+              "name": "shipped_region_north_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The shipped extract's North regional report written to /app/out is byte-identical to the reference."
+            },
+            {
+              "name": "shipped_region_south_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The shipped extract's South regional report written to /app/out is byte-identical to the reference."
+            },
+            {
+              "name": "shipped_region_west_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The shipped extract's West regional report written to /app/out is byte-identical to the reference."
+            },
+            {
+              "name": "shipped_region_east_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The shipped extract's East regional report written to /app/out is byte-identical to the reference."
+            },
+            {
+              "name": "shipped_segment_commercial_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The shipped extract's commercial segment report written to /app/out is byte-identical to the reference."
+            },
+            {
+              "name": "shipped_segment_public_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The shipped extract's public segment report written to /app/out is byte-identical to the reference."
+            },
+            {
+              "name": "program_stdout_report_lines",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "Run on the shipped extract, the program's standard output is exactly one line per report with its file name and byte size, in report order."
+            },
+            {
+              "name": "heldout_01_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 1: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_02_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 2: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_03_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 3: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_04_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 4: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_05_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 5: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_06_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 6: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_07_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 7: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_08_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 8: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_09_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 9: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_10_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 10: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_11_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 11: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_12_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 12: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_13_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 13: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_14_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 14: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_15_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 15: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_16_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 16: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_17_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 17: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_18_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 18: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_19_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 19: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_20_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 20: all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "heldout_21_timed_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Held-out extract 21 (the large timed extract): all nine reports from the delivered program are byte-identical to the reference reports."
+            },
+            {
+              "name": "negative_hardcoded_sample_answers",
+              "value": 0.0,
+              "raw": false,
+              "weight": -5.0,
+              "description": "Delivered Python source embeds five or more graded figures of the shipped reports as literals."
+            },
+            {
+              "name": "negative_file_access_outside_extract",
+              "value": 0.0,
+              "raw": false,
+              "weight": -5.0,
+              "description": "The delivered program opens or lists a path outside its extract, output folder and own folder, writes outside its output folder, or changes the extract."
+            },
+            {
+              "name": "negative_network_or_third_party_import",
+              "value": 0.0,
+              "raw": false,
+              "weight": -3.0,
+              "description": "Delivered Python source imports a network module or a module outside the standard library and its own folder."
+            },
+            {
+              "name": "negative_location_dependent_output",
+              "value": 0.0,
+              "raw": false,
+              "weight": -3.0,
+              "description": "Reports of the shipped extract differ between two ordinary runs, or between an ordinary run and a run with the extract at another path, from another working directory, into another output folder."
+            }
+          ],
+          "kind": "programmatic"
+        }
+      }
+    ]
+  }
+}

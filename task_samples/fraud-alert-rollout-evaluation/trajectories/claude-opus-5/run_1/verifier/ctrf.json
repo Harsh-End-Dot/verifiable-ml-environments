@@ -1,0 +1,183 @@
+{
+  "results": {
+    "tool": {
+      "name": "pytest",
+      "version": "unknown",
+      "source": "rewardkit"
+    },
+    "summary": {
+      "tests": 33,
+      "passed": 7,
+      "failed": 26,
+      "overall_score": 0.0654,
+      "weighted_percentage": 6.5421
+    },
+    "tests": [
+      {
+        "name": "shipped_normalized_exact",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_summary_exact",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_data_quality_exact",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_product_summary_exact",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_region_reports_exact",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_segment_reports_exact",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "stdout_report_listing",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "hidden_extract_01_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_02_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_03_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_04_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_05_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_06_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_07_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_08_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_09_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_10_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_11_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_12_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_13_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_14_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_15_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_16_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_17_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_18_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_19_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "hidden_extract_20_reports_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "negative_hardcoded_sample_answers",
+        "status": "failed",
+        "weight": -5.0
+      },
+      {
+        "name": "negative_opens_outside_extract",
+        "status": "failed",
+        "weight": -5.0
+      },
+      {
+        "name": "negative_network_or_third_party",
+        "status": "failed",
+        "weight": -3.0
+      },
+      {
+        "name": "negative_location_dependent_output",
+        "status": "failed",
+        "weight": -3.0
+      },
+      {
+        "name": "negative_nondeterministic_output",
+        "status": "failed",
+        "weight": -1.0
+      },
+      {
+        "name": "negative_writes_outside_out_dir",
+        "status": "failed",
+        "weight": -3.0
+      }
+    ]
+  }
+}

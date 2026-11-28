@@ -1,0 +1,18 @@
+{
+  "estimated_rewrite_fixed_cost": 480,
+  "group_keys": [
+    "tenant",
+    "region",
+    "band"
+  ],
+  "materialized_outputs": [
+    "tenant_charges",
+    "band_charges",
+    "checksum"
+  ],
+  "review_tenants": [
+    "dunder-ci",
+    "umbra-ml"
+  ],
+  "top_tenants_order": "charge descending, tenant ascending"
+}

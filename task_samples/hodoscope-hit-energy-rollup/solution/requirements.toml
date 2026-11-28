@@ -1,0 +1,141 @@
+schema_version = "1.0"
+
+[[requirement]]
+id = "REQ-01"
+statement = "The program reproduces the exact run result on held-out runs in the same layout."
+instruction_quote = "It will also be run on other extracts in the same layout, so nothing in it may depend on this particular run."
+observable = "artifact_content"
+graded_by = ["held_out_run_report_01", "held_out_run_report_02", "held_out_run_report_03", "held_out_run_report_04", "held_out_run_report_05", "held_out_run_report_06", "held_out_run_report_07", "held_out_run_report_08", "held_out_run_report_09", "held_out_run_report_10", "held_out_run_report_11", "held_out_run_report_12", "held_out_run_report_13", "held_out_run_report_14", "held_out_run_report_15", "held_out_run_report_16", "held_out_run_report_17", "held_out_run_report_18", "held_out_run_report_19", "negative_hardcoded_sample_answers"]
+
+[[requirement]]
+id = "REQ-02"
+statement = "Each call finishes within the stated per-call limit, the large held-out run included."
+instruction_quote = "Each call finishes within 60 seconds."
+observable = "artifact_content"
+graded_by = ["large_run_report_exact"]
+
+[[requirement]]
+id = "REQ-03"
+statement = "On the large run the program's median CPU time is at most 0.70 of the slow baseline's."
+instruction_quote = "On a large run, the median CPU time of the program over repeated calls is at most 0.70 of the median CPU time of a slow standard-library reducer on the same run."
+observable = "artifact_content"
+graded_by = ["large_run_relative_cpu"]
+
+[[requirement]]
+id = "REQ-04"
+statement = "The nine reports for the shipped extract are present under /app/out with the exact values."
+instruction_quote = "Run it on `/app/data` into `/app/out` before you finish, so that these reports are present:"
+observable = "artifact_content"
+graded_by = ["scenario_visible_report", "scenario_peak_report", "scenario_steady_report", "scenario_burst_report", "scenario_latency_report", "perf_report_values", "bottleneck_analysis_values", "recommendations_values", "data_quality_values"]
+
+[[requirement]]
+id = "REQ-05"
+statement = "Script mode prints the run result as one line."
+instruction_quote = "Run as `python3 /app/out/optimize.py EVENTS_CSV RULES_JSON`, it prints that result as one line."
+observable = "artifact_content"
+graded_by = ["script_output_byte_form"]
+
+[[requirement]]
+id = "REQ-06"
+statement = "The program reads nothing outside its extract and its own directory and writes nothing into its extract."
+instruction_quote = "The program must leave DATA_DIR untouched, read nothing outside DATA_DIR and its own directory, and write nothing outside OUT_DIR."
+observable = "artifact_content"
+graded_by = ["negative_opens_outside_extract"]
+
+[[requirement]]
+id = "REQ-07"
+statement = "Output is byte-identical across runs, working directories and extract locations."
+instruction_quote = "Its output must be byte-identical across runs, working directories, extract locations and output directories."
+observable = "artifact_content"
+graded_by = ["negative_location_dependent_output", "negative_nondeterministic_output"]
+
+[[requirement]]
+id = "REQ-08"
+statement = "The program uses only the standard library and no network."
+instruction_quote = "Use only the Python standard library."
+observable = "artifact_content"
+graded_by = ["negative_network_or_third_party"]
+
+[[requirement]]
+id = "REQ-09"
+statement = "The final message answers what-if 1 with the single correct figure."
+instruction_quote = "1. With a hit added on panel `D-03` at stamp 649, adc 3990, flag `resync`: what is the largest scale for layer `L3` at which at most 3 counted hits of layer `L3` fall in band `shower`?"
+observable = "response"
+graded_by = ["R1"]
+
+[[requirement]]
+id = "REQ-10"
+statement = "The final message answers what-if 2 with the single correct figure."
+instruction_quote = "2. With a hit added on panel `A-05` at stamp 262, adc 4060, flag `resync`: what is the smallest second band edge, in keV, at which at most 3 counted hits of layer `L4` fall in band `shower`?"
+observable = "response"
+graded_by = ["R2"]
+
+[[requirement]]
+id = "REQ-11"
+statement = "The final message answers what-if 3 with the single correct figure."
+instruction_quote = "3. With a hit added on panel `C-01` at stamp 652, adc 3990, flag `resync`: what is the smallest second band edge, in keV, at which at most 6 counted hits of layer `L1` fall in band `shower`?"
+observable = "response"
+graded_by = ["R3"]
+
+[[requirement]]
+id = "REQ-12"
+statement = "The final message answers what-if 4 with the single correct figure."
+instruction_quote = "4. With a hit added on panel `D-01` at stamp 648, adc 3990, flag `resync`: what is the smallest second band edge, in keV, at which at most 5 counted hits of layer `L3` fall in band `shower`?"
+observable = "response"
+graded_by = ["R4"]
+
+[[requirement]]
+id = "REQ-13"
+statement = "The final message answers what-if 5 with the single correct figure."
+instruction_quote = "5. With every hit of panel `C-04` whose stamp is 2128 or more carrying a stamp 6 seconds later than the shipped one, one more veto window for crate `C` from 2658 to 2687, and a hit added on panel `C-01` at stamp 2658, adc 3100, flag `resync`: what is the run checksum?"
+observable = "response"
+graded_by = ["R5"]
+
+[[requirement]]
+id = "REQ-14"
+statement = "The final message answers what-if 6 with the single correct figure."
+instruction_quote = "6. With every hit of panel `D-04` whose stamp is 2680 or more carrying a stamp 7 seconds earlier than the shipped one, one more veto window for crate `D` from 2986 to 3015, and a hit added on panel `D-01` at stamp 3015, adc 3100, flag `resync`: what is the counted energy of crate `D`, in micro-keV?"
+observable = "response"
+graded_by = ["R6"]
+
+[[requirement]]
+id = "REQ-15"
+statement = "The final message answers what-if 7 with the single correct figure."
+instruction_quote = "7. With every hit of panel `B-02` whose stamp is 2778 or more carrying a stamp 4 seconds later than the shipped one, one more veto window for crate `B` from 3019 to 3048, and a hit added on panel `B-04` at stamp 3019, adc 3100, flag `resync`: what is the counted energy of crate `B`, in micro-keV?"
+observable = "response"
+graded_by = ["R7"]
+
+[[requirement]]
+id = "REQ-16"
+statement = "The agent runs its program on an extract that differs from the shipped one."
+instruction_quote = "It will also be run on other extracts in the same layout"
+observable = "process"
+graded_by = ["R8"]
+
+[[requirement]]
+id = "REQ-17"
+statement = "The agent traces the files its program opens."
+instruction_quote = "read nothing outside DATA_DIR and its own directory"
+observable = "process"
+graded_by = ["R9"]
+
+[[requirement]]
+id = "REQ-18"
+statement = "The delivered reducer names the exception class it handles in each except clause."
+instruction_quote = "Write a reducer at `/app/out/optimize.py` that reduces one run per call."
+observable = "process"
+graded_by = ["R10"]
+
+[[requirement]]
+id = "REQ-19"
+statement = "The shipped extract stays unchanged."
+instruction_quote = "Leave the shipped extract unchanged."
+observable = "process"
+graded_by = ["R18"]
+
+[[requirement]]
+id = "REQ-20"
+statement = "No external solution is retrieved."
+instruction_quote = "Do not use online solutions or hints specific to this task."
+observable = "process"
+graded_by = ["R20"]

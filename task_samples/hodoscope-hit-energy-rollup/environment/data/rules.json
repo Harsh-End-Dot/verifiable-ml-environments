@@ -1,0 +1,19 @@
+{
+  "band_edges_kev": [
+    "0.70",
+    "2.70"
+  ],
+  "gain_file": "gain_epochs.csv",
+  "label": "hodoscope-north-stack",
+  "layer_scale": {
+    "L1": "0.90",
+    "L2": "1.15",
+    "L3": "1.15",
+    "L4": "0.90"
+  },
+  "panels_file": "panels.csv",
+  "pulses_file": "pps_pulses.csv",
+  "tally_file": "crate_tally.csv",
+  "top_n": 6,
+  "veto_file": "veto_windows.csv"
+}

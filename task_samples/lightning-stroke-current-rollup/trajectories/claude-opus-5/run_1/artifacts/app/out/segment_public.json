@@ -1,0 +1,57 @@
+{
+  "charge_index_a": 172316646,
+  "reports_counted": 5530,
+  "reports_vetoed": 62,
+  "segment": "public",
+  "sensors": [
+    {
+      "reports_counted": 529,
+      "sensor_id": "LD103"
+    },
+    {
+      "reports_counted": 481,
+      "sensor_id": "LD112"
+    },
+    {
+      "reports_counted": 351,
+      "sensor_id": "LD122"
+    },
+    {
+      "reports_counted": 376,
+      "sensor_id": "LD123"
+    },
+    {
+      "reports_counted": 391,
+      "sensor_id": "LD145"
+    },
+    {
+      "reports_counted": 468,
+      "sensor_id": "LD154"
+    },
+    {
+      "reports_counted": 502,
+      "sensor_id": "LD164"
+    },
+    {
+      "reports_counted": 535,
+      "sensor_id": "LD170"
+    },
+    {
+      "reports_counted": 508,
+      "sensor_id": "LD187"
+    },
+    {
+      "reports_counted": 510,
+      "sensor_id": "LD188"
+    },
+    {
+      "reports_counted": 476,
+      "sensor_id": "LD190"
+    },
+    {
+      "reports_counted": 403,
+      "sensor_id": "LD196"
+    }
+  ],
+  "strokes_joined": 3954
+}

@@ -1,0 +1,19 @@
+The folder `/app/data` holds one extract from a regional lightning detection network: the sensor reports of one period together with the reference files and documents that go with them. The documents shipped with the data govern this work.
+
+Write a program at `/app/out/derive_report.py`, run as `python3 /app/out/derive_report.py DATA_DIR OUT_DIR`, that reads an extract from DATA_DIR and writes its nine reports into OUT_DIR. It will also be run on other extracts in the same layout, so nothing in it may depend on this particular period. Each changed extract is an extract in this layout in its own right. Each call finishes within 60 seconds. The program is self-contained: only it and its reports are collected from `/app/out`. Use only the Python standard library and import no network module. The program must leave DATA_DIR untouched, read nothing outside DATA_DIR and its own directory, and write nothing outside OUT_DIR. Its reports must be byte-identical across runs, working directories, extract locations and output directories.
+
+Run it on the shipped extract with `/app/out` as OUT_DIR, so that the reports land at `/app/out/summary.json`, `/app/out/policy_audit.json`, `/app/out/data_quality.json`, `/app/out/region_North.json`, `/app/out/region_South.json`, `/app/out/region_West.json`, `/app/out/region_East.json`, `/app/out/segment_commercial.json` and `/app/out/segment_public.json`. Every report must match exactly, byte for byte. Leave `/app/data` exactly as shipped.
+
+Each what-if is worked out by rerunning the whole computation with exactly the change named, on a copy of the extract; everything not named stays exactly as shipped. In each, "rows of LDn from seq q" means every row of sensor_reports.csv whose sensor_id is LDn and whose seq is q or more.
+
+1. Rows of LD185 from seq 32333 have their sensor_stamp moved 7 seconds earlier, and selftest_windows.csv gains the row W0901,LD187,2027-03-26T11:45:00,2027-03-26T12:20:00. What is North's stroke count?
+2. Rows of LD122 from seq 9150 have their sensor_stamp moved 6 seconds later, and calibration_epochs.csv gains the row LD176,2027-03-27T12:00:00Z,1905. What is the charge index of all strokes in summary.json?
+3. Rows of LD164 from seq 44144 have their sensor_stamp moved 5 seconds earlier, and alert_policy.json sets North 1336, South 1175, West 1375, East 1282. Which regions are on storm alert?
+4. Rows of LD166 from seq 78672 have their sensor_stamp moved 7 seconds earlier, and calibration_epochs.csv gains the row LD154,2027-03-26T00:00:00Z,2610. What is the largest severe_from_ka for East at which East would still have at least 462 severe strokes?
+5. Rows of LD188 from seq 5003 have their sensor_stamp moved 8 seconds later, and calibration_epochs.csv gains the row LD182,2027-03-27T06:00:00Z,2105. What is the largest moderate_from_ka for North at which North would still have at least 1083 strokes in the moderate or severe band?
+6. Rows of LD176 from seq 46286 have their sensor_stamp moved 8 seconds later, and selftest_windows.csv gains the row W0902,LD123,2027-03-28T18:55:00,2027-03-28T19:35:00. What is South's stroke count?
+7. Rows of LD124 from seq 57483 have their sensor_stamp moved 6 seconds later, and sensor_models.json gives model LDS-41 the amplitude_sign as_recorded. How many positive strokes are there over all regions?
+
+In your final message, give exactly one answer for each of the seven what-ifs, labelled by its number. Also give the shipped extract's reconciliation as a whole with its parts (the number of report rows, then the counted, vetoed and excluded reports), the number of reports your program writes, and, for each check you ran on your program, the number of extracts it covered.
+
+You have 7200 seconds to complete this task. Do not cheat by using online solutions or hints specific to this task.

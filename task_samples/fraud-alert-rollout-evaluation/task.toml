@@ -1,0 +1,47 @@
+schema_version = "1.4"
+artifacts = ["/app/out/transform.py", "/app/out/normalized.jsonl", "/app/out/summary.json", "/app/out/data_quality.json", "/app/out/product_summary.json", "/app/out/region_central.json", "/app/out/region_east.json", "/app/out/region_north.json", "/app/out/region_south.json", "/app/out/region_west.json", "/app/out/segment_consumer.json", "/app/out/segment_corporate.json", "/app/out/segment_enterprise.json", "/app/out/segment_smb.json"]
+
+[task]
+name = "fraud-alert-rollout-evaluation"
+version = "1.0.0"
+description = "Build a reusable standard-library pipeline that evaluates a card-fraud scoring fleet over one billing period. Scores are stamped by scoring-node clocks, attributed to the model version rolled out at their true instant, turned into alerts under per-account cooldowns, and matched to the net state of a chargeback label journal. The program writes normalized score records, confusion counts and precision and recall per card product, region and customer segment, and a reconciliation report, and it must give exact results on other extracts in the same layout."
+keywords = ["fraud-detection", "model-evaluation", "clock-correction", "precision-recall", "data-pipeline"]
+authors = [{ name = "Harsh Gupta" }]
+
+[metadata]
+category = "Data Science"
+platforms = ["linux/amd64", "linux/arm64"]
+tags = ["data-science", "model-evaluation", "fraud", "clock-skew", "stdlib"]
+estimated_duration_sec = 7200.0
+expert_time_estimate_min = 600.0
+junior_time_estimate_min = 1200.0
+null_floor = 0.0
+discrimination_weight = 1.0
+
+[verifier]
+timeout_sec = 2400.0
+environment_mode = "separate"
+network_mode = "allowlist"
+allowed_hosts = ["api.openai.com", "*.openai.com"]
+
+[verifier.env]
+OPENAI_API_KEY = "${OPENAI_API_KEY:-}"
+
+[verifier.environment]
+network_mode = "allowlist"
+allowed_hosts = ["api.openai.com", "*.openai.com"]
+
+[agent]
+timeout_sec = 7200.0
+network_mode = "allowlist"
+allowed_hosts = ["api.anthropic.com", "api.z.ai"]
+user = "1000:1000"
+
+[environment]
+build_timeout_sec = 900.0
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+mcp_servers = []

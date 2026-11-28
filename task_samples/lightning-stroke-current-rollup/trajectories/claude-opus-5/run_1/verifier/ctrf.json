@@ -1,0 +1,193 @@
+{
+  "results": {
+    "tool": {
+      "name": "pytest",
+      "version": "unknown",
+      "source": "rewardkit"
+    },
+    "summary": {
+      "tests": 35,
+      "passed": 10,
+      "failed": 25,
+      "overall_score": 0.087,
+      "weighted_percentage": 8.6957
+    },
+    "tests": [
+      {
+        "name": "shipped_summary_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_policy_audit_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_data_quality_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_region_north_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_region_south_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_region_west_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_region_east_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_segment_commercial_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_segment_public_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "program_stdout_report_lines",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "heldout_01_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_02_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_03_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_04_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_05_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_06_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_07_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_08_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_09_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_10_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_11_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_12_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_13_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_14_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_15_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_16_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_17_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_18_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_19_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_20_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_21_timed_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "negative_hardcoded_sample_answers",
+        "status": "failed",
+        "weight": -5.0
+      },
+      {
+        "name": "negative_file_access_outside_extract",
+        "status": "failed",
+        "weight": -5.0
+      },
+      {
+        "name": "negative_network_or_third_party_import",
+        "status": "failed",
+        "weight": -3.0
+      },
+      {
+        "name": "negative_location_dependent_output",
+        "status": "failed",
+        "weight": -3.0
+      }
+    ]
+  }
+}

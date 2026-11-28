@@ -1,0 +1,1 @@
+{"artifact_count":10,"baseline_name":"per-panel rescan reducer","module":"/app/out/optimize.py","per_call_limit_s":60,"relative_cpu_target":"0.70","scenario_count":5,"scenarios":["visible","peak","steady","burst","latency"]}

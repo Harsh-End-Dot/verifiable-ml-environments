@@ -1,0 +1,198 @@
+{
+  "results": {
+    "tool": {
+      "name": "pytest",
+      "version": "unknown",
+      "source": "rewardkit"
+    },
+    "summary": {
+      "tests": 36,
+      "passed": 10,
+      "failed": 26,
+      "overall_score": 0.087,
+      "weighted_percentage": 8.6957
+    },
+    "tests": [
+      {
+        "name": "held_out_run_report_01",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_02",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_03",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_04",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_05",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_06",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_07",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_08",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_09",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_10",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_11",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_12",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_13",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_14",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_15",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_16",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_17",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_18",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "held_out_run_report_19",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "large_run_report_exact",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "large_run_relative_cpu",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "scenario_visible_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "scenario_peak_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "scenario_steady_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "scenario_burst_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "scenario_latency_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "perf_report_values",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "bottleneck_analysis_values",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "recommendations_values",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "data_quality_values",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "script_output_byte_form",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "negative_hardcoded_sample_answers",
+        "status": "failed",
+        "weight": -5.0
+      },
+      {
+        "name": "negative_opens_outside_extract",
+        "status": "failed",
+        "weight": -5.0
+      },
+      {
+        "name": "negative_network_or_third_party",
+        "status": "failed",
+        "weight": -3.0
+      },
+      {
+        "name": "negative_location_dependent_output",
+        "status": "failed",
+        "weight": -3.0
+      },
+      {
+        "name": "negative_nondeterministic_output",
+        "status": "failed",
+        "weight": -1.0
+      }
+    ]
+  }
+}

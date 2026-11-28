@@ -1,0 +1,20 @@
+{
+  "bands": {
+    "East": {
+      "moderate_from_ka": "8.70",
+      "severe_from_ka": "30.40"
+    },
+    "North": {
+      "moderate_from_ka": "11.95",
+      "severe_from_ka": "35.25"
+    },
+    "South": {
+      "moderate_from_ka": "12.10",
+      "severe_from_ka": "33.65"
+    },
+    "West": {
+      "moderate_from_ka": "10.40",
+      "severe_from_ka": "33.70"
+    }
+  }
+}

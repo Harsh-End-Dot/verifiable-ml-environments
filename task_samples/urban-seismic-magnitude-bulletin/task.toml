@@ -1,0 +1,47 @@
+schema_version = "1.4"
+artifacts = ["/app/out/derive_report.py", "/app/out/summary.json", "/app/out/policy_audit.json", "/app/out/data_quality.json", "/app/out/region_North.json", "/app/out/region_South.json", "/app/out/region_West.json", "/app/out/region_East.json", "/app/out/segment_commercial.json", "/app/out/segment_public.json"]
+
+[task]
+name = "urban-seismic-magnitude-bulletin"
+version = "1.0.0"
+description = "Derive an exact monthly local-magnitude bulletin for an urban seismic network from amplitude readings, origins, a station inventory, an attenuation table and the national agency bulletin, and deliver a reusable standard-library program that reproduces every report on other extracts in the same layout."
+keywords = ["seismology", "local-magnitude", "station-corrections", "declustering", "python", "stdlib"]
+authors = [{ name = "Harsh Gupta" }]
+
+[metadata]
+category = "Scientific Computing"
+platforms = ["linux/amd64", "linux/arm64"]
+tags = ["seismology", "magnitude", "calibration", "scientific-computing", "python"]
+estimated_duration_sec = 7200.0
+expert_time_estimate_min = 600.0
+junior_time_estimate_min = 1200.0
+null_floor = 0.0
+discrimination_weight = 1.0
+
+[verifier]
+timeout_sec = 2400.0
+environment_mode = "separate"
+network_mode = "allowlist"
+allowed_hosts = ["api.openai.com", "*.openai.com"]
+
+[verifier.env]
+OPENAI_API_KEY = "${OPENAI_API_KEY:-}"
+
+[verifier.environment]
+network_mode = "allowlist"
+allowed_hosts = ["api.openai.com", "*.openai.com"]
+
+[agent]
+timeout_sec = 7200.0
+network_mode = "allowlist"
+allowed_hosts = ["api.anthropic.com", "api.z.ai"]
+user = "1000:1000"
+
+[environment]
+build_timeout_sec = 900.0
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+mcp_servers = []

@@ -1,0 +1,33 @@
+{
+  "charge_index_a": 165218865,
+  "period_end_utc": "2027-03-31T00:00:00Z",
+  "period_start_utc": "2027-03-24T00:00:00Z",
+  "reconciliation": {
+    "reports_counted": 11604,
+    "reports_excluded": 192,
+    "reports_in": 11956,
+    "reports_vetoed": 160,
+    "residual": 0
+  },
+  "regions_on_alert": [
+    "North",
+    "West",
+    "East"
+  ],
+  "reports_counted": 11604,
+  "reports_in": 11956,
+  "reports_orphaned": 5,
+  "reports_out_of_period": 71,
+  "reports_resent": 116,
+  "reports_vetoed": 160,
+  "strokes": 5227,
+  "strokes_by_band": {
+    "faint": 754,
+    "moderate": 2659,
+    "severe": 1814
+  },
+  "strokes_by_polarity": {
+    "negative": 4622,
+    "positive": 605
+  }
+}

@@ -1,0 +1,47 @@
+schema_version = "1.4"
+artifacts = ["/app/out/derive_report.py", "/app/out/summary.json", "/app/out/policy_audit.json", "/app/out/data_quality.json", "/app/out/region_North.json", "/app/out/region_South.json", "/app/out/region_West.json", "/app/out/region_East.json", "/app/out/segment_commercial.json", "/app/out/segment_public.json"]
+
+[task]
+name = "lightning-stroke-current-rollup"
+version = "1.0.0"
+description = "A regional lightning-detection network stamps each detected return stroke with the detecting sensor's own clock. Write a reusable standard-library program that rebuilds every stroke's true UTC instant, applies the network's self-test vetoes in each region's local time, converts raw amplitudes to peak current through the calibration epoch in force, classifies strokes into the region's current bands, and rolls up stroke counts and charge per region and per owner segment with a storm-alert decision and a reconciliation. The program must run unchanged on other extracts in the same layout."
+keywords = ["lightning", "geophysics", "clock-offset", "calibration", "time-zones", "python", "stdlib"]
+authors = [{ name = "Harsh Gupta" }]
+
+[metadata]
+category = "Scientific Computing"
+platforms = ["linux/amd64", "linux/arm64"]
+tags = ["scientific-computing", "lightning", "timekeeping", "calibration", "reconciliation"]
+estimated_duration_sec = 7200.0
+expert_time_estimate_min = 600.0
+junior_time_estimate_min = 1500.0
+null_floor = 0.0
+discrimination_weight = 1.0
+
+[verifier]
+timeout_sec = 2700.0
+environment_mode = "separate"
+network_mode = "allowlist"
+allowed_hosts = ["api.openai.com", "*.openai.com"]
+
+[verifier.env]
+OPENAI_API_KEY = "${OPENAI_API_KEY:-}"
+
+[verifier.environment]
+network_mode = "allowlist"
+allowed_hosts = ["api.openai.com", "*.openai.com"]
+
+[agent]
+timeout_sec = 7200.0
+network_mode = "allowlist"
+allowed_hosts = ["api.anthropic.com", "api.z.ai"]
+user = "1000:1000"
+
+[environment]
+build_timeout_sec = 900.0
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+mcp_servers = []

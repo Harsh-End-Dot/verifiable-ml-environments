@@ -1,0 +1,459 @@
+{"action": "confirm", "entry_id": "LJ-00010", "event_id": "SC-1042632", "fraud_cents": 178138, "recorded_utc": "2026-09-07T09:01:37Z"}
+{"action": "confirm", "entry_id": "LJ-00011", "event_id": "SC-1041182", "fraud_cents": 4858, "recorded_utc": "2026-09-07T11:14:02Z"}
+{"action": "confirm", "entry_id": "LJ-00012", "event_id": "SC-1042098", "fraud_cents": 138010, "recorded_utc": "2026-09-07T12:17:37Z"}
+{"action": "confirm", "entry_id": "LJ-00013", "event_id": "SC-1042726", "fraud_cents": 144309, "recorded_utc": "2026-09-07T16:40:36Z"}
+{"action": "confirm", "entry_id": "LJ-00014", "event_id": "SC-1041593", "fraud_cents": 179485, "recorded_utc": "2026-09-07T17:26:32Z"}
+{"action": "confirm", "entry_id": "LJ-00015", "event_id": "SC-1045675", "fraud_cents": 59335, "recorded_utc": "2026-09-07T17:52:30Z"}
+{"action": "confirm", "entry_id": "LJ-00016", "event_id": "SC-1040393", "fraud_cents": 54609, "recorded_utc": "2026-09-07T18:29:26Z"}
+{"action": "confirm", "entry_id": "LJ-00017", "event_id": "SC-1043937", "fraud_cents": 158887, "recorded_utc": "2026-09-07T21:18:36Z"}
+{"action": "confirm", "entry_id": "LJ-00018", "event_id": "SC-1044537", "fraud_cents": 94529, "recorded_utc": "2026-09-07T22:07:42Z"}
+{"action": "confirm", "entry_id": "LJ-00019", "event_id": "SC-1047219", "fraud_cents": 87740, "recorded_utc": "2026-09-08T00:08:57Z"}
+{"action": "confirm", "entry_id": "LJ-00020", "event_id": "SC-1043892", "fraud_cents": 86124, "recorded_utc": "2026-09-08T01:08:37Z"}
+{"action": "confirm", "entry_id": "LJ-00021", "event_id": "SC-1046074", "fraud_cents": 13249, "recorded_utc": "2026-09-08T03:24:16Z"}
+{"action": "confirm", "entry_id": "LJ-00022", "event_id": "SC-1047584", "fraud_cents": 125830, "recorded_utc": "2026-09-08T03:55:27Z"}
+{"action": "confirm", "entry_id": "LJ-00023", "event_id": "SC-1044743", "fraud_cents": 84512, "recorded_utc": "2026-09-08T12:12:04Z"}
+{"action": "confirm", "entry_id": "LJ-00024", "event_id": "SC-1052905", "fraud_cents": 179050, "recorded_utc": "2026-09-08T13:57:39Z"}
+{"action": "confirm", "entry_id": "LJ-00025", "event_id": "SC-1044983", "fraud_cents": 151783, "recorded_utc": "2026-09-08T16:33:30Z"}
+{"action": "confirm", "entry_id": "LJ-00026", "event_id": "SC-1047316", "fraud_cents": 103167, "recorded_utc": "2026-09-08T18:37:24Z"}
+{"action": "confirm", "entry_id": "LJ-00027", "event_id": "SC-1047000", "fraud_cents": 43448, "recorded_utc": "2026-09-08T19:54:48Z"}
+{"action": "confirm", "entry_id": "LJ-00028", "event_id": "SC-1046604", "fraud_cents": 42383, "recorded_utc": "2026-09-08T20:33:11Z"}
+{"action": "confirm", "entry_id": "LJ-00029", "event_id": "SC-1041368", "fraud_cents": 75886, "recorded_utc": "2026-09-08T23:30:14Z"}
+{"action": "confirm", "entry_id": "LJ-00030", "event_id": "SC-1054445", "fraud_cents": 40306, "recorded_utc": "2026-09-08T23:41:03Z"}
+{"action": "confirm", "entry_id": "LJ-00031", "event_id": "SC-1044494", "fraud_cents": 116724, "recorded_utc": "2026-09-09T00:12:52Z"}
+{"action": "confirm", "entry_id": "LJ-00032", "event_id": "SC-1043434", "fraud_cents": 76955, "recorded_utc": "2026-09-09T00:40:27Z"}
+{"action": "confirm", "entry_id": "LJ-00033", "event_id": "SC-1049207", "fraud_cents": 33272, "recorded_utc": "2026-09-09T00:57:31Z"}
+{"action": "confirm", "entry_id": "LJ-00034", "event_id": "SC-1042507", "fraud_cents": 134019, "recorded_utc": "2026-09-09T02:35:33Z"}
+{"action": "confirm", "entry_id": "LJ-00035", "event_id": "SC-1040967", "fraud_cents": 29508, "recorded_utc": "2026-09-09T03:20:35Z"}
+{"action": "confirm", "entry_id": "LJ-00036", "event_id": "SC-1043876", "fraud_cents": 145080, "recorded_utc": "2026-09-09T05:48:12Z"}
+{"action": "confirm", "entry_id": "LJ-00037", "event_id": "SC-1053639", "fraud_cents": 118680, "recorded_utc": "2026-09-09T06:01:51Z"}
+{"action": "confirm", "entry_id": "LJ-00038", "event_id": "SC-1054087", "fraud_cents": 61014, "recorded_utc": "2026-09-09T06:57:54Z"}
+{"action": "confirm", "entry_id": "LJ-00039", "event_id": "SC-1043699", "fraud_cents": 24224, "recorded_utc": "2026-09-09T07:49:56Z"}
+{"action": "confirm", "entry_id": "LJ-00040", "event_id": "SC-1050062", "fraud_cents": 111052, "recorded_utc": "2026-09-09T09:47:20Z"}
+{"action": "confirm", "entry_id": "LJ-00041", "event_id": "SC-1049134", "fraud_cents": 135563, "recorded_utc": "2026-09-09T10:00:04Z"}
+{"action": "confirm", "entry_id": "LJ-00042", "event_id": "SC-1042135", "fraud_cents": 79134, "recorded_utc": "2026-09-09T11:02:14Z"}
+{"action": "confirm", "entry_id": "LJ-00043", "event_id": "SC-1052562", "fraud_cents": 108781, "recorded_utc": "2026-09-09T11:33:07Z"}
+{"action": "confirm", "entry_id": "LJ-00044", "event_id": "SC-1043376", "fraud_cents": 15267, "recorded_utc": "2026-09-09T13:37:18Z"}
+{"action": "reverse", "entry_id": "LJ-00045", "event_id": "SC-1054445", "recorded_utc": "2026-09-09T14:16:37Z"}
+{"action": "confirm", "entry_id": "LJ-00046", "event_id": "SC-1042071", "fraud_cents": 20824, "recorded_utc": "2026-09-09T14:20:41Z"}
+{"action": "confirm", "entry_id": "LJ-00047", "event_id": "SC-1054191", "fraud_cents": 60402, "recorded_utc": "2026-09-09T14:24:00Z"}
+{"action": "confirm", "entry_id": "LJ-00048", "event_id": "SC-1044048", "fraud_cents": 170421, "recorded_utc": "2026-09-09T15:48:39Z"}
+{"action": "confirm", "entry_id": "LJ-00049", "event_id": "SC-1055399", "fraud_cents": 76864, "recorded_utc": "2026-09-09T16:27:37Z"}
+{"action": "confirm", "entry_id": "LJ-00050", "event_id": "SC-1054151", "fraud_cents": 42147, "recorded_utc": "2026-09-09T16:30:31Z"}
+{"action": "confirm", "entry_id": "LJ-00051", "event_id": "SC-1056701", "fraud_cents": 46305, "recorded_utc": "2026-09-09T18:07:19Z"}
+{"action": "confirm", "entry_id": "LJ-00052", "event_id": "SC-1049979", "fraud_cents": 178798, "recorded_utc": "2026-09-09T18:47:26Z"}
+{"action": "confirm", "entry_id": "LJ-00053", "event_id": "SC-1047136", "fraud_cents": 110011, "recorded_utc": "2026-09-09T19:13:31Z"}
+{"action": "confirm", "entry_id": "LJ-00054", "event_id": "SC-1042224", "fraud_cents": 30229, "recorded_utc": "2026-09-09T20:31:56Z"}
+{"action": "confirm", "entry_id": "LJ-00055", "event_id": "SC-1049626", "fraud_cents": 72886, "recorded_utc": "2026-09-09T22:39:06Z"}
+{"action": "confirm", "entry_id": "LJ-00056", "event_id": "SC-0000001", "fraud_cents": 5000, "recorded_utc": "2026-09-10T00:00:00Z"}
+{"action": "reverse", "entry_id": "LJ-00057", "event_id": "SC-1049979", "recorded_utc": "2026-09-10T01:18:17Z"}
+{"action": "confirm", "entry_id": "LJ-00058", "event_id": "SC-1053446", "fraud_cents": 174371, "recorded_utc": "2026-09-10T01:24:09Z"}
+{"action": "confirm", "entry_id": "LJ-00059", "event_id": "SC-1044085", "fraud_cents": 163143, "recorded_utc": "2026-09-10T01:50:18Z"}
+{"action": "confirm", "entry_id": "LJ-00060", "event_id": "SC-1042288", "fraud_cents": 159246, "recorded_utc": "2026-09-10T02:45:54Z"}
+{"action": "confirm", "entry_id": "LJ-00061", "event_id": "SC-1050834", "fraud_cents": 29754, "recorded_utc": "2026-09-10T03:13:34Z"}
+{"action": "confirm", "entry_id": "LJ-00062", "event_id": "SC-1040503", "fraud_cents": 141883, "recorded_utc": "2026-09-10T03:32:02Z"}
+{"action": "confirm", "entry_id": "LJ-00063", "event_id": "SC-1046877", "fraud_cents": 171568, "recorded_utc": "2026-09-10T03:50:25Z"}
+{"action": "reverse", "entry_id": "LJ-00064", "event_id": "SC-1042632", "recorded_utc": "2026-09-10T04:30:02Z"}
+{"action": "confirm", "entry_id": "LJ-00065", "event_id": "SC-1053913", "fraud_cents": 68369, "recorded_utc": "2026-09-10T05:32:08Z"}
+{"action": "confirm", "entry_id": "LJ-00066", "event_id": "SC-1049254", "fraud_cents": 126065, "recorded_utc": "2026-09-10T06:34:54Z"}
+{"action": "confirm", "entry_id": "LJ-00067", "event_id": "SC-1041328", "fraud_cents": 299, "recorded_utc": "2026-09-10T06:57:08Z"}
+{"action": "confirm", "entry_id": "LJ-00068", "event_id": "SC-1048872", "fraud_cents": 55810, "recorded_utc": "2026-09-10T07:26:08Z"}
+{"action": "confirm", "entry_id": "LJ-00069", "event_id": "SC-1053732", "fraud_cents": 110878, "recorded_utc": "2026-09-10T09:01:12Z"}
+{"action": "reverse", "entry_id": "LJ-00070", "event_id": "SC-1053446", "recorded_utc": "2026-09-10T09:11:25Z"}
+{"action": "confirm", "entry_id": "LJ-00071", "event_id": "SC-1054778", "fraud_cents": 69312, "recorded_utc": "2026-09-10T10:02:58Z"}
+{"action": "confirm", "entry_id": "LJ-00072", "event_id": "SC-1040765", "fraud_cents": 82511, "recorded_utc": "2026-09-10T10:11:34Z"}
+{"action": "reverse", "entry_id": "LJ-00073", "event_id": "SC-1041328", "recorded_utc": "2026-09-10T10:27:39Z"}
+{"action": "confirm", "entry_id": "LJ-00074", "event_id": "SC-1047780", "fraud_cents": 10238, "recorded_utc": "2026-09-10T11:34:42Z"}
+{"action": "reverse", "entry_id": "LJ-00075", "event_id": "SC-1047584", "recorded_utc": "2026-09-10T12:37:27Z"}
+{"action": "confirm", "entry_id": "LJ-00076", "event_id": "SC-1056531", "fraud_cents": 52929, "recorded_utc": "2026-09-10T13:39:50Z"}
+{"action": "confirm", "entry_id": "LJ-00077", "event_id": "SC-1052195", "fraud_cents": 41903, "recorded_utc": "2026-09-10T16:53:32Z"}
+{"action": "confirm", "entry_id": "LJ-00078", "event_id": "SC-1045630", "fraud_cents": 40428, "recorded_utc": "2026-09-10T18:29:51Z"}
+{"action": "reverse", "entry_id": "LJ-00079", "event_id": "SC-1044494", "recorded_utc": "2026-09-10T18:41:18Z"}
+{"action": "reverse", "entry_id": "LJ-00080", "event_id": "SC-1047219", "recorded_utc": "2026-09-10T19:02:26Z"}
+{"action": "confirm", "entry_id": "LJ-00081", "event_id": "SC-1043814", "fraud_cents": 33609, "recorded_utc": "2026-09-10T19:29:42Z"}
+{"action": "reverse", "entry_id": "LJ-00082", "event_id": "SC-1043434", "recorded_utc": "2026-09-10T20:17:46Z"}
+{"action": "reverse", "entry_id": "LJ-00083", "event_id": "SC-1055399", "recorded_utc": "2026-09-10T20:40:26Z"}
+{"action": "confirm", "entry_id": "LJ-00084", "event_id": "SC-1055558", "fraud_cents": 122105, "recorded_utc": "2026-09-10T21:41:32Z"}
+{"action": "confirm", "entry_id": "LJ-00085", "event_id": "SC-1049495", "fraud_cents": 31350, "recorded_utc": "2026-09-10T22:12:32Z"}
+{"action": "confirm", "entry_id": "LJ-00086", "event_id": "SC-1041581", "fraud_cents": 66347, "recorded_utc": "2026-09-10T23:45:06Z"}
+{"action": "confirm", "entry_id": "LJ-00087", "event_id": "SC-1043914", "fraud_cents": 57153, "recorded_utc": "2026-09-11T00:04:41Z"}
+{"action": "reverse", "entry_id": "LJ-00088", "event_id": "SC-1044085", "recorded_utc": "2026-09-11T00:27:51Z"}
+{"action": "confirm", "entry_id": "LJ-00089", "event_id": "SC-1056587", "fraud_cents": 35021, "recorded_utc": "2026-09-11T01:58:21Z"}
+{"action": "confirm", "entry_id": "LJ-00090", "event_id": "SC-1053549", "fraud_cents": 74800, "recorded_utc": "2026-09-11T02:36:59Z"}
+{"action": "confirm", "entry_id": "LJ-00091", "event_id": "SC-1048223", "fraud_cents": 106596, "recorded_utc": "2026-09-11T02:58:11Z"}
+{"action": "confirm", "entry_id": "LJ-00092", "event_id": "SC-1043935", "fraud_cents": 95913, "recorded_utc": "2026-09-11T03:51:39Z"}
+{"action": "confirm", "entry_id": "LJ-00093", "event_id": "SC-1045664", "fraud_cents": 39233, "recorded_utc": "2026-09-11T05:24:56Z"}
+{"action": "confirm", "entry_id": "LJ-00094", "event_id": "SC-1052461", "fraud_cents": 28494, "recorded_utc": "2026-09-11T05:48:38Z"}
+{"action": "confirm", "entry_id": "LJ-00095", "event_id": "SC-1045345", "fraud_cents": 161158, "recorded_utc": "2026-09-11T07:03:09Z"}
+{"action": "confirm", "entry_id": "LJ-00096", "event_id": "SC-1054952", "fraud_cents": 72354, "recorded_utc": "2026-09-11T07:50:11Z"}
+{"action": "confirm", "entry_id": "LJ-00097", "event_id": "SC-1042429", "fraud_cents": 41390, "recorded_utc": "2026-09-11T07:55:11Z"}
+{"action": "confirm", "entry_id": "LJ-00098", "event_id": "SC-1055825", "fraud_cents": 124010, "recorded_utc": "2026-09-11T08:37:07Z"}
+{"action": "confirm", "entry_id": "LJ-00099", "event_id": "SC-1042550", "fraud_cents": 57992, "recorded_utc": "2026-09-11T08:54:41Z"}
+{"action": "confirm", "entry_id": "LJ-00100", "event_id": "SC-1052853", "fraud_cents": 40663, "recorded_utc": "2026-09-11T09:12:34Z"}
+{"action": "confirm", "entry_id": "LJ-00101", "event_id": "SC-1049059", "fraud_cents": 127656, "recorded_utc": "2026-09-11T09:46:48Z"}
+{"action": "confirm", "entry_id": "LJ-00102", "event_id": "SC-1042218", "fraud_cents": 60824, "recorded_utc": "2026-09-11T11:27:44Z"}
+{"action": "confirm", "entry_id": "LJ-00103", "event_id": "SC-1056172", "fraud_cents": 76805, "recorded_utc": "2026-09-11T12:58:02Z"}
+{"action": "confirm", "entry_id": "LJ-00104", "event_id": "SC-1055968", "fraud_cents": 177775, "recorded_utc": "2026-09-11T13:39:17Z"}
+{"action": "confirm", "entry_id": "LJ-00105", "event_id": "SC-1048771", "fraud_cents": 76654, "recorded_utc": "2026-09-11T14:18:08Z"}
+{"action": "confirm", "entry_id": "LJ-00106", "event_id": "SC-1046689", "fraud_cents": 76459, "recorded_utc": "2026-09-11T14:45:16Z"}
+{"action": "confirm", "entry_id": "LJ-00107", "event_id": "SC-1042764", "fraud_cents": 126992, "recorded_utc": "2026-09-11T15:25:17Z"}
+{"action": "confirm", "entry_id": "LJ-00108", "event_id": "SC-1042187", "fraud_cents": 92640, "recorded_utc": "2026-09-11T17:58:17Z"}
+{"action": "reverse", "entry_id": "LJ-00109", "event_id": "SC-1046689", "recorded_utc": "2026-09-11T18:04:53Z"}
+{"action": "reverse", "entry_id": "LJ-00110", "event_id": "SC-1042071", "recorded_utc": "2026-09-11T20:31:18Z"}
+{"action": "confirm", "entry_id": "LJ-00111", "event_id": "SC-1048228", "fraud_cents": 131050, "recorded_utc": "2026-09-11T22:43:15Z"}
+{"action": "confirm", "entry_id": "LJ-00112", "event_id": "SC-1056165", "fraud_cents": 163636, "recorded_utc": "2026-09-11T23:04:30Z"}
+{"action": "confirm", "entry_id": "LJ-00113", "event_id": "SC-1050987", "fraud_cents": 55846, "recorded_utc": "2026-09-11T23:11:35Z"}
+{"action": "confirm", "entry_id": "LJ-00114", "event_id": "SC-1042043", "fraud_cents": 96404, "recorded_utc": "2026-09-11T23:56:05Z"}
+{"action": "confirm", "entry_id": "LJ-00115", "event_id": "SC-1053671", "fraud_cents": 112798, "recorded_utc": "2026-09-12T01:52:31Z"}
+{"action": "confirm", "entry_id": "LJ-00116", "event_id": "SC-1053940", "fraud_cents": 169384, "recorded_utc": "2026-09-12T02:06:47Z"}
+{"action": "confirm", "entry_id": "LJ-00117", "event_id": "SC-1046538", "fraud_cents": 29555, "recorded_utc": "2026-09-12T02:25:37Z"}
+{"action": "reverse", "entry_id": "LJ-00118", "event_id": "SC-1045345", "recorded_utc": "2026-09-12T03:07:35Z"}
+{"action": "confirm", "entry_id": "LJ-00119", "event_id": "SC-1044621", "fraud_cents": 170989, "recorded_utc": "2026-09-12T03:09:53Z"}
+{"action": "reverse", "entry_id": "LJ-00120", "event_id": "SC-1054952", "recorded_utc": "2026-09-12T03:56:22Z"}
+{"action": "confirm", "entry_id": "LJ-00121", "event_id": "SC-1048446", "fraud_cents": 121462, "recorded_utc": "2026-09-12T04:03:50Z"}
+{"action": "confirm", "entry_id": "LJ-00122", "event_id": "SC-1050338", "fraud_cents": 8300, "recorded_utc": "2026-09-12T04:09:02Z"}
+{"action": "confirm", "entry_id": "LJ-00123", "event_id": "SC-1052578", "fraud_cents": 101349, "recorded_utc": "2026-09-12T06:28:39Z"}
+{"action": "reverse", "entry_id": "LJ-00124", "event_id": "SC-1044743", "recorded_utc": "2026-09-12T06:56:18Z"}
+{"action": "reverse", "entry_id": "LJ-00125", "event_id": "SC-1054151", "recorded_utc": "2026-09-12T07:00:30Z"}
+{"action": "reverse", "entry_id": "LJ-00126", "event_id": "SC-1056531", "recorded_utc": "2026-09-12T07:45:28Z"}
+{"action": "confirm", "entry_id": "LJ-00127", "event_id": "SC-1045406", "fraud_cents": 143717, "recorded_utc": "2026-09-12T08:12:06Z"}
+{"action": "confirm", "entry_id": "LJ-00128", "event_id": "SC-1056802", "fraud_cents": 5232, "recorded_utc": "2026-09-12T08:18:12Z"}
+{"action": "confirm", "entry_id": "LJ-00129", "event_id": "SC-1049588", "fraud_cents": 104773, "recorded_utc": "2026-09-12T08:44:29Z"}
+{"action": "confirm", "entry_id": "LJ-00130", "event_id": "SC-1047932", "fraud_cents": 141072, "recorded_utc": "2026-09-12T10:38:34Z"}
+{"action": "confirm", "entry_id": "LJ-00131", "event_id": "SC-1054041", "fraud_cents": 46023, "recorded_utc": "2026-09-12T10:52:37Z"}
+{"action": "reverse", "entry_id": "LJ-00132", "event_id": "SC-1054087", "recorded_utc": "2026-09-12T10:59:48Z"}
+{"action": "confirm", "entry_id": "LJ-00133", "event_id": "SC-1048062", "fraud_cents": 49364, "recorded_utc": "2026-09-12T11:13:49Z"}
+{"action": "confirm", "entry_id": "LJ-00134", "event_id": "SC-1041296", "fraud_cents": 89663, "recorded_utc": "2026-09-12T11:20:21Z"}
+{"action": "confirm", "entry_id": "LJ-00135", "event_id": "SC-1052566", "fraud_cents": 98903, "recorded_utc": "2026-09-12T11:23:59Z"}
+{"action": "reverse", "entry_id": "LJ-00136", "event_id": "SC-1047780", "recorded_utc": "2026-09-12T11:57:10Z"}
+{"action": "confirm", "entry_id": "LJ-00137", "event_id": "SC-1055362", "fraud_cents": 141598, "recorded_utc": "2026-09-12T13:04:36Z"}
+{"action": "confirm", "entry_id": "LJ-00138", "event_id": "SC-1055056", "fraud_cents": 143206, "recorded_utc": "2026-09-12T13:07:20Z"}
+{"action": "confirm", "entry_id": "LJ-00139", "event_id": "SC-1041857", "fraud_cents": 56963, "recorded_utc": "2026-09-12T13:52:25Z"}
+{"action": "confirm", "entry_id": "LJ-00140", "event_id": "SC-1049066", "fraud_cents": 84798, "recorded_utc": "2026-09-12T13:54:26Z"}
+{"action": "confirm", "entry_id": "LJ-00141", "event_id": "SC-1056328", "fraud_cents": 67817, "recorded_utc": "2026-09-12T15:17:14Z"}
+{"action": "confirm", "entry_id": "LJ-00142", "event_id": "SC-1048840", "fraud_cents": 73215, "recorded_utc": "2026-09-12T18:15:49Z"}
+{"action": "reverse", "entry_id": "LJ-00143", "event_id": "SC-1044621", "recorded_utc": "2026-09-12T20:03:06Z"}
+{"action": "confirm", "entry_id": "LJ-00144", "event_id": "SC-1050701", "fraud_cents": 127281, "recorded_utc": "2026-09-12T20:20:58Z"}
+{"action": "reverse", "entry_id": "LJ-00145", "event_id": "SC-1041368", "recorded_utc": "2026-09-12T20:34:19Z"}
+{"action": "confirm", "entry_id": "LJ-00146", "event_id": "SC-1054054", "fraud_cents": 140279, "recorded_utc": "2026-09-12T21:51:00Z"}
+{"action": "confirm", "entry_id": "LJ-00147", "event_id": "SC-1043704", "fraud_cents": 35226, "recorded_utc": "2026-09-12T22:12:02Z"}
+{"action": "confirm", "entry_id": "LJ-00148", "event_id": "SC-1043821", "fraud_cents": 12937, "recorded_utc": "2026-09-12T23:44:45Z"}
+{"action": "confirm", "entry_id": "LJ-00149", "event_id": "SC-1043151", "fraud_cents": 36357, "recorded_utc": "2026-09-13T00:54:29Z"}
+{"action": "confirm", "entry_id": "LJ-00150", "event_id": "SC-1042136", "fraud_cents": 4277, "recorded_utc": "2026-09-13T01:03:11Z"}
+{"action": "confirm", "entry_id": "LJ-00151", "event_id": "SC-1045455", "fraud_cents": 37548, "recorded_utc": "2026-09-13T01:09:58Z"}
+{"action": "confirm", "entry_id": "LJ-00152", "event_id": "SC-1049345", "fraud_cents": 12646, "recorded_utc": "2026-09-13T02:05:31Z"}
+{"action": "reverse", "entry_id": "LJ-00153", "event_id": "SC-1055825", "recorded_utc": "2026-09-13T02:27:22Z"}
+{"action": "confirm", "entry_id": "LJ-00154", "event_id": "SC-1056083", "fraud_cents": 10172, "recorded_utc": "2026-09-13T03:12:12Z"}
+{"action": "confirm", "entry_id": "LJ-00155", "event_id": "SC-1051700", "fraud_cents": 116584, "recorded_utc": "2026-09-13T03:21:50Z"}
+{"action": "confirm", "entry_id": "LJ-00156", "event_id": "SC-1054458", "fraud_cents": 71030, "recorded_utc": "2026-09-13T03:42:49Z"}
+{"action": "confirm", "entry_id": "LJ-00157", "event_id": "SC-1049019", "fraud_cents": 57981, "recorded_utc": "2026-09-13T05:28:36Z"}
+{"action": "reverse", "entry_id": "LJ-00158", "event_id": "SC-1042218", "recorded_utc": "2026-09-13T06:25:49Z"}
+{"action": "confirm", "entry_id": "LJ-00159", "event_id": "SC-1042384", "fraud_cents": 121582, "recorded_utc": "2026-09-13T07:51:10Z"}
+{"action": "confirm", "entry_id": "LJ-00160", "event_id": "SC-1052250", "fraud_cents": 134199, "recorded_utc": "2026-09-13T08:46:00Z"}
+{"action": "confirm", "entry_id": "LJ-00161", "event_id": "SC-1042827", "fraud_cents": 48848, "recorded_utc": "2026-09-13T08:59:13Z"}
+{"action": "confirm", "entry_id": "LJ-00162", "event_id": "SC-1052136", "fraud_cents": 30512, "recorded_utc": "2026-09-13T10:23:20Z"}
+{"action": "confirm", "entry_id": "LJ-00163", "event_id": "SC-1053369", "fraud_cents": 115474, "recorded_utc": "2026-09-13T10:40:01Z"}
+{"action": "reverse", "entry_id": "LJ-00164", "event_id": "SC-1041581", "recorded_utc": "2026-09-13T11:11:34Z"}
+{"action": "confirm", "entry_id": "LJ-00165", "event_id": "SC-1053866", "fraud_cents": 123162, "recorded_utc": "2026-09-13T11:29:43Z"}
+{"action": "reverse", "entry_id": "LJ-00166", "event_id": "SC-1042384", "recorded_utc": "2026-09-13T12:08:26Z"}
+{"action": "confirm", "entry_id": "LJ-00167", "event_id": "SC-1050740", "fraud_cents": 94793, "recorded_utc": "2026-09-13T12:10:52Z"}
+{"action": "reverse", "entry_id": "LJ-00168", "event_id": "SC-1052853", "recorded_utc": "2026-09-13T14:16:36Z"}
+{"action": "confirm", "entry_id": "LJ-00169", "event_id": "SC-1056757", "fraud_cents": 95257, "recorded_utc": "2026-09-13T14:29:24Z"}
+{"action": "reverse", "entry_id": "LJ-00170", "event_id": "SC-1047000", "recorded_utc": "2026-09-13T15:57:54Z"}
+{"action": "reverse", "entry_id": "LJ-00171", "event_id": "SC-1042043", "recorded_utc": "2026-09-13T16:32:32Z"}
+{"action": "reverse", "entry_id": "LJ-00172", "event_id": "SC-1042429", "recorded_utc": "2026-09-13T18:56:21Z"}
+{"action": "confirm", "entry_id": "LJ-00173", "event_id": "SC-1056164", "fraud_cents": 77178, "recorded_utc": "2026-09-13T19:08:19Z"}
+{"action": "reinstate", "entry_id": "LJ-00174", "event_id": "SC-1041368", "fraud_cents": 75886, "recorded_utc": "2026-09-13T19:14:29Z"}
+{"action": "confirm", "entry_id": "LJ-00175", "event_id": "SC-1051818", "fraud_cents": 95573, "recorded_utc": "2026-09-13T19:36:40Z"}
+{"action": "confirm", "entry_id": "LJ-00176", "event_id": "SC-1053917", "fraud_cents": 54762, "recorded_utc": "2026-09-13T20:01:47Z"}
+{"action": "reinstate", "entry_id": "LJ-00177", "event_id": "SC-1044743", "fraud_cents": 84512, "recorded_utc": "2026-09-13T21:16:32Z"}
+{"action": "confirm", "entry_id": "LJ-00178", "event_id": "SC-1052005", "fraud_cents": 73710, "recorded_utc": "2026-09-13T21:29:10Z"}
+{"action": "confirm", "entry_id": "LJ-00179", "event_id": "SC-1040402", "fraud_cents": 118075, "recorded_utc": "2026-09-13T21:48:20Z"}
+{"action": "confirm", "entry_id": "LJ-00180", "event_id": "SC-1041093", "fraud_cents": 37548, "recorded_utc": "2026-09-13T21:56:58Z"}
+{"action": "reinstate", "entry_id": "LJ-00181", "event_id": "SC-1041581", "fraud_cents": 66347, "recorded_utc": "2026-09-13T23:01:30Z"}
+{"action": "reverse", "entry_id": "LJ-00182", "event_id": "SC-1051700", "recorded_utc": "2026-09-14T01:29:25Z"}
+{"action": "reverse", "entry_id": "LJ-00183", "event_id": "SC-1055558", "recorded_utc": "2026-09-14T01:59:41Z"}
+{"action": "confirm", "entry_id": "LJ-00184", "event_id": "SC-1040215", "fraud_cents": 17813, "recorded_utc": "2026-09-14T03:29:07Z"}
+{"action": "confirm", "entry_id": "LJ-00185", "event_id": "SC-1043726", "fraud_cents": 21347, "recorded_utc": "2026-09-14T04:47:12Z"}
+{"action": "confirm", "entry_id": "LJ-00186", "event_id": "SC-1055374", "fraud_cents": 50550, "recorded_utc": "2026-09-14T08:06:30Z"}
+{"action": "confirm", "entry_id": "LJ-00187", "event_id": "SC-1054486", "fraud_cents": 26948, "recorded_utc": "2026-09-14T09:45:48Z"}
+{"action": "reverse", "entry_id": "LJ-00188", "event_id": "SC-1045664", "recorded_utc": "2026-09-14T11:50:58Z"}
+{"action": "confirm", "entry_id": "LJ-00189", "event_id": "SC-1040399", "fraud_cents": 131342, "recorded_utc": "2026-09-14T12:18:45Z"}
+{"action": "confirm", "entry_id": "LJ-00190", "event_id": "SC-1052419", "fraud_cents": 113701, "recorded_utc": "2026-09-14T12:28:40Z"}
+{"action": "confirm", "entry_id": "LJ-00191", "event_id": "SC-1054202", "fraud_cents": 172227, "recorded_utc": "2026-09-14T12:36:21Z"}
+{"action": "confirm", "entry_id": "LJ-00192", "event_id": "SC-1041974", "fraud_cents": 102731, "recorded_utc": "2026-09-14T13:46:37Z"}
+{"action": "reinstate", "entry_id": "LJ-00193", "event_id": "SC-1054087", "fraud_cents": 61014, "recorded_utc": "2026-09-14T14:44:12Z"}
+{"action": "confirm", "entry_id": "LJ-00194", "event_id": "SC-1040774", "fraud_cents": 108032, "recorded_utc": "2026-09-14T15:14:00Z"}
+{"action": "confirm", "entry_id": "LJ-00195", "event_id": "SC-1056633", "fraud_cents": 134115, "recorded_utc": "2026-09-14T16:36:29Z"}
+{"action": "confirm", "entry_id": "LJ-00196", "event_id": "SC-1041097", "fraud_cents": 138104, "recorded_utc": "2026-09-14T16:37:59Z"}
+{"action": "reverse", "entry_id": "LJ-00197", "event_id": "SC-1055374", "recorded_utc": "2026-09-14T16:45:32Z"}
+{"action": "confirm", "entry_id": "LJ-00198", "event_id": "SC-1049859", "fraud_cents": 21773, "recorded_utc": "2026-09-14T18:15:31Z"}
+{"action": "confirm", "entry_id": "LJ-00199", "event_id": "SC-1047525", "fraud_cents": 53739, "recorded_utc": "2026-09-14T18:58:26Z"}
+{"action": "confirm", "entry_id": "LJ-00200", "event_id": "SC-1052699", "fraud_cents": 31132, "recorded_utc": "2026-09-14T20:22:26Z"}
+{"action": "confirm", "entry_id": "LJ-00201", "event_id": "SC-1051268", "fraud_cents": 57055, "recorded_utc": "2026-09-14T21:08:36Z"}
+{"action": "confirm", "entry_id": "LJ-00202", "event_id": "SC-1044327", "fraud_cents": 3331, "recorded_utc": "2026-09-14T21:22:01Z"}
+{"action": "confirm", "entry_id": "LJ-00203", "event_id": "SC-1042264", "fraud_cents": 25620, "recorded_utc": "2026-09-14T23:03:38Z"}
+{"action": "confirm", "entry_id": "LJ-00204", "event_id": "SC-1044969", "fraud_cents": 79315, "recorded_utc": "2026-09-14T23:13:22Z"}
+{"action": "confirm", "entry_id": "LJ-00205", "event_id": "SC-1050444", "fraud_cents": 132682, "recorded_utc": "2026-09-15T00:44:08Z"}
+{"action": "reverse", "entry_id": "LJ-00206", "event_id": "SC-1040774", "recorded_utc": "2026-09-15T02:02:19Z"}
+{"action": "confirm", "entry_id": "LJ-00207", "event_id": "SC-1054297", "fraud_cents": 19560, "recorded_utc": "2026-09-15T02:02:48Z"}
+{"action": "confirm", "entry_id": "LJ-00208", "event_id": "SC-1041561", "fraud_cents": 84130, "recorded_utc": "2026-09-15T03:59:25Z"}
+{"action": "confirm", "entry_id": "LJ-00209", "event_id": "SC-1054943", "fraud_cents": 23101, "recorded_utc": "2026-09-15T04:15:39Z"}
+{"action": "confirm", "entry_id": "LJ-00210", "event_id": "SC-1047450", "fraud_cents": 174660, "recorded_utc": "2026-09-15T05:06:37Z"}
+{"action": "confirm", "entry_id": "LJ-00211", "event_id": "SC-1041053", "fraud_cents": 120295, "recorded_utc": "2026-09-15T05:30:31Z"}
+{"action": "confirm", "entry_id": "LJ-00212", "event_id": "SC-1053960", "fraud_cents": 10447, "recorded_utc": "2026-09-15T05:36:07Z"}
+{"action": "reverse", "entry_id": "LJ-00213", "event_id": "SC-1056172", "recorded_utc": "2026-09-15T05:47:32Z"}
+{"action": "reverse", "entry_id": "LJ-00214", "event_id": "SC-1056802", "recorded_utc": "2026-09-15T06:31:53Z"}
+{"action": "confirm", "entry_id": "LJ-00215", "event_id": "SC-1052812", "fraud_cents": 64028, "recorded_utc": "2026-09-15T06:39:05Z"}
+{"action": "confirm", "entry_id": "LJ-00216", "event_id": "SC-1054554", "fraud_cents": 20963, "recorded_utc": "2026-09-15T08:11:30Z"}
+{"action": "confirm", "entry_id": "LJ-00217", "event_id": "SC-1041962", "fraud_cents": 48932, "recorded_utc": "2026-09-15T12:08:16Z"}
+{"action": "confirm", "entry_id": "LJ-00218", "event_id": "SC-1041096", "fraud_cents": 63776, "recorded_utc": "2026-09-15T12:18:11Z"}
+{"action": "confirm", "entry_id": "LJ-00219", "event_id": "SC-1051067", "fraud_cents": 127597, "recorded_utc": "2026-09-15T13:08:02Z"}
+{"action": "confirm", "entry_id": "LJ-00220", "event_id": "SC-1042421", "fraud_cents": 3652, "recorded_utc": "2026-09-15T14:46:15Z"}
+{"action": "confirm", "entry_id": "LJ-00221", "event_id": "SC-1042253", "fraud_cents": 161982, "recorded_utc": "2026-09-15T15:27:05Z"}
+{"action": "reverse", "entry_id": "LJ-00222", "event_id": "SC-1042827", "recorded_utc": "2026-09-15T16:04:44Z"}
+{"action": "confirm", "entry_id": "LJ-00223", "event_id": "SC-1055588", "fraud_cents": 169500, "recorded_utc": "2026-09-15T17:24:28Z"}
+{"action": "confirm", "entry_id": "LJ-00224", "event_id": "SC-1049796", "fraud_cents": 128205, "recorded_utc": "2026-09-15T17:51:23Z"}
+{"action": "confirm", "entry_id": "LJ-00225", "event_id": "SC-1052805", "fraud_cents": 35089, "recorded_utc": "2026-09-15T18:30:38Z"}
+{"action": "confirm", "entry_id": "LJ-00226", "event_id": "SC-1050072", "fraud_cents": 78455, "recorded_utc": "2026-09-15T20:22:59Z"}
+{"action": "confirm", "entry_id": "LJ-00227", "event_id": "SC-1053640", "fraud_cents": 105285, "recorded_utc": "2026-09-15T20:41:51Z"}
+{"action": "reverse", "entry_id": "LJ-00228", "event_id": "SC-1054041", "recorded_utc": "2026-09-15T21:23:09Z"}
+{"action": "reverse", "entry_id": "LJ-00229", "event_id": "SC-1052699", "recorded_utc": "2026-09-15T21:56:11Z"}
+{"action": "confirm", "entry_id": "LJ-00230", "event_id": "SC-1044091", "fraud_cents": 93831, "recorded_utc": "2026-09-15T22:08:56Z"}
+{"action": "confirm", "entry_id": "LJ-00231", "event_id": "SC-1056119", "fraud_cents": 122985, "recorded_utc": "2026-09-15T22:29:41Z"}
+{"action": "confirm", "entry_id": "LJ-00232", "event_id": "SC-1050165", "fraud_cents": 142492, "recorded_utc": "2026-09-15T23:56:09Z"}
+{"action": "confirm", "entry_id": "LJ-00233", "event_id": "SC-1051849", "fraud_cents": 67921, "recorded_utc": "2026-09-16T01:00:23Z"}
+{"action": "confirm", "entry_id": "LJ-00234", "event_id": "SC-1053527", "fraud_cents": 31125, "recorded_utc": "2026-09-16T01:01:46Z"}
+{"action": "confirm", "entry_id": "LJ-00235", "event_id": "SC-1049460", "fraud_cents": 156647, "recorded_utc": "2026-09-16T01:17:11Z"}
+{"action": "reinstate", "entry_id": "LJ-00236", "event_id": "SC-1045664", "fraud_cents": 39233, "recorded_utc": "2026-09-16T01:54:40Z"}
+{"action": "confirm", "entry_id": "LJ-00237", "event_id": "SC-1055851", "fraud_cents": 42223, "recorded_utc": "2026-09-16T02:50:07Z"}
+{"action": "reverse", "entry_id": "LJ-00238", "event_id": "SC-1056328", "recorded_utc": "2026-09-16T02:59:59Z"}
+{"action": "confirm", "entry_id": "LJ-00239", "event_id": "SC-1050304", "fraud_cents": 4145, "recorded_utc": "2026-09-16T03:46:54Z"}
+{"action": "reverse", "entry_id": "LJ-00240", "event_id": "SC-1054554", "recorded_utc": "2026-09-16T04:49:34Z"}
+{"action": "confirm", "entry_id": "LJ-00241", "event_id": "SC-1054704", "fraud_cents": 35050, "recorded_utc": "2026-09-16T05:34:11Z"}
+{"action": "reverse", "entry_id": "LJ-00242", "event_id": "SC-1052805", "recorded_utc": "2026-09-16T06:36:13Z"}
+{"action": "confirm", "entry_id": "LJ-00243", "event_id": "SC-1055720", "fraud_cents": 36256, "recorded_utc": "2026-09-16T07:35:42Z"}
+{"action": "confirm", "entry_id": "LJ-00244", "event_id": "SC-1041829", "fraud_cents": 21072, "recorded_utc": "2026-09-16T08:08:50Z"}
+{"action": "confirm", "entry_id": "LJ-00245", "event_id": "SC-1051484", "fraud_cents": 73910, "recorded_utc": "2026-09-16T08:39:58Z"}
+{"action": "confirm", "entry_id": "LJ-00246", "event_id": "SC-1056796", "fraud_cents": 39935, "recorded_utc": "2026-09-16T09:02:46Z"}
+{"action": "confirm", "entry_id": "LJ-00247", "event_id": "SC-1040198", "fraud_cents": 62764, "recorded_utc": "2026-09-16T09:48:59Z"}
+{"action": "confirm", "entry_id": "LJ-00248", "event_id": "SC-1043475", "fraud_cents": 174204, "recorded_utc": "2026-09-16T10:43:21Z"}
+{"action": "confirm", "entry_id": "LJ-00249", "event_id": "SC-1046372", "fraud_cents": 99000, "recorded_utc": "2026-09-16T11:24:47Z"}
+{"action": "confirm", "entry_id": "LJ-00250", "event_id": "SC-1050633", "fraud_cents": 165378, "recorded_utc": "2026-09-16T12:52:22Z"}
+{"action": "reverse", "entry_id": "LJ-00251", "event_id": "SC-1040402", "recorded_utc": "2026-09-16T14:39:23Z"}
+{"action": "reinstate", "entry_id": "LJ-00252", "event_id": "SC-1054041", "fraud_cents": 46023, "recorded_utc": "2026-09-16T15:33:00Z"}
+{"action": "confirm", "entry_id": "LJ-00253", "event_id": "SC-1046882", "fraud_cents": 160699, "recorded_utc": "2026-09-16T16:13:19Z"}
+{"action": "confirm", "entry_id": "LJ-00254", "event_id": "SC-1041378", "fraud_cents": 24391, "recorded_utc": "2026-09-16T17:10:20Z"}
+{"action": "confirm", "entry_id": "LJ-00255", "event_id": "SC-1055850", "fraud_cents": 102081, "recorded_utc": "2026-09-16T18:02:27Z"}
+{"action": "reverse", "entry_id": "LJ-00256", "event_id": "SC-1056796", "recorded_utc": "2026-09-16T18:15:43Z"}
+{"action": "confirm", "entry_id": "LJ-00257", "event_id": "SC-1050711", "fraud_cents": 113358, "recorded_utc": "2026-09-16T18:25:51Z"}
+{"action": "confirm", "entry_id": "LJ-00258", "event_id": "SC-1044718", "fraud_cents": 158902, "recorded_utc": "2026-09-16T19:03:48Z"}
+{"action": "confirm", "entry_id": "LJ-00259", "event_id": "SC-1044115", "fraud_cents": 115435, "recorded_utc": "2026-09-16T19:38:25Z"}
+{"action": "confirm", "entry_id": "LJ-00260", "event_id": "SC-1046912", "fraud_cents": 32646, "recorded_utc": "2026-09-16T19:58:17Z"}
+{"action": "confirm", "entry_id": "LJ-00261", "event_id": "SC-1043030", "fraud_cents": 46498, "recorded_utc": "2026-09-16T21:13:51Z"}
+{"action": "confirm", "entry_id": "LJ-00262", "event_id": "SC-1044273", "fraud_cents": 13296, "recorded_utc": "2026-09-16T21:15:39Z"}
+{"action": "confirm", "entry_id": "LJ-00263", "event_id": "SC-1040835", "fraud_cents": 111537, "recorded_utc": "2026-09-16T21:36:53Z"}
+{"action": "confirm", "entry_id": "LJ-00264", "event_id": "SC-1044609", "fraud_cents": 111709, "recorded_utc": "2026-09-16T22:21:25Z"}
+{"action": "confirm", "entry_id": "LJ-00265", "event_id": "SC-1053006", "fraud_cents": 16121, "recorded_utc": "2026-09-16T23:00:28Z"}
+{"action": "confirm", "entry_id": "LJ-00266", "event_id": "SC-1053554", "fraud_cents": 9220, "recorded_utc": "2026-09-16T23:15:25Z"}
+{"action": "confirm", "entry_id": "LJ-00267", "event_id": "SC-1040452", "fraud_cents": 2642, "recorded_utc": "2026-09-17T00:29:49Z"}
+{"action": "confirm", "entry_id": "LJ-00268", "event_id": "SC-1056499", "fraud_cents": 171438, "recorded_utc": "2026-09-17T01:04:36Z"}
+{"action": "reverse", "entry_id": "LJ-00269", "event_id": "SC-1041561", "recorded_utc": "2026-09-17T02:22:48Z"}
+{"action": "confirm", "entry_id": "LJ-00270", "event_id": "SC-1042768", "fraud_cents": 14644, "recorded_utc": "2026-09-17T07:10:24Z"}
+{"action": "reinstate", "entry_id": "LJ-00271", "event_id": "SC-1041561", "fraud_cents": 84130, "recorded_utc": "2026-09-17T09:11:12Z"}
+{"action": "confirm", "entry_id": "LJ-00272", "event_id": "SC-1041026", "fraud_cents": 97793, "recorded_utc": "2026-09-17T09:15:34Z"}
+{"action": "reverse", "entry_id": "LJ-00273", "event_id": "SC-1054704", "recorded_utc": "2026-09-17T09:16:05Z"}
+{"action": "confirm", "entry_id": "LJ-00274", "event_id": "SC-1046292", "fraud_cents": 54682, "recorded_utc": "2026-09-17T09:33:15Z"}
+{"action": "confirm", "entry_id": "LJ-00275", "event_id": "SC-1040124", "fraud_cents": 87274, "recorded_utc": "2026-09-17T09:54:00Z"}
+{"action": "reverse", "entry_id": "LJ-00276", "event_id": "SC-1052419", "recorded_utc": "2026-09-17T11:11:10Z"}
+{"action": "confirm", "entry_id": "LJ-00277", "event_id": "SC-1041890", "fraud_cents": 123823, "recorded_utc": "2026-09-17T11:23:08Z"}
+{"action": "reinstate", "entry_id": "LJ-00278", "event_id": "SC-1056172", "fraud_cents": 76805, "recorded_utc": "2026-09-17T12:53:59Z"}
+{"action": "reverse", "entry_id": "LJ-00279", "event_id": "SC-1054943", "recorded_utc": "2026-09-17T13:18:30Z"}
+{"action": "confirm", "entry_id": "LJ-00280", "event_id": "SC-1056624", "fraud_cents": 85821, "recorded_utc": "2026-09-17T13:23:58Z"}
+{"action": "confirm", "entry_id": "LJ-00281", "event_id": "SC-1045704", "fraud_cents": 16831, "recorded_utc": "2026-09-17T15:11:53Z"}
+{"action": "confirm", "entry_id": "LJ-00282", "event_id": "SC-1050666", "fraud_cents": 130987, "recorded_utc": "2026-09-17T15:38:50Z"}
+{"action": "confirm", "entry_id": "LJ-00283", "event_id": "SC-1045398", "fraud_cents": 139880, "recorded_utc": "2026-09-17T16:37:59Z"}
+{"action": "reinstate", "entry_id": "LJ-00284", "event_id": "SC-1056802", "fraud_cents": 5232, "recorded_utc": "2026-09-17T18:46:14Z"}
+{"action": "reinstate", "entry_id": "LJ-00285", "event_id": "SC-1056328", "fraud_cents": 67817, "recorded_utc": "2026-09-17T20:39:42Z"}
+{"action": "confirm", "entry_id": "LJ-00286", "event_id": "SC-1055462", "fraud_cents": 75840, "recorded_utc": "2026-09-17T20:50:26Z"}
+{"action": "confirm", "entry_id": "LJ-00287", "event_id": "SC-1052543", "fraud_cents": 78145, "recorded_utc": "2026-09-17T20:59:20Z"}
+{"action": "confirm", "entry_id": "LJ-00288", "event_id": "SC-1046318", "fraud_cents": 34176, "recorded_utc": "2026-09-17T21:00:25Z"}
+{"action": "reverse", "entry_id": "LJ-00289", "event_id": "SC-1042421", "recorded_utc": "2026-09-17T22:22:04Z"}
+{"action": "reverse", "entry_id": "LJ-00290", "event_id": "SC-1044091", "recorded_utc": "2026-09-18T01:55:44Z"}
+{"action": "confirm", "entry_id": "LJ-00291", "event_id": "SC-1040259", "fraud_cents": 38228, "recorded_utc": "2026-09-18T02:13:36Z"}
+{"action": "confirm", "entry_id": "LJ-00292", "event_id": "SC-1052901", "fraud_cents": 131701, "recorded_utc": "2026-09-18T02:28:42Z"}
+{"action": "confirm", "entry_id": "LJ-00293", "event_id": "SC-1056393", "fraud_cents": 17210, "recorded_utc": "2026-09-18T03:12:07Z"}
+{"action": "confirm", "entry_id": "LJ-00294", "event_id": "SC-1040303", "fraud_cents": 35685, "recorded_utc": "2026-09-18T03:22:24Z"}
+{"action": "confirm", "entry_id": "LJ-00295", "event_id": "SC-1054332", "fraud_cents": 112096, "recorded_utc": "2026-09-18T04:39:55Z"}
+{"action": "confirm", "entry_id": "LJ-00296", "event_id": "SC-1047149", "fraud_cents": 139820, "recorded_utc": "2026-09-18T04:48:16Z"}
+{"action": "confirm", "entry_id": "LJ-00297", "event_id": "SC-1054025", "fraud_cents": 16817, "recorded_utc": "2026-09-18T04:56:08Z"}
+{"action": "confirm", "entry_id": "LJ-00298", "event_id": "SC-1053663", "fraud_cents": 132810, "recorded_utc": "2026-09-18T06:19:08Z"}
+{"action": "confirm", "entry_id": "LJ-00299", "event_id": "SC-1045188", "fraud_cents": 169106, "recorded_utc": "2026-09-18T07:06:57Z"}
+{"action": "reverse", "entry_id": "LJ-00300", "event_id": "SC-1040198", "recorded_utc": "2026-09-18T09:39:27Z"}
+{"action": "confirm", "entry_id": "LJ-00301", "event_id": "SC-1055955", "fraud_cents": 69757, "recorded_utc": "2026-09-18T12:02:49Z"}
+{"action": "reverse", "entry_id": "LJ-00302", "event_id": "SC-1044273", "recorded_utc": "2026-09-18T12:05:34Z"}
+{"action": "confirm", "entry_id": "LJ-00303", "event_id": "SC-1048694", "fraud_cents": 129121, "recorded_utc": "2026-09-18T13:09:18Z"}
+{"action": "confirm", "entry_id": "LJ-00304", "event_id": "SC-1045289", "fraud_cents": 117933, "recorded_utc": "2026-09-18T16:39:06Z"}
+{"action": "confirm", "entry_id": "LJ-00305", "event_id": "SC-1042760", "fraud_cents": 169243, "recorded_utc": "2026-09-18T17:51:48Z"}
+{"action": "confirm", "entry_id": "LJ-00306", "event_id": "SC-1049289", "fraud_cents": 74258, "recorded_utc": "2026-09-18T18:15:46Z"}
+{"action": "reverse", "entry_id": "LJ-00307", "event_id": "SC-1053640", "recorded_utc": "2026-09-18T19:08:43Z"}
+{"action": "confirm", "entry_id": "LJ-00308", "event_id": "SC-1055530", "fraud_cents": 122419, "recorded_utc": "2026-09-18T20:24:29Z"}
+{"action": "confirm", "entry_id": "LJ-00309", "event_id": "SC-1047816", "fraud_cents": 42899, "recorded_utc": "2026-09-18T20:39:34Z"}
+{"action": "confirm", "entry_id": "LJ-00310", "event_id": "SC-1042719", "fraud_cents": 27621, "recorded_utc": "2026-09-18T20:58:42Z"}
+{"action": "confirm", "entry_id": "LJ-00311", "event_id": "SC-1050325", "fraud_cents": 138585, "recorded_utc": "2026-09-18T21:19:42Z"}
+{"action": "confirm", "entry_id": "LJ-00312", "event_id": "SC-1048244", "fraud_cents": 166172, "recorded_utc": "2026-09-18T21:48:05Z"}
+{"action": "reverse", "entry_id": "LJ-00313", "event_id": "SC-1054025", "recorded_utc": "2026-09-18T21:49:38Z"}
+{"action": "confirm", "entry_id": "LJ-00314", "event_id": "SC-1053198", "fraud_cents": 39793, "recorded_utc": "2026-09-18T22:47:45Z"}
+{"action": "confirm", "entry_id": "LJ-00315", "event_id": "SC-1051068", "fraud_cents": 38215, "recorded_utc": "2026-09-19T01:02:46Z"}
+{"action": "reinstate", "entry_id": "LJ-00316", "event_id": "SC-1054554", "fraud_cents": 20963, "recorded_utc": "2026-09-19T01:15:45Z"}
+{"action": "reverse", "entry_id": "LJ-00317", "event_id": "SC-1050666", "recorded_utc": "2026-09-19T01:23:08Z"}
+{"action": "confirm", "entry_id": "LJ-00318", "event_id": "SC-1045054", "fraud_cents": 173589, "recorded_utc": "2026-09-19T04:34:59Z"}
+{"action": "confirm", "entry_id": "LJ-00319", "event_id": "SC-1047633", "fraud_cents": 31902, "recorded_utc": "2026-09-19T04:55:31Z"}
+{"action": "confirm", "entry_id": "LJ-00320", "event_id": "SC-1043104", "fraud_cents": 127809, "recorded_utc": "2026-09-19T04:55:57Z"}
+{"action": "confirm", "entry_id": "LJ-00321", "event_id": "SC-1049494", "fraud_cents": 35145, "recorded_utc": "2026-09-19T07:13:31Z"}
+{"action": "reverse", "entry_id": "LJ-00322", "event_id": "SC-1052901", "recorded_utc": "2026-09-19T07:51:53Z"}
+{"action": "confirm", "entry_id": "LJ-00323", "event_id": "SC-1055470", "fraud_cents": 70183, "recorded_utc": "2026-09-19T09:49:31Z"}
+{"action": "confirm", "entry_id": "LJ-00324", "event_id": "SC-1045261", "fraud_cents": 28316, "recorded_utc": "2026-09-19T10:58:30Z"}
+{"action": "reverse", "entry_id": "LJ-00325", "event_id": "SC-1050304", "recorded_utc": "2026-09-19T12:50:12Z"}
+{"action": "confirm", "entry_id": "LJ-00326", "event_id": "SC-1049666", "fraud_cents": 159264, "recorded_utc": "2026-09-19T13:52:19Z"}
+{"action": "confirm", "entry_id": "LJ-00327", "event_id": "SC-1046711", "fraud_cents": 135034, "recorded_utc": "2026-09-19T14:14:23Z"}
+{"action": "confirm", "entry_id": "LJ-00328", "event_id": "SC-1048204", "fraud_cents": 59167, "recorded_utc": "2026-09-19T14:16:38Z"}
+{"action": "confirm", "entry_id": "LJ-00329", "event_id": "SC-1042669", "fraud_cents": 88398, "recorded_utc": "2026-09-19T14:36:49Z"}
+{"action": "confirm", "entry_id": "LJ-00330", "event_id": "SC-1042861", "fraud_cents": 128917, "recorded_utc": "2026-09-19T15:05:30Z"}
+{"action": "confirm", "entry_id": "LJ-00331", "event_id": "SC-1040477", "fraud_cents": 67197, "recorded_utc": "2026-09-19T15:46:54Z"}
+{"action": "confirm", "entry_id": "LJ-00332", "event_id": "SC-1045375", "fraud_cents": 148553, "recorded_utc": "2026-09-19T16:07:54Z"}
+{"action": "confirm", "entry_id": "LJ-00333", "event_id": "SC-1050322", "fraud_cents": 49390, "recorded_utc": "2026-09-19T17:04:28Z"}
+{"action": "confirm", "entry_id": "LJ-00334", "event_id": "SC-1052868", "fraud_cents": 112208, "recorded_utc": "2026-09-19T17:23:56Z"}
+{"action": "confirm", "entry_id": "LJ-00335", "event_id": "SC-1042636", "fraud_cents": 145630, "recorded_utc": "2026-09-19T19:01:02Z"}
+{"action": "confirm", "entry_id": "LJ-00336", "event_id": "SC-1046909", "fraud_cents": 123300, "recorded_utc": "2026-09-19T21:51:14Z"}
+{"action": "confirm", "entry_id": "LJ-00337", "event_id": "SC-1048225", "fraud_cents": 176665, "recorded_utc": "2026-09-19T22:36:00Z"}
+{"action": "confirm", "entry_id": "LJ-00338", "event_id": "SC-1053591", "fraud_cents": 159356, "recorded_utc": "2026-09-19T23:09:59Z"}
+{"action": "confirm", "entry_id": "LJ-00339", "event_id": "SC-1052086", "fraud_cents": 41766, "recorded_utc": "2026-09-19T23:41:52Z"}
+{"action": "confirm", "entry_id": "LJ-00340", "event_id": "SC-1044767", "fraud_cents": 112625, "recorded_utc": "2026-09-20T00:21:38Z"}
+{"action": "confirm", "entry_id": "LJ-00341", "event_id": "SC-1043193", "fraud_cents": 24710, "recorded_utc": "2026-09-20T00:29:03Z"}
+{"action": "confirm", "entry_id": "LJ-00342", "event_id": "SC-1050502", "fraud_cents": 95667, "recorded_utc": "2026-09-20T01:22:22Z"}
+{"action": "confirm", "entry_id": "LJ-00343", "event_id": "SC-1043483", "fraud_cents": 28587, "recorded_utc": "2026-09-20T01:45:20Z"}
+{"action": "confirm", "entry_id": "LJ-00344", "event_id": "SC-1042447", "fraud_cents": 66506, "recorded_utc": "2026-09-20T02:36:04Z"}
+{"action": "confirm", "entry_id": "LJ-00345", "event_id": "SC-1055097", "fraud_cents": 46644, "recorded_utc": "2026-09-20T03:08:01Z"}
+{"action": "reinstate", "entry_id": "LJ-00346", "event_id": "SC-1044091", "fraud_cents": 93831, "recorded_utc": "2026-09-20T05:00:15Z"}
+{"action": "reverse", "entry_id": "LJ-00347", "event_id": "SC-1052543", "recorded_utc": "2026-09-20T06:06:34Z"}
+{"action": "confirm", "entry_id": "LJ-00348", "event_id": "SC-1051397", "fraud_cents": 107867, "recorded_utc": "2026-09-20T07:15:51Z"}
+{"action": "reverse", "entry_id": "LJ-00349", "event_id": "SC-1055851", "recorded_utc": "2026-09-20T07:16:08Z"}
+{"action": "reverse", "entry_id": "LJ-00350", "event_id": "SC-1045398", "recorded_utc": "2026-09-20T09:44:06Z"}
+{"action": "confirm", "entry_id": "LJ-00351", "event_id": "SC-1043585", "fraud_cents": 112324, "recorded_utc": "2026-09-20T10:05:28Z"}
+{"action": "reverse", "entry_id": "LJ-00352", "event_id": "SC-1045704", "recorded_utc": "2026-09-20T10:19:00Z"}
+{"action": "confirm", "entry_id": "LJ-00353", "event_id": "SC-1041809", "fraud_cents": 154090, "recorded_utc": "2026-09-20T11:41:17Z"}
+{"action": "confirm", "entry_id": "LJ-00354", "event_id": "SC-1051426", "fraud_cents": 108906, "recorded_utc": "2026-09-20T15:58:54Z"}
+{"action": "confirm", "entry_id": "LJ-00355", "event_id": "SC-1053297", "fraud_cents": 42703, "recorded_utc": "2026-09-20T16:18:27Z"}
+{"action": "reverse", "entry_id": "LJ-00356", "event_id": "SC-1055097", "recorded_utc": "2026-09-20T17:10:31Z"}
+{"action": "confirm", "entry_id": "LJ-00357", "event_id": "SC-1048232", "fraud_cents": 149911, "recorded_utc": "2026-09-20T17:19:07Z"}
+{"action": "confirm", "entry_id": "LJ-00358", "event_id": "SC-1051368", "fraud_cents": 22695, "recorded_utc": "2026-09-20T18:07:47Z"}
+{"action": "confirm", "entry_id": "LJ-00359", "event_id": "SC-1045171", "fraud_cents": 142792, "recorded_utc": "2026-09-20T18:43:30Z"}
+{"action": "confirm", "entry_id": "LJ-00360", "event_id": "SC-1045113", "fraud_cents": 171819, "recorded_utc": "2026-09-20T18:48:46Z"}
+{"action": "confirm", "entry_id": "LJ-00361", "event_id": "SC-1041207", "fraud_cents": 6692, "recorded_utc": "2026-09-20T20:52:21Z"}
+{"action": "confirm", "entry_id": "LJ-00362", "event_id": "SC-1042651", "fraud_cents": 54262, "recorded_utc": "2026-09-20T22:35:37Z"}
+{"action": "reinstate", "entry_id": "LJ-00363", "event_id": "SC-1055097", "fraud_cents": 46644, "recorded_utc": "2026-09-20T22:37:24Z"}
+{"action": "confirm", "entry_id": "LJ-00364", "event_id": "SC-1043970", "fraud_cents": 95706, "recorded_utc": "2026-09-20T23:55:08Z"}
+{"action": "confirm", "entry_id": "LJ-00365", "event_id": "SC-1053410", "fraud_cents": 171978, "recorded_utc": "2026-09-21T00:02:40Z"}
+{"action": "confirm", "entry_id": "LJ-00366", "event_id": "SC-1055833", "fraud_cents": 12474, "recorded_utc": "2026-09-21T01:42:58Z"}
+{"action": "confirm", "entry_id": "LJ-00367", "event_id": "SC-1047485", "fraud_cents": 102152, "recorded_utc": "2026-09-21T02:12:30Z"}
+{"action": "confirm", "entry_id": "LJ-00368", "event_id": "SC-1043451", "fraud_cents": 149460, "recorded_utc": "2026-09-21T02:14:09Z"}
+{"action": "confirm", "entry_id": "LJ-00369", "event_id": "SC-1044149", "fraud_cents": 25818, "recorded_utc": "2026-09-21T04:07:18Z"}
+{"action": "confirm", "entry_id": "LJ-00370", "event_id": "SC-1043508", "fraud_cents": 90352, "recorded_utc": "2026-09-21T04:07:26Z"}
+{"action": "confirm", "entry_id": "LJ-00371", "event_id": "SC-1042911", "fraud_cents": 66831, "recorded_utc": "2026-09-21T04:49:14Z"}
+{"action": "confirm", "entry_id": "LJ-00372", "event_id": "SC-1051677", "fraud_cents": 114263, "recorded_utc": "2026-09-21T05:36:50Z"}
+{"action": "confirm", "entry_id": "LJ-00373", "event_id": "SC-1040299", "fraud_cents": 148929, "recorded_utc": "2026-09-21T06:14:13Z"}
+{"action": "confirm", "entry_id": "LJ-00374", "event_id": "SC-1040358", "fraud_cents": 90993, "recorded_utc": "2026-09-21T06:15:52Z"}
+{"action": "confirm", "entry_id": "LJ-00375", "event_id": "SC-1045110", "fraud_cents": 147393, "recorded_utc": "2026-09-21T08:14:52Z"}
+{"action": "confirm", "entry_id": "LJ-00376", "event_id": "SC-1055802", "fraud_cents": 2337, "recorded_utc": "2026-09-21T08:46:07Z"}
+{"action": "confirm", "entry_id": "LJ-00377", "event_id": "SC-1054728", "fraud_cents": 52167, "recorded_utc": "2026-09-21T09:29:09Z"}
+{"action": "confirm", "entry_id": "LJ-00378", "event_id": "SC-1049131", "fraud_cents": 85555, "recorded_utc": "2026-09-21T09:39:44Z"}
+{"action": "confirm", "entry_id": "LJ-00379", "event_id": "SC-1043749", "fraud_cents": 16337, "recorded_utc": "2026-09-21T11:35:06Z"}
+{"action": "reverse", "entry_id": "LJ-00380", "event_id": "SC-1043508", "recorded_utc": "2026-09-21T13:03:56Z"}
+{"action": "reverse", "entry_id": "LJ-00381", "event_id": "SC-1053591", "recorded_utc": "2026-09-21T13:06:23Z"}
+{"action": "reinstate", "entry_id": "LJ-00382", "event_id": "SC-1053591", "fraud_cents": 159356, "recorded_utc": "2026-09-21T14:13:01Z"}
+{"action": "confirm", "entry_id": "LJ-00383", "event_id": "SC-1050638", "fraud_cents": 1695, "recorded_utc": "2026-09-21T14:56:49Z"}
+{"action": "confirm", "entry_id": "LJ-00384", "event_id": "SC-1047114", "fraud_cents": 68429, "recorded_utc": "2026-09-21T15:44:39Z"}
+{"action": "confirm", "entry_id": "LJ-00385", "event_id": "SC-1046804", "fraud_cents": 140783, "recorded_utc": "2026-09-21T15:56:25Z"}
+{"action": "confirm", "entry_id": "LJ-00386", "event_id": "SC-1056731", "fraud_cents": 118869, "recorded_utc": "2026-09-21T16:01:08Z"}
+{"action": "confirm", "entry_id": "LJ-00387", "event_id": "SC-1054163", "fraud_cents": 2382, "recorded_utc": "2026-09-21T18:42:38Z"}
+{"action": "reinstate", "entry_id": "LJ-00388", "event_id": "SC-1050304", "fraud_cents": 4145, "recorded_utc": "2026-09-21T19:17:56Z"}
+{"action": "confirm", "entry_id": "LJ-00389", "event_id": "SC-1048212", "fraud_cents": 76816, "recorded_utc": "2026-09-21T22:39:16Z"}
+{"action": "reverse", "entry_id": "LJ-00390", "event_id": "SC-1045289", "recorded_utc": "2026-09-21T23:07:23Z"}
+{"action": "confirm", "entry_id": "LJ-00391", "event_id": "SC-1044580", "fraud_cents": 33208, "recorded_utc": "2026-09-22T03:20:38Z"}
+{"action": "confirm", "entry_id": "LJ-00392", "event_id": "SC-1054643", "fraud_cents": 175566, "recorded_utc": "2026-09-22T03:55:31Z"}
+{"action": "reinstate", "entry_id": "LJ-00393", "event_id": "SC-1045289", "fraud_cents": 117933, "recorded_utc": "2026-09-22T04:20:34Z"}
+{"action": "confirm", "entry_id": "LJ-00394", "event_id": "SC-1042988", "fraud_cents": 131487, "recorded_utc": "2026-09-22T04:46:56Z"}
+{"action": "confirm", "entry_id": "LJ-00395", "event_id": "SC-1051290", "fraud_cents": 136086, "recorded_utc": "2026-09-22T12:19:12Z"}
+{"action": "confirm", "entry_id": "LJ-00396", "event_id": "SC-1043945", "fraud_cents": 157983, "recorded_utc": "2026-09-22T14:08:29Z"}
+{"action": "confirm", "entry_id": "LJ-00397", "event_id": "SC-1055176", "fraud_cents": 51229, "recorded_utc": "2026-09-22T17:06:10Z"}
+{"action": "reverse", "entry_id": "LJ-00398", "event_id": "SC-1049666", "recorded_utc": "2026-09-22T17:13:14Z"}
+{"action": "confirm", "entry_id": "LJ-00399", "event_id": "SC-1048246", "fraud_cents": 177343, "recorded_utc": "2026-09-22T18:05:31Z"}
+{"action": "confirm", "entry_id": "LJ-00400", "event_id": "SC-1056250", "fraud_cents": 57115, "recorded_utc": "2026-09-22T19:33:46Z"}
+{"action": "confirm", "entry_id": "LJ-00401", "event_id": "SC-1054266", "fraud_cents": 70322, "recorded_utc": "2026-09-22T20:02:30Z"}
+{"action": "confirm", "entry_id": "LJ-00402", "event_id": "SC-1049982", "fraud_cents": 103382, "recorded_utc": "2026-09-22T21:11:53Z"}
+{"action": "confirm", "entry_id": "LJ-00403", "event_id": "SC-1055811", "fraud_cents": 46683, "recorded_utc": "2026-09-22T22:37:47Z"}
+{"action": "confirm", "entry_id": "LJ-00404", "event_id": "SC-1056752", "fraud_cents": 167173, "recorded_utc": "2026-09-23T01:37:14Z"}
+{"action": "reverse", "entry_id": "LJ-00405", "event_id": "SC-1042861", "recorded_utc": "2026-09-23T01:37:56Z"}
+{"action": "reverse", "entry_id": "LJ-00406", "event_id": "SC-1045171", "recorded_utc": "2026-09-23T03:43:04Z"}
+{"action": "confirm", "entry_id": "LJ-00407", "event_id": "SC-1053782", "fraud_cents": 44942, "recorded_utc": "2026-09-23T06:18:57Z"}
+{"action": "confirm", "entry_id": "LJ-00408", "event_id": "SC-1044672", "fraud_cents": 135364, "recorded_utc": "2026-09-23T08:26:51Z"}
+{"action": "confirm", "entry_id": "LJ-00409", "event_id": "SC-1044917", "fraud_cents": 149991, "recorded_utc": "2026-09-23T09:05:53Z"}
+{"action": "confirm", "entry_id": "LJ-00410", "event_id": "SC-1055556", "fraud_cents": 37423, "recorded_utc": "2026-09-23T16:10:04Z"}
+{"action": "confirm", "entry_id": "LJ-00411", "event_id": "SC-1055755", "fraud_cents": 35817, "recorded_utc": "2026-09-23T19:17:36Z"}
+{"action": "confirm", "entry_id": "LJ-00412", "event_id": "SC-1054320", "fraud_cents": 173105, "recorded_utc": "2026-09-23T19:26:50Z"}
+{"action": "confirm", "entry_id": "LJ-00413", "event_id": "SC-1051328", "fraud_cents": 75256, "recorded_utc": "2026-09-23T21:43:15Z"}
+{"action": "confirm", "entry_id": "LJ-00414", "event_id": "SC-1046901", "fraud_cents": 39921, "recorded_utc": "2026-09-23T22:27:17Z"}
+{"action": "confirm", "entry_id": "LJ-00415", "event_id": "SC-1045178", "fraud_cents": 31848, "recorded_utc": "2026-09-23T23:06:02Z"}
+{"action": "confirm", "entry_id": "LJ-00416", "event_id": "SC-1048571", "fraud_cents": 169792, "recorded_utc": "2026-09-24T02:02:50Z"}
+{"action": "confirm", "entry_id": "LJ-00417", "event_id": "SC-1054139", "fraud_cents": 7493, "recorded_utc": "2026-09-24T04:23:17Z"}
+{"action": "confirm", "entry_id": "LJ-00418", "event_id": "SC-1050057", "fraud_cents": 14833, "recorded_utc": "2026-09-24T04:52:32Z"}
+{"action": "confirm", "entry_id": "LJ-00419", "event_id": "SC-1041321", "fraud_cents": 26548, "recorded_utc": "2026-09-24T06:35:45Z"}
+{"action": "confirm", "entry_id": "LJ-00420", "event_id": "SC-1040175", "fraud_cents": 179419, "recorded_utc": "2026-09-24T09:32:50Z"}
+{"action": "confirm", "entry_id": "LJ-00421", "event_id": "SC-1049546", "fraud_cents": 91321, "recorded_utc": "2026-09-24T10:53:46Z"}
+{"action": "confirm", "entry_id": "LJ-00422", "event_id": "SC-1051846", "fraud_cents": 148940, "recorded_utc": "2026-09-24T11:30:20Z"}
+{"action": "confirm", "entry_id": "LJ-00423", "event_id": "SC-1053837", "fraud_cents": 82695, "recorded_utc": "2026-09-24T13:33:37Z"}
+{"action": "confirm", "entry_id": "LJ-00424", "event_id": "SC-1042682", "fraud_cents": 102778, "recorded_utc": "2026-09-24T16:50:17Z"}
+{"action": "confirm", "entry_id": "LJ-00425", "event_id": "SC-1041071", "fraud_cents": 80319, "recorded_utc": "2026-09-24T17:30:52Z"}
+{"action": "confirm", "entry_id": "LJ-00426", "event_id": "SC-1050375", "fraud_cents": 74894, "recorded_utc": "2026-09-24T21:04:30Z"}
+{"action": "confirm", "entry_id": "LJ-00427", "event_id": "SC-1052586", "fraud_cents": 155795, "recorded_utc": "2026-09-24T22:04:04Z"}
+{"action": "confirm", "entry_id": "LJ-00428", "event_id": "SC-1048081", "fraud_cents": 86241, "recorded_utc": "2026-09-25T05:47:45Z"}
+{"action": "reverse", "entry_id": "LJ-00429", "event_id": "SC-1055176", "recorded_utc": "2026-09-25T06:30:41Z"}
+{"action": "confirm", "entry_id": "LJ-00430", "event_id": "SC-1049734", "fraud_cents": 112860, "recorded_utc": "2026-09-25T07:22:04Z"}
+{"action": "confirm", "entry_id": "LJ-00431", "event_id": "SC-1050088", "fraud_cents": 46978, "recorded_utc": "2026-09-25T08:13:28Z"}
+{"action": "confirm", "entry_id": "LJ-00432", "event_id": "SC-1052030", "fraud_cents": 100944, "recorded_utc": "2026-09-25T09:16:13Z"}
+{"action": "confirm", "entry_id": "LJ-00433", "event_id": "SC-1052047", "fraud_cents": 76224, "recorded_utc": "2026-09-25T09:44:06Z"}
+{"action": "confirm", "entry_id": "LJ-00434", "event_id": "SC-1049636", "fraud_cents": 140854, "recorded_utc": "2026-09-25T09:44:12Z"}
+{"action": "confirm", "entry_id": "LJ-00435", "event_id": "SC-1050400", "fraud_cents": 116839, "recorded_utc": "2026-09-25T09:45:36Z"}
+{"action": "confirm", "entry_id": "LJ-00436", "event_id": "SC-1049387", "fraud_cents": 175052, "recorded_utc": "2026-09-25T09:49:01Z"}
+{"action": "reverse", "entry_id": "LJ-00437", "event_id": "SC-1056752", "recorded_utc": "2026-09-25T11:41:59Z"}
+{"action": "reverse", "entry_id": "LJ-00438", "event_id": "SC-1054266", "recorded_utc": "2026-09-25T12:31:41Z"}
+{"action": "confirm", "entry_id": "LJ-00439", "event_id": "SC-1046645", "fraud_cents": 41922, "recorded_utc": "2026-09-25T12:34:58Z"}
+{"action": "confirm", "entry_id": "LJ-00440", "event_id": "SC-1056322", "fraud_cents": 92151, "recorded_utc": "2026-09-25T13:28:22Z"}
+{"action": "confirm", "entry_id": "LJ-00441", "event_id": "SC-1046710", "fraud_cents": 37275, "recorded_utc": "2026-09-25T13:28:47Z"}
+{"action": "confirm", "entry_id": "LJ-00442", "event_id": "SC-1055492", "fraud_cents": 43221, "recorded_utc": "2026-09-25T14:49:14Z"}
+{"action": "confirm", "entry_id": "LJ-00443", "event_id": "SC-1054574", "fraud_cents": 127036, "recorded_utc": "2026-09-25T17:03:18Z"}
+{"action": "confirm", "entry_id": "LJ-00444", "event_id": "SC-1053131", "fraud_cents": 143359, "recorded_utc": "2026-09-25T17:23:20Z"}
+{"action": "confirm", "entry_id": "LJ-00445", "event_id": "SC-1047067", "fraud_cents": 11390, "recorded_utc": "2026-09-25T17:29:11Z"}
+{"action": "reinstate", "entry_id": "LJ-00446", "event_id": "SC-1045171", "fraud_cents": 142792, "recorded_utc": "2026-09-25T18:52:13Z"}
+{"action": "confirm", "entry_id": "LJ-00447", "event_id": "SC-1047719", "fraud_cents": 88378, "recorded_utc": "2026-09-25T18:57:29Z"}
+{"action": "confirm", "entry_id": "LJ-00448", "event_id": "SC-1055189", "fraud_cents": 45183, "recorded_utc": "2026-09-25T22:50:15Z"}
+{"action": "confirm", "entry_id": "LJ-00449", "event_id": "SC-1055856", "fraud_cents": 9110, "recorded_utc": "2026-09-26T00:23:18Z"}
+{"action": "confirm", "entry_id": "LJ-00450", "event_id": "SC-1049602", "fraud_cents": 4873, "recorded_utc": "2026-09-26T01:16:36Z"}
+{"action": "reverse", "entry_id": "LJ-00451", "event_id": "SC-1045178", "recorded_utc": "2026-09-26T02:34:00Z"}
+{"action": "reverse", "entry_id": "LJ-00452", "event_id": "SC-1044672", "recorded_utc": "2026-09-26T05:06:38Z"}
+{"action": "reverse", "entry_id": "LJ-00453", "event_id": "SC-1041321", "recorded_utc": "2026-09-26T06:06:08Z"}
+{"action": "confirm", "entry_id": "LJ-00454", "event_id": "SC-1052976", "fraud_cents": 151241, "recorded_utc": "2026-09-26T09:53:13Z"}
+{"action": "confirm", "entry_id": "LJ-00455", "event_id": "SC-1054757", "fraud_cents": 35096, "recorded_utc": "2026-09-26T12:06:41Z"}
+{"action": "reinstate", "entry_id": "LJ-00456", "event_id": "SC-1045178", "fraud_cents": 31848, "recorded_utc": "2026-09-27T03:03:07Z"}
+{"action": "reverse", "entry_id": "LJ-00457", "event_id": "SC-1055556", "recorded_utc": "2026-09-27T03:04:09Z"}
+{"action": "reinstate", "entry_id": "LJ-00458", "event_id": "SC-1056752", "fraud_cents": 167173, "recorded_utc": "2026-09-27T20:32:38Z"}
+{"action": "reinstate", "entry_id": "LJ-00459", "event_id": "SC-1041321", "fraud_cents": 26548, "recorded_utc": "2026-09-29T01:00:26Z"}
+{"action": "reverse", "entry_id": "LJ-00460", "event_id": "SC-1054757", "recorded_utc": "2026-09-29T12:11:04Z"}
+{"action": "reverse", "entry_id": "LJ-00461", "event_id": "SC-1056322", "recorded_utc": "2026-09-29T22:52:22Z"}
+{"action": "reinstate", "entry_id": "LJ-00462", "event_id": "SC-1054757", "fraud_cents": 35096, "recorded_utc": "2026-10-01T05:30:16Z"}
+{"action": "confirm", "entry_id": "LJ-00463", "event_id": "SC-1046837", "fraud_cents": 61176, "recorded_utc": "2026-10-07T08:45:57Z"}
+{"action": "confirm", "entry_id": "LJ-00464", "event_id": "SC-1051186", "fraud_cents": 45429, "recorded_utc": "2026-10-08T12:09:20Z"}
+{"action": "confirm", "entry_id": "LJ-00465", "event_id": "SC-1040379", "fraud_cents": 5140, "recorded_utc": "2026-10-09T00:06:20Z"}
+{"action": "confirm", "entry_id": "LJ-00466", "event_id": "SC-1041283", "fraud_cents": 56098, "recorded_utc": "2026-10-09T00:49:30Z"}
+{"action": "confirm", "entry_id": "LJ-00467", "event_id": "SC-1053091", "fraud_cents": 17517, "recorded_utc": "2026-10-09T01:31:14Z"}
+{"action": "confirm", "entry_id": "LJ-00468", "event_id": "SC-1046612", "fraud_cents": 107217, "recorded_utc": "2026-10-09T15:31:57Z"}

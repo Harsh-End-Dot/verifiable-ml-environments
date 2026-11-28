@@ -1,0 +1,49 @@
+{
+  "flagged_count": 3,
+  "in_scope": true,
+  "segment": "public",
+  "stations": [
+    {
+      "flagged": true,
+      "mean_residual_centi": 27,
+      "readings": 382,
+      "residual_sum_centi": 10178,
+      "station": "S02"
+    },
+    {
+      "flagged": false,
+      "mean_residual_centi": -3,
+      "readings": 277,
+      "residual_sum_centi": -946,
+      "station": "S03"
+    },
+    {
+      "flagged": true,
+      "mean_residual_centi": -25,
+      "readings": 314,
+      "residual_sum_centi": -7850,
+      "station": "S05"
+    },
+    {
+      "flagged": false,
+      "mean_residual_centi": 7,
+      "readings": 350,
+      "residual_sum_centi": 2483,
+      "station": "S06"
+    },
+    {
+      "flagged": true,
+      "mean_residual_centi": -32,
+      "readings": 202,
+      "residual_sum_centi": -6392,
+      "station": "S08"
+    },
+    {
+      "flagged": false,
+      "mean_residual_centi": 0,
+      "readings": 278,
+      "residual_sum_centi": -51,
+      "station": "S09"
+    }
+  ]
+}

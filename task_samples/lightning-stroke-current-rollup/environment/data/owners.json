@@ -1,0 +1,20 @@
+{
+  "owners": {
+    "GRD": {
+      "name": "Transmission grid operator",
+      "segment": "commercial"
+    },
+    "MSV": {
+      "name": "National meteorological service",
+      "segment": "public"
+    },
+    "UNV": {
+      "name": "University atmospheric physics group",
+      "segment": "public"
+    },
+    "WFO": {
+      "name": "Wind farm operator",
+      "segment": "commercial"
+    }
+  }
+}

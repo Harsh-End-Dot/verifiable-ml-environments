@@ -1,0 +1,24 @@
+{
+  "zones": {
+    "East": {
+      "daylight_from_utc": "2027-03-28T01:00:00Z",
+      "daylight_offset_min": 120,
+      "standard_offset_min": 60
+    },
+    "North": {
+      "daylight_from_utc": "2027-03-28T01:00:00Z",
+      "daylight_offset_min": 120,
+      "standard_offset_min": 60
+    },
+    "South": {
+      "daylight_from_utc": "2027-03-28T01:00:00Z",
+      "daylight_offset_min": 180,
+      "standard_offset_min": 120
+    },
+    "West": {
+      "daylight_from_utc": "2027-03-28T01:00:00Z",
+      "daylight_offset_min": 60,
+      "standard_offset_min": 0
+    }
+  }
+}

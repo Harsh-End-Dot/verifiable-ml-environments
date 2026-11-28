@@ -1,0 +1,6 @@
+product_code,product_name,network
+BZ-FLEX,Business flex,mastercard
+CR-GOLD,Gold credit,visa
+CR-PLAT,Platinum credit,mastercard
+DB-STD,Standard debit,visa
+PP-TRAV,Prepaid travel,visa

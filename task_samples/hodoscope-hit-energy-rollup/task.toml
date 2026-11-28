@@ -1,0 +1,47 @@
+schema_version = "1.4"
+artifacts = ["/app/out/optimize.py", "/app/out/scenario_visible.json", "/app/out/scenario_peak.json", "/app/out/scenario_steady.json", "/app/out/scenario_burst.json", "/app/out/scenario_latency.json", "/app/out/perf_report.json", "/app/out/bottleneck_analysis.json", "/app/out/recommendations.json", "/app/out/data_quality.json"]
+
+[task]
+name = "hodoscope-hit-energy-rollup"
+version = "1.0.0"
+description = "Write a fast, standard-library Python aggregator for a cosmic-ray muon hodoscope. It places every scintillator panel hit on the reference timeline from each panel's clock evidence, applies gain epochs, pedestals, saturation and crate veto windows, and rolls calibrated energy up by panel, crate and layer, with band counts, a top-panel ranking and an order-sensitive run checksum. The program must reproduce exact reports on the shipped run and on unseen runs in the same layout, finish each call within the stated limit, and beat a slow baseline on relative CPU time."
+keywords = ["physics", "muon", "hodoscope", "scintillator", "clock-offset", "calibration", "performance", "stdlib", "python"]
+authors = [{ name = "Harsh Gupta" }]
+
+[metadata]
+category = "Scientific Computing"
+platforms = ["linux/amd64", "linux/arm64"]
+tags = ["scientific-computing", "physics", "detector", "performance", "data-reduction"]
+estimated_duration_sec = 7200.0
+expert_time_estimate_min = 600.0
+junior_time_estimate_min = 960.0
+null_floor = 0.0
+discrimination_weight = 1.0
+
+[verifier]
+timeout_sec = 3600.0
+environment_mode = "separate"
+network_mode = "allowlist"
+allowed_hosts = ["api.openai.com", "*.openai.com"]
+
+[verifier.env]
+OPENAI_API_KEY = "${OPENAI_API_KEY:-}"
+
+[verifier.environment]
+network_mode = "allowlist"
+allowed_hosts = ["api.openai.com", "*.openai.com"]
+
+[agent]
+timeout_sec = 7200.0
+network_mode = "allowlist"
+allowed_hosts = ["api.anthropic.com", "api.z.ai"]
+user = "1000:1000"
+
+[environment]
+build_timeout_sec = 900.0
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+mcp_servers = []

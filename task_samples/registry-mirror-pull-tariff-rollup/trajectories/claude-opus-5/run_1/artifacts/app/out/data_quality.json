@@ -1,0 +1,138 @@
+{
+  "flat_input_file_count": 20,
+  "input_files": [
+    {
+      "name": "baseline_metrics.json",
+      "size_bytes": 189
+    },
+    {
+      "name": "clock_probes.csv",
+      "size_bytes": 45805
+    },
+    {
+      "name": "cost_model.json",
+      "size_bytes": 93
+    },
+    {
+      "name": "events.csv",
+      "size_bytes": 116278
+    },
+    {
+      "name": "frontdoor_tally.csv",
+      "size_bytes": 448005
+    },
+    {
+      "name": "hardware_profile.json",
+      "size_bytes": 61
+    },
+    {
+      "name": "index_config.json",
+      "size_bytes": 229
+    },
+    {
+      "name": "mirror_clock_register_final.json",
+      "size_bytes": 365
+    },
+    {
+      "name": "mirror_fleet.md",
+      "size_bytes": 3745
+    },
+    {
+      "name": "mirror_register.csv",
+      "size_bytes": 558
+    },
+    {
+      "name": "query_plan.json",
+      "size_bytes": 529
+    },
+    {
+      "name": "rules.json",
+      "size_bytes": 1071
+    },
+    {
+      "name": "schema.md",
+      "size_bytes": 5658
+    },
+    {
+      "name": "settlement_standard.md",
+      "size_bytes": 5968
+    },
+    {
+      "name": "tenants.csv",
+      "size_bytes": 751
+    },
+    {
+      "name": "thresholds.json",
+      "size_bytes": 84
+    },
+    {
+      "name": "workload_burst.csv",
+      "size_bytes": 178590
+    },
+    {
+      "name": "workload_latency.csv",
+      "size_bytes": 134460
+    },
+    {
+      "name": "workload_peak.csv",
+      "size_bytes": 208880
+    },
+    {
+      "name": "workload_steady.csv",
+      "size_bytes": 160569
+    }
+  ],
+  "reconciliation": {
+    "band_total": 9820262,
+    "residual": 0,
+    "scenario_total": 9820262,
+    "tenant_total": 9820262
+  },
+  "scenario_checks": [
+    {
+      "boundary_pulls": 0,
+      "checksum": 2421719606,
+      "kib_pulls": 0,
+      "pull_count": 1386,
+      "scenario": "visible",
+      "stale_billed_as_miss": 222,
+      "tenant_aliases": 0
+    },
+    {
+      "boundary_pulls": 0,
+      "checksum": 691274322,
+      "kib_pulls": 0,
+      "pull_count": 2491,
+      "scenario": "peak",
+      "stale_billed_as_miss": 346,
+      "tenant_aliases": 0
+    },
+    {
+      "boundary_pulls": 0,
+      "checksum": 73345780,
+      "kib_pulls": 0,
+      "pull_count": 1898,
+      "scenario": "steady",
+      "stale_billed_as_miss": 272,
+      "tenant_aliases": 0
+    },
+    {
+      "boundary_pulls": 0,
+      "checksum": 1337451416,
+      "kib_pulls": 0,
+      "pull_count": 2103,
+      "scenario": "burst",
+      "stale_billed_as_miss": 302,
+      "tenant_aliases": 0
+    },
+    {
+      "boundary_pulls": 0,
+      "checksum": 685544276,
+      "kib_pulls": 0,
+      "pull_count": 1585,
+      "scenario": "latency",
+      "stale_billed_as_miss": 226,
+      "tenant_aliases": 0
+    }
+  ]
+}

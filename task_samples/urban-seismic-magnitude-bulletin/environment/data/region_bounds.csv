@@ -1,0 +1,5 @@
+region,east_from_m,east_to_m,north_from_m,north_to_m
+North,-30000,30000,9000,30000
+South,-30000,30000,-30000,-9000
+West,-30000,-9000,-9000,9000
+East,9000,30000,-9000,9000

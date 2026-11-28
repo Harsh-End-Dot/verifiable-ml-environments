@@ -1,0 +1,23 @@
+{
+  "dependent_count": 29,
+  "energy_reconciliation": {
+    "regions_j": 21899394335,
+    "total_j": 26401745604,
+    "unassigned_j": 4502351269
+  },
+  "event_count": 995,
+  "largest_event": {
+    "event": 5613,
+    "magnitude": "3.0"
+  },
+  "magnitude_event_count": 584,
+  "mainshock_count": 555,
+  "mainshock_energy_j": 25917542769,
+  "mainshocks_by_unit": {
+    "0": 7,
+    "1": 466,
+    "2": 80,
+    "3": 2
+  },
+  "total_energy_j": 26401745604
+}

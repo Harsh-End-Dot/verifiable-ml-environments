@@ -1,0 +1,54 @@
+{
+  "busiest_minute": {
+    "strokes": 6,
+    "utc": "2027-03-28T14:15Z"
+  },
+  "charge_index_a": 42379697,
+  "in_scope": true,
+  "local_days": [
+    {
+      "date": "2027-03-24",
+      "strokes": 135
+    },
+    {
+      "date": "2027-03-25",
+      "strokes": 64
+    },
+    {
+      "date": "2027-03-26",
+      "strokes": 234
+    },
+    {
+      "date": "2027-03-27",
+      "strokes": 323
+    },
+    {
+      "date": "2027-03-28",
+      "strokes": 251
+    },
+    {
+      "date": "2027-03-29",
+      "strokes": 167
+    },
+    {
+      "date": "2027-03-30",
+      "strokes": 117
+    }
+  ],
+  "peak_stroke": {
+    "current_a": -161637,
+    "utc": "2027-03-30T14:27:12Z"
+  },
+  "region": "East",
+  "sensors_reporting": 6,
+  "strokes": 1291,
+  "strokes_by_band": {
+    "faint": 127,
+    "moderate": 600,
+    "severe": 564
+  },
+  "strokes_by_polarity": {
+    "negative": 1146,
+    "positive": 145
+  }
+}

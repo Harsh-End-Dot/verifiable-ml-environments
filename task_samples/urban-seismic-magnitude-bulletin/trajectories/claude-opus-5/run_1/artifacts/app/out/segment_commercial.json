@@ -1,0 +1,35 @@
+{
+  "flagged_count": 2,
+  "in_scope": true,
+  "segment": "commercial",
+  "stations": [
+    {
+      "flagged": false,
+      "mean_residual_centi": -5,
+      "readings": 224,
+      "residual_sum_centi": -1057,
+      "station": "S01"
+    },
+    {
+      "flagged": true,
+      "mean_residual_centi": -13,
+      "readings": 234,
+      "residual_sum_centi": -3014,
+      "station": "S04"
+    },
+    {
+      "flagged": true,
+      "mean_residual_centi": 18,
+      "readings": 270,
+      "residual_sum_centi": 4817,
+      "station": "S07"
+    },
+    {
+      "flagged": false,
+      "mean_residual_centi": 6,
+      "readings": 254,
+      "residual_sum_centi": 1643,
+      "station": "S10"
+    }
+  ]
+}

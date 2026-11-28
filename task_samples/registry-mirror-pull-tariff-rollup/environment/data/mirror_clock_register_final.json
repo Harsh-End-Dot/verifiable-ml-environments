@@ -1,0 +1,19 @@
+{
+  "offsets_s": {
+    "mx-bom-34": 13,
+    "mx-bom-49": 3,
+    "mx-fra-50": -16,
+    "mx-gru-02": -19,
+    "mx-gru-33": -3,
+    "mx-lhr-25": 8,
+    "mx-ord-98": 11,
+    "mx-sin-52": 16,
+    "mx-sin-92": -12,
+    "mx-sin-99": -17,
+    "mx-sjc-05": 6,
+    "mx-syd-36": -4,
+    "mx-syd-38": -14
+  },
+  "register": "mirror clock offsets, final",
+  "status": "final"
+}

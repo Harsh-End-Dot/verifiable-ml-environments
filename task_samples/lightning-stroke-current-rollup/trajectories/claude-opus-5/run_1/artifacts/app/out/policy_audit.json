@@ -1,0 +1,1007 @@
+{
+  "alert_decisions": [
+    {
+      "on_alert": true,
+      "region": "North",
+      "strokes": 1387,
+      "threshold": 1336
+    },
+    {
+      "on_alert": false,
+      "region": "South",
+      "strokes": 1175,
+      "threshold": 1209
+    },
+    {
+      "on_alert": true,
+      "region": "West",
+      "strokes": 1374,
+      "threshold": 1191
+    },
+    {
+      "on_alert": true,
+      "region": "East",
+      "strokes": 1291,
+      "threshold": 1282
+    }
+  ],
+  "calibration_use": [
+    {
+      "effective_utc": "2027-02-16T18:57:28Z",
+      "reports": 85,
+      "sensor_id": "LD101"
+    },
+    {
+      "effective_utc": "2027-03-24T22:14:32Z",
+      "reports": 412,
+      "sensor_id": "LD101"
+    },
+    {
+      "effective_utc": "2027-01-25T10:30:49Z",
+      "reports": 52,
+      "sensor_id": "LD103"
+    },
+    {
+      "effective_utc": "2027-03-24T16:31:41Z",
+      "reports": 477,
+      "sensor_id": "LD103"
+    },
+    {
+      "effective_utc": "2027-02-02T07:23:13Z",
+      "reports": 68,
+      "sensor_id": "LD112"
+    },
+    {
+      "effective_utc": "2027-03-25T14:27:35Z",
+      "reports": 413,
+      "sensor_id": "LD112"
+    },
+    {
+      "effective_utc": "2027-02-09T06:47:55Z",
+      "reports": 351,
+      "sensor_id": "LD122"
+    },
+    {
+      "effective_utc": "2027-02-02T05:37:02Z",
+      "reports": 376,
+      "sensor_id": "LD123"
+    },
+    {
+      "effective_utc": "2027-01-31T09:51:09Z",
+      "reports": 501,
+      "sensor_id": "LD124"
+    },
+    {
+      "effective_utc": "2027-02-26T05:11:16Z",
+      "reports": 480,
+      "sensor_id": "LD139"
+    },
+    {
+      "effective_utc": "2027-01-31T04:50:26Z",
+      "reports": 0,
+      "sensor_id": "LD144"
+    },
+    {
+      "effective_utc": "2027-03-24T06:03:19Z",
+      "reports": 360,
+      "sensor_id": "LD144"
+    },
+    {
+      "effective_utc": "2027-01-22T20:43:24Z",
+      "reports": 330,
+      "sensor_id": "LD145"
+    },
+    {
+      "effective_utc": "2027-03-30T00:57:08Z",
+      "reports": 61,
+      "sensor_id": "LD145"
+    },
+    {
+      "effective_utc": "2027-02-23T10:52:27Z",
+      "reports": 494,
+      "sensor_id": "LD147"
+    },
+    {
+      "effective_utc": "2027-01-30T10:26:55Z",
+      "reports": 95,
+      "sensor_id": "LD151"
+    },
+    {
+      "effective_utc": "2027-03-24T19:36:53Z",
+      "reports": 400,
+      "sensor_id": "LD151"
+    },
+    {
+      "effective_utc": "2027-01-24T01:52:04Z",
+      "reports": 468,
+      "sensor_id": "LD154"
+    },
+    {
+      "effective_utc": "2027-03-17T00:23:00Z",
+      "reports": 502,
+      "sensor_id": "LD164"
+    },
+    {
+      "effective_utc": "2027-01-30T15:03:02Z",
+      "reports": 105,
+      "sensor_id": "LD166"
+    },
+    {
+      "effective_utc": "2027-03-26T16:00:14Z",
+      "reports": 356,
+      "sensor_id": "LD166"
+    },
+    {
+      "effective_utc": "2027-02-03T09:44:18Z",
+      "reports": 535,
+      "sensor_id": "LD170"
+    },
+    {
+      "effective_utc": "2027-02-08T08:57:20Z",
+      "reports": 493,
+      "sensor_id": "LD172"
+    },
+    {
+      "effective_utc": "2027-02-11T03:06:48Z",
+      "reports": 342,
+      "sensor_id": "LD176"
+    },
+    {
+      "effective_utc": "2027-02-07T04:01:47Z",
+      "reports": 523,
+      "sensor_id": "LD182"
+    },
+    {
+      "effective_utc": "2027-02-14T02:16:43Z",
+      "reports": 506,
+      "sensor_id": "LD184"
+    },
+    {
+      "effective_utc": "2027-02-11T18:57:20Z",
+      "reports": 433,
+      "sensor_id": "LD185"
+    },
+    {
+      "effective_utc": "2027-03-29T18:32:01Z",
+      "reports": 103,
+      "sensor_id": "LD185"
+    },
+    {
+      "effective_utc": "2027-03-08T13:05:30Z",
+      "reports": 508,
+      "sensor_id": "LD187"
+    },
+    {
+      "effective_utc": "2027-03-13T05:45:32Z",
+      "reports": 131,
+      "sensor_id": "LD188"
+    },
+    {
+      "effective_utc": "2027-03-25T21:52:30Z",
+      "reports": 379,
+      "sensor_id": "LD188"
+    },
+    {
+      "effective_utc": "2027-02-27T14:20:34Z",
+      "reports": 476,
+      "sensor_id": "LD190"
+    },
+    {
+      "effective_utc": "2027-02-05T02:33:22Z",
+      "reports": 150,
+      "sensor_id": "LD196"
+    },
+    {
+      "effective_utc": "2027-03-27T18:02:29Z",
+      "reports": 253,
+      "sensor_id": "LD196"
+    },
+    {
+      "effective_utc": "2027-01-31T06:04:05Z",
+      "reports": 386,
+      "sensor_id": "LD198"
+    }
+  ],
+  "vetoed_reports": [
+    {
+      "report_id": 137904,
+      "sensor_id": "LD101",
+      "window_id": "W0015"
+    },
+    {
+      "report_id": 137961,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 138157,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 138314,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 138632,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 138795,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 138806,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 138819,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 138892,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 138900,
+      "sensor_id": "LD122",
+      "window_id": "W0006"
+    },
+    {
+      "report_id": 139233,
+      "sensor_id": "LD198",
+      "window_id": "W0005"
+    },
+    {
+      "report_id": 139244,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 139355,
+      "sensor_id": "LD139",
+      "window_id": "W0017"
+    },
+    {
+      "report_id": 139487,
+      "sensor_id": "LD188",
+      "window_id": "W0003"
+    },
+    {
+      "report_id": 139570,
+      "sensor_id": "LD144",
+      "window_id": "W0008"
+    },
+    {
+      "report_id": 139731,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 139973,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 140240,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 140612,
+      "sensor_id": "LD139",
+      "window_id": "W0017"
+    },
+    {
+      "report_id": 141071,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 141463,
+      "sensor_id": "LD122",
+      "window_id": "W0007"
+    },
+    {
+      "report_id": 141628,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 141771,
+      "sensor_id": "LD147",
+      "window_id": "W0009"
+    },
+    {
+      "report_id": 141804,
+      "sensor_id": "LD154",
+      "window_id": "W0016"
+    },
+    {
+      "report_id": 141958,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 142285,
+      "sensor_id": "LD154",
+      "window_id": "W0016"
+    },
+    {
+      "report_id": 142336,
+      "sensor_id": "LD144",
+      "window_id": "W0008"
+    },
+    {
+      "report_id": 142407,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 142421,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 142646,
+      "sensor_id": "LD101",
+      "window_id": "W0015"
+    },
+    {
+      "report_id": 142669,
+      "sensor_id": "LD101",
+      "window_id": "W0015"
+    },
+    {
+      "report_id": 143051,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 143125,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 143441,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 143631,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 143981,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 144056,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 144067,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 144123,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 144196,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 144466,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 144545,
+      "sensor_id": "LD122",
+      "window_id": "W0006"
+    },
+    {
+      "report_id": 144738,
+      "sensor_id": "LD147",
+      "window_id": "W0009"
+    },
+    {
+      "report_id": 144744,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 144765,
+      "sensor_id": "LD154",
+      "window_id": "W0016"
+    },
+    {
+      "report_id": 145016,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 145030,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 145055,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 145295,
+      "sensor_id": "LD101",
+      "window_id": "W0015"
+    },
+    {
+      "report_id": 145304,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 145466,
+      "sensor_id": "LD139",
+      "window_id": "W0017"
+    },
+    {
+      "report_id": 145526,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 145550,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 145568,
+      "sensor_id": "LD101",
+      "window_id": "W0015"
+    },
+    {
+      "report_id": 145853,
+      "sensor_id": "LD122",
+      "window_id": "W0006"
+    },
+    {
+      "report_id": 145996,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 146122,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 146150,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 146165,
+      "sensor_id": "LD122",
+      "window_id": "W0006"
+    },
+    {
+      "report_id": 146536,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 146559,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 146690,
+      "sensor_id": "LD122",
+      "window_id": "W0006"
+    },
+    {
+      "report_id": 146852,
+      "sensor_id": "LD139",
+      "window_id": "W0017"
+    },
+    {
+      "report_id": 147141,
+      "sensor_id": "LD154",
+      "window_id": "W0016"
+    },
+    {
+      "report_id": 147211,
+      "sensor_id": "LD139",
+      "window_id": "W0017"
+    },
+    {
+      "report_id": 147266,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 147356,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 147379,
+      "sensor_id": "LD139",
+      "window_id": "W0017"
+    },
+    {
+      "report_id": 147414,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 147598,
+      "sensor_id": "LD144",
+      "window_id": "W0008"
+    },
+    {
+      "report_id": 147674,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 147677,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 148023,
+      "sensor_id": "LD122",
+      "window_id": "W0006"
+    },
+    {
+      "report_id": 148085,
+      "sensor_id": "LD101",
+      "window_id": "W0015"
+    },
+    {
+      "report_id": 148086,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 148099,
+      "sensor_id": "LD101",
+      "window_id": "W0015"
+    },
+    {
+      "report_id": 148203,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 148602,
+      "sensor_id": "LD198",
+      "window_id": "W0005"
+    },
+    {
+      "report_id": 148632,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 148777,
+      "sensor_id": "LD101",
+      "window_id": "W0015"
+    },
+    {
+      "report_id": 148894,
+      "sensor_id": "LD188",
+      "window_id": "W0003"
+    },
+    {
+      "report_id": 149003,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 149559,
+      "sensor_id": "LD122",
+      "window_id": "W0006"
+    },
+    {
+      "report_id": 149593,
+      "sensor_id": "LD139",
+      "window_id": "W0017"
+    },
+    {
+      "report_id": 149779,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 149931,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 150111,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 150125,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 150346,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 150372,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 150797,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 150874,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 151011,
+      "sensor_id": "LD101",
+      "window_id": "W0015"
+    },
+    {
+      "report_id": 151220,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 151430,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 151483,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 151928,
+      "sensor_id": "LD147",
+      "window_id": "W0009"
+    },
+    {
+      "report_id": 152061,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 152250,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 152355,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 152469,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 152505,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 152675,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 152805,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 152992,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 153180,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 153502,
+      "sensor_id": "LD188",
+      "window_id": "W0003"
+    },
+    {
+      "report_id": 153530,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 153531,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 153681,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 154048,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 154197,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 154259,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 154322,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 154427,
+      "sensor_id": "LD144",
+      "window_id": "W0008"
+    },
+    {
+      "report_id": 154563,
+      "sensor_id": "LD122",
+      "window_id": "W0007"
+    },
+    {
+      "report_id": 154609,
+      "sensor_id": "LD139",
+      "window_id": "W0017"
+    },
+    {
+      "report_id": 155132,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 155320,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 155581,
+      "sensor_id": "LD188",
+      "window_id": "W0003"
+    },
+    {
+      "report_id": 155671,
+      "sensor_id": "LD139",
+      "window_id": "W0017"
+    },
+    {
+      "report_id": 155807,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 155818,
+      "sensor_id": "LD144",
+      "window_id": "W0008"
+    },
+    {
+      "report_id": 155973,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 156175,
+      "sensor_id": "LD154",
+      "window_id": "W0016"
+    },
+    {
+      "report_id": 156196,
+      "sensor_id": "LD188",
+      "window_id": "W0003"
+    },
+    {
+      "report_id": 156416,
+      "sensor_id": "LD122",
+      "window_id": "W0006"
+    },
+    {
+      "report_id": 156444,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 156682,
+      "sensor_id": "LD139",
+      "window_id": "W0017"
+    },
+    {
+      "report_id": 156928,
+      "sensor_id": "LD101",
+      "window_id": "W0015"
+    },
+    {
+      "report_id": 156952,
+      "sensor_id": "LD124",
+      "window_id": "W0014"
+    },
+    {
+      "report_id": 157234,
+      "sensor_id": "LD198",
+      "window_id": "W0005"
+    },
+    {
+      "report_id": 157248,
+      "sensor_id": "LD154",
+      "window_id": "W0016"
+    },
+    {
+      "report_id": 157350,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 157470,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 157760,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 157950,
+      "sensor_id": "LD103",
+      "window_id": "W0002"
+    },
+    {
+      "report_id": 158074,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 158189,
+      "sensor_id": "LD122",
+      "window_id": "W0006"
+    },
+    {
+      "report_id": 158259,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 158285,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 158599,
+      "sensor_id": "LD147",
+      "window_id": "W0009"
+    },
+    {
+      "report_id": 158645,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 158981,
+      "sensor_id": "LD182",
+      "window_id": "W0001"
+    },
+    {
+      "report_id": 159001,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 159121,
+      "sensor_id": "LD188",
+      "window_id": "W0003"
+    },
+    {
+      "report_id": 159165,
+      "sensor_id": "LD164",
+      "window_id": "W0013"
+    },
+    {
+      "report_id": 159189,
+      "sensor_id": "LD139",
+      "window_id": "W0017"
+    },
+    {
+      "report_id": 159312,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 159418,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    },
+    {
+      "report_id": 159536,
+      "sensor_id": "LD147",
+      "window_id": "W0010"
+    },
+    {
+      "report_id": 159641,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 159694,
+      "sensor_id": "LD101",
+      "window_id": "W0015"
+    },
+    {
+      "report_id": 159700,
+      "sensor_id": "LD147",
+      "window_id": "W0009"
+    },
+    {
+      "report_id": 159970,
+      "sensor_id": "LD166",
+      "window_id": "W0018"
+    },
+    {
+      "report_id": 160329,
+      "sensor_id": "LD188",
+      "window_id": "W0003"
+    },
+    {
+      "report_id": 161015,
+      "sensor_id": "LD122",
+      "window_id": "W0006"
+    },
+    {
+      "report_id": 161191,
+      "sensor_id": "LD151",
+      "window_id": "W0011"
+    },
+    {
+      "report_id": 161249,
+      "sensor_id": "LD188",
+      "window_id": "W0003"
+    },
+    {
+      "report_id": 161273,
+      "sensor_id": "LD164",
+      "window_id": "W0012"
+    }
+  ]
+}

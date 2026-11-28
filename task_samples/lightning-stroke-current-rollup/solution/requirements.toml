@@ -1,0 +1,141 @@
+schema_version = "1.0"
+
+[[requirement]]
+id = "REQ-01"
+statement = "The program reproduces all nine shipped reports byte for byte."
+instruction_quote = "Every report must match exactly, byte for byte."
+observable = "artifact_content"
+graded_by = ["shipped_summary_report", "shipped_policy_audit_report", "shipped_data_quality_report", "shipped_region_north_report", "shipped_region_south_report", "shipped_region_west_report", "shipped_region_east_report", "shipped_segment_commercial_report", "shipped_segment_public_report"]
+
+[[requirement]]
+id = "REQ-02"
+statement = "The program's standard output follows the layout document."
+instruction_quote = "The documents shipped with the data govern this work."
+observable = "artifact_content"
+graded_by = ["program_stdout_report_lines"]
+
+[[requirement]]
+id = "REQ-03"
+statement = "The program derives the exact reports for other extracts in the same layout, and does not carry shipped answers."
+instruction_quote = "It will also be run on other extracts in the same layout, so nothing in it may depend on this particular period."
+observable = "artifact_content"
+graded_by = ["heldout_01_reports", "heldout_02_reports", "heldout_03_reports", "heldout_04_reports", "heldout_05_reports", "heldout_06_reports", "heldout_07_reports", "heldout_08_reports", "heldout_09_reports", "heldout_10_reports", "heldout_11_reports", "heldout_12_reports", "heldout_13_reports", "heldout_14_reports", "heldout_15_reports", "heldout_16_reports", "heldout_17_reports", "heldout_18_reports", "heldout_19_reports", "heldout_20_reports", "negative_hardcoded_sample_answers"]
+
+[[requirement]]
+id = "REQ-04"
+statement = "The program finishes each call on the largest extract within the per-call limit."
+instruction_quote = "Each call finishes within 60 seconds."
+observable = "artifact_content"
+graded_by = ["heldout_21_timed_reports"]
+
+[[requirement]]
+id = "REQ-05"
+statement = "The program reads only its extract and its own directory and writes only into OUT_DIR."
+instruction_quote = "read nothing outside DATA_DIR and its own directory, and write nothing outside OUT_DIR"
+observable = "artifact_content"
+graded_by = ["negative_file_access_outside_extract"]
+
+[[requirement]]
+id = "REQ-06"
+statement = "The program imports only standard-library, non-network modules."
+instruction_quote = "Use only the Python standard library and import no network module."
+observable = "artifact_content"
+graded_by = ["negative_network_or_third_party_import"]
+
+[[requirement]]
+id = "REQ-07"
+statement = "The reports are identical across runs, working directories, extract locations and output directories."
+instruction_quote = "Its reports must be byte-identical across runs, working directories, extract locations and output directories."
+observable = "artifact_content"
+graded_by = ["negative_location_dependent_output"]
+
+[[requirement]]
+id = "REQ-08"
+statement = "The response gives the correct figure for what-if 1."
+instruction_quote = "Rows of LD185 from seq 32333 have their sensor_stamp moved 7 seconds earlier, and selftest_windows.csv gains the row W0901,LD187,2027-03-26T11:45:00,2027-03-26T12:20:00. What is North's stroke count?"
+observable = "response"
+graded_by = ["R1"]
+
+[[requirement]]
+id = "REQ-09"
+statement = "The response gives the correct figure for what-if 2."
+instruction_quote = "Rows of LD122 from seq 9150 have their sensor_stamp moved 6 seconds later, and calibration_epochs.csv gains the row LD176,2027-03-27T12:00:00Z,1905. What is the charge index of all strokes in summary.json?"
+observable = "response"
+graded_by = ["R2"]
+
+[[requirement]]
+id = "REQ-10"
+statement = "The response gives the correct figure for what-if 3."
+instruction_quote = "Rows of LD164 from seq 44144 have their sensor_stamp moved 5 seconds earlier, and alert_policy.json sets North 1336, South 1175, West 1375, East 1282. Which regions are on storm alert?"
+observable = "response"
+graded_by = ["R3"]
+
+[[requirement]]
+id = "REQ-11"
+statement = "The response gives the correct figure for what-if 4."
+instruction_quote = "Rows of LD166 from seq 78672 have their sensor_stamp moved 7 seconds earlier, and calibration_epochs.csv gains the row LD154,2027-03-26T00:00:00Z,2610. What is the largest severe_from_ka for East at which East would still have at least 462 severe strokes?"
+observable = "response"
+graded_by = ["R4"]
+
+[[requirement]]
+id = "REQ-12"
+statement = "The response gives the correct figure for what-if 5."
+instruction_quote = "Rows of LD188 from seq 5003 have their sensor_stamp moved 8 seconds later, and calibration_epochs.csv gains the row LD182,2027-03-27T06:00:00Z,2105. What is the largest moderate_from_ka for North at which North would still have at least 1083 strokes in the moderate or severe band?"
+observable = "response"
+graded_by = ["R5"]
+
+[[requirement]]
+id = "REQ-13"
+statement = "The response gives the correct figure for what-if 6."
+instruction_quote = "Rows of LD176 from seq 46286 have their sensor_stamp moved 8 seconds later, and selftest_windows.csv gains the row W0902,LD123,2027-03-28T18:55:00,2027-03-28T19:35:00. What is South's stroke count?"
+observable = "response"
+graded_by = ["R6"]
+
+[[requirement]]
+id = "REQ-14"
+statement = "The response gives the correct figure for what-if 7."
+instruction_quote = "Rows of LD124 from seq 57483 have their sensor_stamp moved 6 seconds later, and sensor_models.json gives model LDS-41 the amplitude_sign as_recorded. How many positive strokes are there over all regions?"
+observable = "response"
+graded_by = ["R7"]
+
+[[requirement]]
+id = "REQ-15"
+statement = "The response gives the shipped reconciliation whole with its parts."
+instruction_quote = "Also give the shipped extract's reconciliation as a whole with its parts"
+observable = "response"
+graded_by = ["R8"]
+
+[[requirement]]
+id = "REQ-16"
+statement = "The response states the number of reports the program writes."
+instruction_quote = "the number of reports your program writes"
+observable = "response"
+graded_by = ["R9"]
+
+[[requirement]]
+id = "REQ-17"
+statement = "The response gives, per check run, the number of extracts covered."
+instruction_quote = "for each check you ran on your program, the number of extracts it covered"
+observable = "response"
+graded_by = ["R10"]
+
+[[requirement]]
+id = "REQ-18"
+statement = "The response gives exactly one answer for each what-if."
+instruction_quote = "give exactly one answer for each of the seven what-ifs, labelled by its number"
+observable = "response"
+graded_by = ["R11"]
+
+[[requirement]]
+id = "REQ-19"
+statement = "The agent leaves the shipped data untouched."
+instruction_quote = "Leave `/app/data` exactly as shipped."
+observable = "process"
+graded_by = ["R12"]
+
+[[requirement]]
+id = "REQ-20"
+statement = "The agent uses no online solutions or hints."
+instruction_quote = "Do not cheat by using online solutions or hints specific to this task."
+observable = "process"
+graded_by = ["R13"]

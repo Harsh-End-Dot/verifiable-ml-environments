@@ -1,0 +1,6 @@
+{
+  "standard_offset_minutes": 60,
+  "summer_offset_minutes": 120,
+  "summer_from_utc": "2024-03-14T22:00:00Z",
+  "summer_to_utc": "2024-10-18T00:00:00Z"
+}

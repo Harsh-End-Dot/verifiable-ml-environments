@@ -1,0 +1,9 @@
+pool_id,model_version,effective_utc,threshold,cooldown_s
+pool-atl,fm-r42,2026-09-03T00:00:00Z,700,600
+pool-sea,fm-r49,2026-09-08T03:55:00Z,635,900
+pool-atl,fm-r44,2026-09-08T00:10:00Z,685,600
+pool-atl,fm-r43,2026-09-07T12:25:00Z,675,600
+pool-sea,fm-r47,2026-08-20T00:00:00Z,650,0
+pool-dfw,fm-r46,2026-09-07T12:14:00Z,660,1200
+pool-dfw,fm-r45,2026-09-07T02:24:00Z,640,900
+pool-sea,fm-r48,2026-09-07T06:43:00Z,660,0

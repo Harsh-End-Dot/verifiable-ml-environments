@@ -1,0 +1,64 @@
+{
+  "products": [
+    {
+      "alerts": 127,
+      "dollar_recall_ppm": 741210,
+      "events": 1590,
+      "fn": 17,
+      "fp": 80,
+      "precision_ppm": 370079,
+      "product_code": "BZ-FLEX",
+      "product_name": "Business flex",
+      "recall_ppm": 734375,
+      "tp": 47
+    },
+    {
+      "alerts": 120,
+      "dollar_recall_ppm": 787964,
+      "events": 1666,
+      "fn": 12,
+      "fp": 81,
+      "precision_ppm": 325000,
+      "product_code": "CR-GOLD",
+      "product_name": "Gold credit",
+      "recall_ppm": 764706,
+      "tp": 39
+    },
+    {
+      "alerts": 115,
+      "dollar_recall_ppm": 620155,
+      "events": 1649,
+      "fn": 19,
+      "fp": 86,
+      "precision_ppm": 252174,
+      "product_code": "CR-PLAT",
+      "product_name": "Platinum credit",
+      "recall_ppm": 604167,
+      "tp": 29
+    },
+    {
+      "alerts": 124,
+      "dollar_recall_ppm": 855000,
+      "events": 1682,
+      "fn": 11,
+      "fp": 68,
+      "precision_ppm": 451613,
+      "product_code": "DB-STD",
+      "product_name": "Standard debit",
+      "recall_ppm": 835821,
+      "tp": 56
+    },
+    {
+      "alerts": 107,
+      "dollar_recall_ppm": 644162,
+      "events": 1624,
+      "fn": 23,
+      "fp": 67,
+      "precision_ppm": 373832,
+      "product_code": "PP-TRAV",
+      "product_name": "Prepaid travel",
+      "recall_ppm": 634921,
+      "tp": 40
+    }
+  ]
+}

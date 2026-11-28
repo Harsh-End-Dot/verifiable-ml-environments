@@ -1,0 +1,10 @@
+{
+  "baseline_name": "per-panel rescan reducer",
+  "cpu_ms_by_scenario": {
+    "burst": 3410,
+    "latency": 1190,
+    "peak": 6120,
+    "steady": 2730,
+    "visible": 1840
+  }
+}

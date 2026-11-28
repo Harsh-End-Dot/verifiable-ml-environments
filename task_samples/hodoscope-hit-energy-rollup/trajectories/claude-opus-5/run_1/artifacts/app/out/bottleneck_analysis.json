@@ -1,0 +1,1 @@
+{"baseline_cpu_ms_by_scenario":{"burst":3410,"latency":1190,"peak":6120,"steady":2730,"visible":1840},"busiest_crate_by_scenario":{"burst":"C","latency":"C","peak":"D","steady":"A","visible":"B"},"highest_baseline_scenario":"peak","hits_by_scenario":{"burst":8644,"latency":2608,"peak":16704,"steady":6645,"visible":4302}}

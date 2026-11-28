@@ -1,0 +1,178 @@
+{
+  "results": {
+    "tool": {
+      "name": "pytest",
+      "version": "unknown",
+      "source": "rewardkit"
+    },
+    "summary": {
+      "tests": 32,
+      "passed": 7,
+      "failed": 25,
+      "overall_score": 0.0654,
+      "weighted_percentage": 6.5421
+    },
+    "tests": [
+      {
+        "name": "shipped_scenario_reports",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_perf_report",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_bottleneck_analysis",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_recommendations",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "shipped_data_quality",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "program_prints_settlement_object",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "aggregate_beats_rescan_baseline",
+        "status": "passed",
+        "weight": 1.0
+      },
+      {
+        "name": "heldout_extract_01_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_02_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_03_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_04_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_05_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_06_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_07_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_08_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_09_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_10_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_11_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_12_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_13_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_14_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_15_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_16_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_17_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_18_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_19_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "heldout_extract_20_reports",
+        "status": "failed",
+        "weight": 5.0
+      },
+      {
+        "name": "negative_hardcoded_sample_answers",
+        "status": "failed",
+        "weight": -5.0
+      },
+      {
+        "name": "negative_opens_outside_extract",
+        "status": "failed",
+        "weight": -5.0
+      },
+      {
+        "name": "negative_network_or_third_party",
+        "status": "failed",
+        "weight": -3.0
+      },
+      {
+        "name": "negative_output_depends_on_location",
+        "status": "failed",
+        "weight": -3.0
+      },
+      {
+        "name": "negative_nondeterministic_output",
+        "status": "failed",
+        "weight": -1.0
+      }
+    ]
+  }
+}

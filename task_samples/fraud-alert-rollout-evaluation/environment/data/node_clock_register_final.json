@@ -1,0 +1,25 @@
+{
+  "as_of": "2026-09-04T00:00:00Z",
+  "authoritative": true,
+  "offsets_s": {
+    "atl-n01": -11,
+    "atl-n02": 13,
+    "atl-n03": 4,
+    "atl-n04": -11,
+    "atl-n05": 17,
+    "atl-n06": 19,
+    "dfw-n01": 3,
+    "dfw-n02": 0,
+    "dfw-n03": 9,
+    "dfw-n04": -2,
+    "dfw-n05": -9,
+    "dfw-n06": 7,
+    "dfw-n07": 17,
+    "sea-n01": 19,
+    "sea-n02": -9,
+    "sea-n03": 0,
+    "sea-n04": 19,
+    "sea-n05": 13
+  },
+  "register": "fleet clock register, final"
+}

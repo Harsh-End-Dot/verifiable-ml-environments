@@ -1,0 +1,14 @@
+mirror_id,pool,site,probed,stale_policy,byte_unit,nominal_offset_s
+mx-sin-52,edge-b,sin,yes,refetch,B,16
+mx-sin-92,edge-b,sin,no,refetch,B,-12
+mx-lhr-25,edge-b,lhr,no,refetch,B,8
+mx-gru-02,edge-a,gru,yes,refetch,B,-19
+mx-sjc-05,edge-b,sjc,yes,refetch,B,6
+mx-ord-98,edge-c,ord,yes,refetch,B,11
+mx-syd-38,edge-a,syd,no,refetch,B,-14
+mx-gru-33,edge-c,gru,no,refetch,B,-3
+mx-bom-34,edge-c,bom,yes,refetch,B,13
+mx-syd-36,edge-b,syd,yes,refetch,B,-4
+mx-sin-99,edge-a,sin,no,refetch,B,-17
+mx-bom-49,edge-c,bom,yes,refetch,B,3
+mx-fra-50,edge-a,fra,yes,refetch,B,-16

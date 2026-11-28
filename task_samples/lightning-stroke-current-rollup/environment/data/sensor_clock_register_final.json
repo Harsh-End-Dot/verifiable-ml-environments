@@ -1,0 +1,19 @@
+{
+  "issued_utc": "2027-03-23T00:00:00Z",
+  "offsets_s": {
+    "LD123": -2,
+    "LD139": 7,
+    "LD147": -7,
+    "LD151": 6,
+    "LD154": 11,
+    "LD170": -8,
+    "LD182": 19,
+    "LD184": 17,
+    "LD187": -14,
+    "LD190": 1,
+    "LD196": -12,
+    "LD198": -5
+  },
+  "register": "Sensor clock offset register",
+  "status": "final, authoritative"
+}

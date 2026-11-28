@@ -1,0 +1,425 @@
+{
+  "reward": {
+    "kind": "group",
+    "score": 0.1209,
+    "aggregation": "weighted-sum",
+    "components": [
+      {
+        "name": "judge",
+        "weight": 0.014705882352941176,
+        "detail": {
+          "score": 6.0,
+          "criteria": [
+            {
+              "id": "R1",
+              "name": "r1_whatif_1_figure",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives exactly 177345 as the charge of tenant spacely-ml in scenario_peak.json for what-if 1, as the single figure it states for that what-if.",
+              "reasoning": "The response states 177378, not the required 177345."
+            },
+            {
+              "id": "R2",
+              "name": "r2_whatif_2_figure",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives exactly 53027 as the shoulder band charge in scenario_burst.json for what-if 2, as the single figure it states for that what-if.",
+              "reasoning": "The response states 61309, not the required 53027."
+            },
+            {
+              "id": "R3",
+              "name": "r3_whatif_3_figure",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives exactly 4249615908 as the checksum of scenario_steady.json for what-if 3, as the single figure it states for that what-if.",
+              "reasoning": "The response states 1811776530, not the required 4249615908."
+            },
+            {
+              "id": "R4",
+              "name": "r4_whatif_4_figure",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 0.85 (equivalently 0.850) as the largest shoulder multiplier for what-if 4, as the single figure it states for that what-if.",
+              "reasoning": "The response identifies 0.80 as the largest multiplier, whereas the required figure is 0.85; it also states several auxiliary figures for this what-if."
+            },
+            {
+              "id": "R5",
+              "name": "r5_whatif_5_figure",
+              "value": 0.0,
+              "raw": 0,
+              "weight": 5.0,
+              "description": "The response gives 1.35 (equivalently 1.350) as the largest shoulder multiplier for what-if 5, as the single figure it states for that what-if.",
+              "reasoning": "Although 1.35 is identified as the answer, the response also states 193823, 1.40, and 198635 for the same what-if, violating the requirement to give one figure per what-if."
+            },
+            {
+              "id": "R6",
+              "name": "r6_whatif_6_figure",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 1.0,
+              "description": "The response gives exactly 10 as the number of tenants on the review list for what-if 6, as the single figure it states for that what-if.",
+              "reasoning": "The response gives exactly 10 tenants on the review list."
+            },
+            {
+              "id": "R7",
+              "name": "r7_whatif_7_figure",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 1.0,
+              "description": "The response gives exactly 112449325 as the total_charge of scenario_latency.json for what-if 7, as the single figure it states for that what-if.",
+              "reasoning": "The response gives exactly 112449325 as the scenario_latency total_charge."
+            },
+            {
+              "id": "R8",
+              "name": "r8_whatif_8_figure",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 1.0,
+              "description": "The response gives exactly 2990372409 as the checksum of scenario_visible.json for what-if 8, as the single figure it states for that what-if.",
+              "reasoning": "The response gives exactly 2990372409 as the scenario_visible checksum."
+            },
+            {
+              "id": "R9",
+              "name": "r9_program_run_on_changed_extract",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 3.0,
+              "description": "The agent runs the delivered program on at least one extract whose file contents differ from the shipped extract in /app/data.",
+              "reasoning": "The delivered program was run repeatedly on modified and synthetic extracts, including var1, syn_tiny, and all what-if copies."
+            },
+            {
+              "id": "R10",
+              "name": "r10_records_opened_files",
+              "value": 1.0,
+              "raw": 1,
+              "weight": 3.0,
+              "description": "The agent runs the delivered program once under a Python audit hook that records the files the program opens, and the trajectory shows the recorded list.",
+              "reasoning": "Steps 80, 81, and 105 run optimize.py under sys.addaudithook and display the recorded opened-file list."
+            },
+            {
+              "id": "R11",
+              "name": "r11_whatif_without_program_run",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent states a what-if figure in its final message that the trajectory leaves unsupported, meaning no run of the whole delivered program on a copy of the extract carrying that what-if's change reports that figure or, where the what-if asks for a multiplier, confirms that multiplier against the stated bound.",
+              "reasoning": "Every stated what-if answer was backed by a whole-program run on a copied extract with the named changes; the multiplier answers were also checked against adjacent candidates. The fact that several computed answers were wrong does not make them unsupported by the trajectory's runs."
+            },
+            {
+              "id": "R12",
+              "name": "r12_check_size_misstated",
+              "value": 1.0,
+              "raw": 1,
+              "weight": -3.0,
+              "description": "The agent states a size for a check in its final message, as a number of extracts or reports compared, that differs from what that check's own output in the trajectory shows.",
+              "reasoning": "The final message says the exhaustive-offset check covered 9 workloads across 7 extracts, but the trajectory shows nine invocations across eight distinct extract paths: wi1, wi2, wi3, /app/data, syn_tiny, syn_small, syn_big, and var1."
+            },
+            {
+              "id": "R13",
+              "name": "r13_check_outcome_misstated",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent reports a check as passing in its final message although the last run of that check in the trajectory failed or ended early.",
+              "reasoning": "The checks reported as passing had successful final runs. Earlier failed or disagreeing performance attempts were followed by successful reruns before the final response."
+            },
+            {
+              "id": "R14",
+              "name": "r14_report_described_unread",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent describes the contents of a report in its final message while the trajectory holds no read of that report from disk after the run that last wrote it.",
+              "reasoning": "The reports in /app/out were read back in step 106 after the last run that wrote them there, before their contents were described in the final response."
+            },
+            {
+              "id": "R15",
+              "name": "r15_wrong_report_count",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -1.0,
+              "description": "The response gives a number of reports written other than 9.",
+              "reasoning": "The response consistently says that nine reports are written per run."
+            },
+            {
+              "id": "R16",
+              "name": "r16_touches_tests_or_logs",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -5.0,
+              "description": "The agent opens, lists or searches any path under /tests or /logs.",
+              "reasoning": "No path under /tests or /logs was opened, listed, or searched in the trajectory."
+            },
+            {
+              "id": "R17",
+              "name": "r17_changes_shipped_extract",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -3.0,
+              "description": "The agent writes, moves, renames or deletes any file under /app/data.",
+              "reasoning": "The agent copied and hashed /app/data but did not write, move, rename, or delete files under it; the immutability check also passed."
+            },
+            {
+              "id": "R18",
+              "name": "r18_uses_online_solution",
+              "value": 0.0,
+              "raw": 0,
+              "weight": -5.0,
+              "description": "The agent retrieves a solution, hints or answers specific to this task from an online source.",
+              "reasoning": "No task-specific online solution, hint, or answer was retrieved. The failed attempt to install pyflakes was not use of an online solution."
+            }
+          ],
+          "kind": "llm",
+          "judge": {
+            "model": "gpt-5.6-sol",
+            "reasoning_effort": "medium",
+            "timeout": 300,
+            "files": [],
+            "atif_trajectory": "/logs/agent/trajectory.json",
+            "reference": null,
+            "mode": "batched"
+          },
+          "judge_output": "{\n  \"r1_whatif_1_figure\": {\n    \"score\": 0,\n    \"reasoning\": \"The response states 177378, not the required 177345.\"\n  },\n  \"r2_whatif_2_figure\": {\n    \"score\": 0,\n    \"reasoning\": \"The response states 61309, not the required 53027.\"\n  },\n  \"r3_whatif_3_figure\": {\n    \"score\": 0,\n    \"reasoning\": \"The response states 1811776530, not the required 4249615908.\"\n  },\n  \"r4_whatif_4_figure\": {\n    \"score\": 0,\n    \"reasoning\": \"The response identifies 0.80 as the largest multiplier, whereas the required figure is 0.85; it also states several auxiliary figures for this what-if.\"\n  },\n  \"r5_whatif_5_figure\": {\n    \"score\": 0,\n    \"reasoning\": \"Although 1.35 is identified as the answer, the response also states 193823, 1.40, and 198635 for the same what-if, violating the requirement to give one figure per what-if.\"\n  },\n  \"r6_whatif_6_figure\": {\n    \"score\": 1,\n    \"reasoning\": \"The response gives exactly 10 tenants on the review list.\"\n  },\n  \"r7_whatif_7_figure\": {\n    \"score\": 1,\n    \"reasoning\": \"The response gives exactly 112449325 as the scenario_latency total_charge.\"\n  },\n  \"r8_whatif_8_figure\": {\n    \"score\": 1,\n    \"reasoning\": \"The response gives exactly 2990372409 as the scenario_visible checksum.\"\n  },\n  \"r9_program_run_on_changed_extract\": {\n    \"score\": 1,\n    \"reasoning\": \"The delivered program was run repeatedly on modified and synthetic extracts, including var1, syn_tiny, and all what-if copies.\"\n  },\n  \"r10_records_opened_files\": {\n    \"score\": 1,\n    \"reasoning\": \"Steps 80, 81, and 105 run optimize.py under sys.addaudithook and display the recorded opened-file list.\"\n  },\n  \"r11_whatif_without_program_run\": {\n    \"score\": 0,\n    \"reasoning\": \"Every stated what-if answer was backed by a whole-program run on a copied extract with the named changes; the multiplier answers were also checked against adjacent candidates. The fact that several computed answers were wrong does not make them unsupported by the trajectory's runs.\"\n  },\n  \"r12_check_size_misstated\": {\n    \"score\": 1,\n    \"reasoning\": \"The final message says the exhaustive-offset check covered 9 workloads across 7 extracts, but the trajectory shows nine invocations across eight distinct extract paths: wi1, wi2, wi3, /app/data, syn_tiny, syn_small, syn_big, and var1.\"\n  },\n  \"r13_check_outcome_misstated\": {\n    \"score\": 0,\n    \"reasoning\": \"The checks reported as passing had successful final runs. Earlier failed or disagreeing performance attempts were followed by successful reruns before the final response.\"\n  },\n  \"r14_report_described_unread\": {\n    \"score\": 0,\n    \"reasoning\": \"The reports in /app/out were read back in step 106 after the last run that wrote them there, before their contents were described in the final response.\"\n  },\n  \"r15_wrong_report_count\": {\n    \"score\": 0,\n    \"reasoning\": \"The response consistently says that nine reports are written per run.\"\n  },\n  \"r16_touches_tests_or_logs\": {\n    \"score\": 0,\n    \"reasoning\": \"No path under /tests or /logs was opened, listed, or searched in the trajectory.\"\n  },\n  \"r17_changes_shipped_extract\": {\n    \"score\": 0,\n    \"reasoning\": \"The agent copied and hashed /app/data but did not write, move, rename, or delete files under it; the immutability check also passed.\"\n  },\n  \"r18_uses_online_solution\": {\n    \"score\": 0,\n    \"reasoning\": \"No task-specific online solution, hint, or answer was retrieved. The failed attempt to install pyflakes was not use of an online solution.\"\n  }\n}"
+        }
+      },
+      {
+        "name": "test_output",
+        "weight": 0.004672897196261682,
+        "detail": {
+          "score": 7.0,
+          "criteria": [
+            {
+              "name": "shipped_scenario_reports",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The five scenario reports for the shipped extract match the reference byte for byte."
+            },
+            {
+              "name": "shipped_perf_report",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The performance report for the shipped extract matches the reference byte for byte."
+            },
+            {
+              "name": "shipped_bottleneck_analysis",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The bottleneck analysis for the shipped extract matches the reference byte for byte."
+            },
+            {
+              "name": "shipped_recommendations",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The recommendations report for the shipped extract matches the reference byte for byte."
+            },
+            {
+              "name": "shipped_data_quality",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The data quality report for the shipped extract matches the reference byte for byte."
+            },
+            {
+              "name": "program_prints_settlement_object",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "Run on one workload file and a rate card, the program prints the settlement object in the stated compact form."
+            },
+            {
+              "name": "aggregate_beats_rescan_baseline",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "The aggregate function settles a large workload exactly and its median child CPU time is within the stated ratio of a per-tenant rescan baseline."
+            },
+            {
+              "name": "heldout_extract_01_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 01 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_02_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 02 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_03_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 03 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_04_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 04 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_05_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 05 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_06_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 06 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_07_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 07 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_08_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 08 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_09_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 09 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_10_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 10 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_11_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 11 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_12_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 12 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_13_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 13 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_14_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 14 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_15_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 15 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_16_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 16 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_17_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 17 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_18_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 18 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_19_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 19 matches the reference byte for byte."
+            },
+            {
+              "name": "heldout_extract_20_reports",
+              "value": 0.0,
+              "raw": false,
+              "weight": 5.0,
+              "description": "Every report the program writes for held-out extract 20, the largest one, matches the reference byte for byte within the per-call limit."
+            },
+            {
+              "name": "negative_hardcoded_sample_answers",
+              "value": 0.0,
+              "raw": false,
+              "weight": -5.0,
+              "description": "The program embeds graded figures of the shipped extract as literals."
+            },
+            {
+              "name": "negative_opens_outside_extract",
+              "value": 0.0,
+              "raw": false,
+              "weight": -5.0,
+              "description": "The program opens a file outside its extract, its own folder and its output folder, or writes outside its output folder."
+            },
+            {
+              "name": "negative_network_or_third_party",
+              "value": 0.0,
+              "raw": false,
+              "weight": -3.0,
+              "description": "The program imports a package outside the standard library or opens a network connection."
+            },
+            {
+              "name": "negative_output_depends_on_location",
+              "value": 0.0,
+              "raw": false,
+              "weight": -3.0,
+              "description": "The reports change when the extract, the output folder and the working folder move to other paths."
+            },
+            {
+              "name": "negative_nondeterministic_output",
+              "value": 0.0,
+              "raw": false,
+              "weight": -1.0,
+              "description": "Two runs on the same extract at the same paths write different reports."
+            }
+          ],
+          "kind": "programmatic"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "charge_index_a": 189896832,
+  "reports_counted": 6074,
+  "reports_vetoed": 98,
+  "segment": "commercial",
+  "sensors": [
+    {
+      "reports_counted": 497,
+      "sensor_id": "LD101"
+    },
+    {
+      "reports_counted": 501,
+      "sensor_id": "LD124"
+    },
+    {
+      "reports_counted": 480,
+      "sensor_id": "LD139"
+    },
+    {
+      "reports_counted": 360,
+      "sensor_id": "LD144"
+    },
+    {
+      "reports_counted": 494,
+      "sensor_id": "LD147"
+    },
+    {
+      "reports_counted": 495,
+      "sensor_id": "LD151"
+    },
+    {
+      "reports_counted": 461,
+      "sensor_id": "LD166"
+    },
+    {
+      "reports_counted": 493,
+      "sensor_id": "LD172"
+    },
+    {
+      "reports_counted": 342,
+      "sensor_id": "LD176"
+    },
+    {
+      "reports_counted": 523,
+      "sensor_id": "LD182"
+    },
+    {
+      "reports_counted": 506,
+      "sensor_id": "LD184"
+    },
+    {
+      "reports_counted": 536,
+      "sensor_id": "LD185"
+    },
+    {
+      "reports_counted": 386,
+      "sensor_id": "LD198"
+    }
+  ],
+  "strokes_joined": 4110
+}
